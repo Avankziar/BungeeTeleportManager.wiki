@@ -24,7 +24,7 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 # Home
 |Benutzung|Beschreibung|
 |---------|---------|
-|/home <Homename> [Spielername]|Teleportiert den Spieler zu dem Home. Zusatzt, bei Angabe eines Spielernamens wird das Home des Spielers anvisiert|
+|/home &lt;Homename&gt; [Spielername]|Teleportiert den Spieler zu dem Home. Zusatzt, bei Angabe eines Spielernamens wird das Home des Spielers anvisiert|
 |/sethome <Homename>|Erstellt oder setzt das Home neu.|
 |/homecreate <Homename>|Erstellt oder setzt das Home neu.|
 |/delhome <Homename>|Löscht das Home.|
