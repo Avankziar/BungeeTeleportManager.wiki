@@ -63,6 +63,8 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |/warps [Seitenzahl] [Spielername]|Zeigt alle Spielereigenen Warp, sortiert nach Server und Welt, an.|
 |/warplist [Seitenzahl] [Kategorie]|Zeigt alle Warps, sortiert nach Server und Welt, an. Zusatz, man kan auch nach Kategorien sortieren.|
 
+|Benutzung|Beschreibung|
+|------------|------------|
 |/warpinfo <Warpname>|Zeigt alle Informationen des Warps an. Nicht alle Informationen sind für alle sichtbar.|
 |/warpsetname <Warpname> <neuer Warpname>|Ändert den Warpnamen.|
 |/warpsetposition <Warpname>|Setzt die Position des Warps neu.|
