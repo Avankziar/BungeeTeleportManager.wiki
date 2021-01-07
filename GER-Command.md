@@ -56,17 +56,17 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 # Warp
 |Benutzung|Beschreibung|
 |---------|---------|
-|/warp <Warpname> [bestätigen]|Teleportiert den Spieler zum Warp.<br>Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
-|/warp <Warpname> <Passwort> [bestätigen]|Teleportiert den Spieler zum Warp. Falls der Warp ein Passwort besitzt und man kein Mitglied, Eigentümer oder Admin ist, muss es angegeben werden.<br>Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
+|/warp <Warpname> [bestätigen]|Teleportiert den Spieler zum Warp. Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
+|/warp <Warpname> <Passwort> [bestätigen]|Teleportiert den Spieler zum Warp. Falls der Warp ein Passwort besitzt und man kein Mitglied, Eigentümer oder Admin ist, muss es angegeben werden. Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
 |/warpcreate <Warpname>|Erstellt den Warp.|
 |/warpremove <Warpname>|Löscht den Warp.|
 |/warps [Seitenzahl] [Spielername]|Zeigt alle Spielereigenen Warp, sortiert nach Server und Welt, an.|
-|/warplist [Seitenzahl] [Kategorie]|Zeigt alle Warps, sortiert nach Server und Welt, an.<br>Zusatz, man kan auch nach Kategorien sortieren.|
+|/warplist [Seitenzahl] [Kategorie]|Zeigt alle Warps, sortiert nach Server und Welt, an.Zusatz, man kan auch nach Kategorien sortieren.|
 |/warpinfo <Warpname>|Zeigt alle Informationen des Warps an. Nicht alle Informationen sind für alle sichtbar.|
 |/warpsetname <Warpname> <neuer Warpname>|Ändert den Warpnamen.|
 |/warpsetposition <Warpname>|Setzt die Position des Warps neu.|
-|/warpsetowner <Warpname> <Spielername Oder null>|Setzt einen neuen Eigentümer.<br>Zusatz, wenn "null" geschrieben wird, wird der Eigentümer entfernt. Defakto geht der Warp damit in den Besitz des Server über.|
-|/warpsetpermission <Warpname> <Permission Oder null>|Setzt eine Permission für den Warp.<br>Zusatz, wenn "null" geschrieben wird, wird die Permission entfernt.|
+|/warpsetowner <Warpname> <Spielername Oder null>|Setzt einen neuen Eigentümer. Zusatz, wenn "null" geschrieben wird, wird der Eigentümer entfernt. Defakto geht der Warp damit in den Besitz des Server über.|
+|/warpsetpermission <Warpname> <Permission Oder null>|Setzt eine Permission für den Warp. Zusatz, wenn "null" geschrieben wird, wird die Permission entfernt.|
 |/warpsetpasswort <Warpname> <Passwort>|Setzt ein Passwort auf den Warp.|
 |/warpsetprice <Warpname> <Preis>|Setzte einen Preis für den Teleport zu diesem Warp fest.|
 |/warphidden <Warpname>|Setzt den Warp auf Versteckt.|
