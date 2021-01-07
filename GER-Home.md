@@ -78,7 +78,8 @@ Einer der Standart Mechaniken beim Teleport. Die Homes sind dafür da, Spieler i
 
 ## Teleport Request
 Auch bekannt unter "Tpa" sind Teleportanfragen von Spieler an Spieler. Dabei unterscheidet man von Spieler A zu B, wobei A angefragt hat. Sowie den umgekehrten Fall Spieler B zu A, wobei auch wieder A angefragt hat.<br>
-Das wichtigste hier ist jedoch, dass der angefragte Spieler dies auch akzeptieren muss, bevor der Teleport stattfindet kann.
+Das wichtigste hier ist jedoch, dass der angefragte Spieler dies auch akzeptieren muss, bevor der Teleport stattfindet kann.<br>
+Zwar sind die Tpas nicht Mysql basierend, jedoch gibt es eine Tabelle für TeleportsIgnore. Bedeutet, Spieler können dort andere Spieler eintragen um somit direkt bei der Anfrage automatisch abzulehnen.
 |Beschreibung||
 | ------------- | ------------- |
 |Nutzt PermissionLevel und Cluster|Nein|
@@ -93,5 +94,41 @@ Das wichtigste hier ist jedoch, dass der angefragte Spieler dies auch akzeptiere
 
 ## Teleport
 Auch bekannt als gezwungener Teleport bzw. der eigentliche Standartteleport. Denn anderes als beim Tpa, muss hier keiner etwas akzeptieren. Sobald der Befehl gesendet ist, wird teleportiert. Aber auch anderes als beim Tpa, kann aber auch eine spezifische Location durch die Angaben von Server, Welt, x, y, z etc. angesteuert werden.
+|Beschreibung||
+| ------------- | ------------- |
+|Nutzt PermissionLevel und Cluster|Nein|
+|Mysql-Basierend|Nein|
+|Per Config ausschaltbar|Ja|
+|Gibt Effekte Vor und nach Teleport|Ja|
+|Einstellbarer Befehlscooldown|Nein|
+|Einstellbarer Zeitverzug vor dem Teleport|Ja|
+|Zugriff auf Economy|Nein|
+|Benötigt Bestätigung bei möglichen Kosten|Nein|
+|Nutzt Verbotene Listen|Ja|
+
+# Warp
+Die Warps reihen sich in die klassischen Teleportmechaniken ein. Anderes als die Homes, welche nur individuelle Teleportpunkte für die Spieler selbst bereit stellen, sind Warps öffentlich nutzbare Teleportpunkte. Sie sind jedoch mit dem Hintergrund geschrieben worden, damit auch normale Spieler sich Warps setzten können. Bedeutet, Warps besitzten Mitgliedslisten, Blacklisten, Kosten pro Warpteleport, Passwörter, können einen Eigentümer haben (muss aber nicht sein), können aber auch mit Permissions belegt werden sowie können sie als "versteckt" werden. Um alles im Detail zu beschreiben, siehe hier! (Link fehlt noch)
+|Beschreibung||
+| ------------- | ------------- |
+|Nutzt PermissionLevel und Cluster|Ja|
+|Mysql-Basierend|Ja|
+|Per Config ausschaltbar|Ja|
+|Gibt Effekte Vor und nach Teleport|Ja|
+|Einstellbarer Befehlscooldown|Nein|
+|Einstellbarer Zeitverzug vor dem Teleport|Ja|
+|Zugriff auf Economy|Ja|
+|Benötigt Bestätigung bei möglichen Kosten|Ja|
+|Nutzt Verbotene Listen|Ja|
 
 # Geplante Mechaniken
+Hier werden alle Mechaniken aufgelistet, welche noch in Planung sind.
+* SavePoints
+* RandomTeleport
+* EntityTeleport
+* EntityTransport
+* Portale
+* Firstspawn
+* Respawn
+* Deathzone
+* Deathplan
+* Bedspawn
