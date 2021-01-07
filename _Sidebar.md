@@ -5,5 +5,6 @@ Home [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Hom
 * Mechanik Home [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Home#home)
 * Mechanik Tpa [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Home#teleport-request)
 * Mechanik Tp [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Home#teleport)
-* Mechanik Warp [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Home#warp)<br><br>
+* Mechanik Warp [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Home#warp)<br>
+
 Commands [ENG] [GER]<br>
