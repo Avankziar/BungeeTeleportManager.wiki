@@ -7,11 +7,11 @@ Home [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Home) [GE
 * Mechanik Tp [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Home#teleport) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Home#teleport)
 * Mechanik Warp [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Home#warp) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Home#warp)<br>
 
-Commands [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command)<br>
-* Back [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#back)
-* Deathback [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#deathback)
-* Custom [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#custom)
-* Home [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#home)
-* Tpa [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#tpa)
-* Tp [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#tp)
-* Warp [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#warp)
+Commands [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command)<br>
+* Back [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#back) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#back)
+* Deathback [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#deathback) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#deathback)
+* Custom [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#custom) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#custom)
+* Home [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#home) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#home)
+* Tpa [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#tpa) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#tpa)
+* Tp [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#tp) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#tp)
+* Warp [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#warp) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#warp)
