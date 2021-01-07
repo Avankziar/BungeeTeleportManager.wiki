@@ -19,7 +19,7 @@ Um zum Anfang der Config zu gehen, klicke hier! (Link fehlt noch)<br>
 ## Back
 Diese Mechanik ist die Möglichkeit an seinem letzten Ort zurück zu kehren, von wo aus man sich zuletzt teleportiert hat. Somit ist es eine direkter Support vom Server für die Spieler. Jeder Spieler kann nur ein Back haben.
 |Beschreibung||
-|-----|
+| ------------- | ------------- |
 |Nutzt PermissionLevel und Cluster|Nein|
 |Mysql-Basierend|Ja|
 |Per Config ausschaltbar|Nein|
