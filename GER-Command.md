@@ -25,54 +25,54 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |Benutzung|Beschreibung|
 |---------|---------|
 |/home &lt;Homename&gt; [Spielername]|Teleportiert den Spieler zu dem Home. Zusatzt, bei Angabe eines Spielernamens wird das Home des Spielers anvisiert|
-|/sethome <Homename>|Erstellt oder setzt das Home neu.|
-|/homecreate <Homename>|Erstellt oder setzt das Home neu.|
-|/delhome <Homename>|Löscht das Home.|
-|/homeremove <Homename>|Löscht das Home.|
+|/sethome &lt;Homename&gt;|Erstellt oder setzt das Home neu.|
+|/homecreate &lt;Homename&gt;|Erstellt oder setzt das Home neu.|
+|/delhome &lt;Homename&gt;|Löscht das Home.|
+|/homeremove &lt;Homename&gt;|Löscht das Home.|
 |/homes [Seitenzahl] [Spielername]|Zeigt alle Homes, sortiert nach Server und Welt, des Spielers an.<br>Zusatz, die Seitenzahl ermöglicht eine Seitenansicht.<br>Zusatz 2, bei Angabe des Spielernamens, zeigt es alle Home des Spielers an.|
 |/homeliste [Seitenzahl] [Server Oder Welt]|Zeigt alle Homes an. Filterbar nach Server oder Weltnamen|
-|/homesdeleteserverworld <Server> <Welt>|Löscht alle Homes auf dem spezifizierten Server und Welt. (Beispiel: Farmweltresets!)|
+|/homesdeleteserverworld &lt;Server&gt; &lt;Welt&gt;|Löscht alle Homes auf dem spezifizierten Server und Welt. (Beispiel: Farmweltresets!)|
 
 # Tpa
 |Benutzung|Beschreibung|
 |---------|---------|
-|/tpa <Spielername>|Sendet eine Teleportanfrage an den Spieler. (Anfragender Spieler zu angefragtem Spieler)|
-|/tpahere <Spielername>|Sendet eine Teleportanfrage an den Spieler (Angefragter Spieler zu anfragendem Spieler)|
-|/tpaccept <Spielername>|Akzeptiert die Teleportanfrage. Wird per klickbaren Chat angezeigt.|
-|/tpdeny <Spielername>|Lehnt die Teleportanfrage ab. Wird per klickbaren Chat angezeigt.|
+|/tpa &lt;Spielername&gt;|Sendet eine Teleportanfrage an den Spieler. (Anfragender Spieler zu angefragtem Spieler)|
+|/tpahere &lt;Spielername&gt;|Sendet eine Teleportanfrage an den Spieler (Angefragter Spieler zu anfragendem Spieler)|
+|/tpaccept &lt;Spielername&gt;|Akzeptiert die Teleportanfrage. Wird per klickbaren Chat angezeigt.|
+|/tpdeny &lt;Spielername&gt;|Lehnt die Teleportanfrage ab. Wird per klickbaren Chat angezeigt.|
 |/tpaquit|Löscht alle anstehenden Teleportanfragen|
 |/tpatoggle|Blockiert alle Teleportanfragen oder lässt sie wieder zu.|
-|/tpaignore <Spielername>|Setzt den Spieler auf die persönliche Teleportanfragenignorierliste. Alle zukünftigen Anfragen von diesem Spieler, werden automatisch abgeleht|
+|/tpaignore &lt;Spielername&gt;|Setzt den Spieler auf die persönliche Teleportanfragenignorierliste. Alle zukünftigen Anfragen von diesem Spieler, werden automatisch abgeleht|
 |/tpaignorelist|Listet alle Spieler auf der Teleportanfragenignorierliste auf.|
 
 # Tp
 |Benutzung|Beschreibung|
 |---------|---------|
-|/tp <Spielername>|Teleportiert den ausführenden Spieler zum angegebenen Spieler.|
-|/tphere <Spielername>|Teleportiert den angegebenen Spieler zu einem selbst.|
+|/tp &lt;Spielername&gt;|Teleportiert den ausführenden Spieler zum angegebenen Spieler.|
+|/tphere &lt;Spielername&gt;|Teleportiert den angegebenen Spieler zu einem selbst.|
 |/tpall|Teleportiert alle Spieler zu einem.|
-|/tppos <<[Server] [Welt]> <x> <y> <z> [Yaw] [Pitch]>|Teleportiert den Spieler zu den angegebenen Koordinaten.|
+|/tppos &lt;&lt;[Server] [Welt]&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt; [Yaw] [Pitch]>|Teleportiert den Spieler zu den angegebenen Koordinaten.|
 
 # Warp
 |Benutzung|Beschreibung|
 |------------|------------|
-|/warp <Warpname> [bestätigen]|Teleportiert den Spieler zum Warp. Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
-|/warp <Warpname> <Passwort> [bestätigen]|Teleportiert den Spieler zum Warp. Falls der Warp ein Passwort besitzt und man kein Mitglied, Eigentümer oder Admin ist, muss es angegeben werden. Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
-|/warpcreate <Warpname>|Erstellt den Warp.|
-|/warpremove <Warpname>|Löscht den Warp.|
+|/warp &lt;Warpname&gt; [bestätigen]|Teleportiert den Spieler zum Warp. Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
+|/warp &lt;Warpname&gt; &lt;Passwort&gt; [bestätigen]|Teleportiert den Spieler zum Warp. Falls der Warp ein Passwort besitzt und man kein Mitglied, Eigentümer oder Admin ist, muss es angegeben werden. Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
+|/warpcreate &lt;Warpname&gt;|Erstellt den Warp.|
+|/warpremove &lt;Warpname&gt;|Löscht den Warp.|
 |/warps [Seitenzahl] [Spielername]|Zeigt alle Spielereigenen Warp, sortiert nach Server und Welt, an.|
 |/warplist [Seitenzahl] [Kategorie]|Zeigt alle Warps, sortiert nach Server und Welt, an. Zusatz, man kan auch nach Kategorien sortieren.|
-|/warpinfo Warpname|Zeigt alle Informationen des Warps an. Nicht alle Informationen sind für alle sichtbar.|
-|/warpsetname <Warpname> <neuer Warpname>|Ändert den Warpnamen.|
-|/warpsetposition <Warpname>|Setzt die Position des Warps neu.|
-|/warpsetowner <Warpname> <Spielername Oder null>|Setzt einen neuen Eigentümer. Zusatz, wenn "null" geschrieben wird, wird der Eigentümer entfernt. Defakto geht der Warp damit in den Besitz des Server über.|
-|/warpsetpermission <Warpname> <Permission Oder null>|Setzt eine Permission für den Warp. Zusatz, wenn "null" geschrieben wird, wird die Permission entfernt.|
-|/warpsetpasswort <Warpname> <Passwort>|Setzt ein Passwort auf den Warp.|
-|/warpsetprice <Warpname> <Preis>|Setzte einen Preis für den Teleport zu diesem Warp fest.|
-|/warphidden <Warpname>|Setzt den Warp auf Versteckt.|
-|/warpaddmember <Warpname> <Spielername>|Fügt einen Spieler als Mitglied dem Warp hinzu.|
-|/warpremovemember <Warpname> <Spielername>|Entfernt einen Spieler als Mitglied.|
-|/warpaddblacklist <Warpname> <Spielername>|Fügt einen Spieler zu der Blackliste hinzu.|
-|/warpremoveblacklist <Warpname> <Spielername>|Entfernt einen Spieler von der Blackliste.|
-|/warpsetcategory <Warpname> <Kategorie>|Setzt die Kategorie des Warps.|
-|/warpsdeleteserverworld <Server> <Welte>|Löscht alle Warps auf dem Server und der Welt. (Beide müssen zutreffen um den Warp zu löschen)|
+|/warpinfo &lt;Warpname&gt;|Zeigt alle Informationen des Warps an. Nicht alle Informationen sind für alle sichtbar.|
+|/warpsetname &lt;Warpname&gt; &lt;neuer Warpname>|Ändert den Warpnamen.|
+|/warpsetposition &lt;Warpname&gt;|Setzt die Position des Warps neu.|
+|/warpsetowner &lt;Warpname&gt; &lt;Spielername Oder null&gt;|Setzt einen neuen Eigentümer. Zusatz, wenn "null" geschrieben wird, wird der Eigentümer entfernt. Defakto geht der Warp damit in den Besitz des Server über.|
+|/warpsetpermission &lt;Warpname&gt; &lt;Permission Oder null&gt;|Setzt eine Permission für den Warp. Zusatz, wenn "null" geschrieben wird, wird die Permission entfernt.|
+|/warpsetpasswort &lt;Warpname&gt; &lt;Passwort Oder null&gt;|Setzt ein Passwort auf den Warp.|
+|/warpsetprice &lt;Warpname&gt; &lt;Preis&gt;|Setzte einen Preis für den Teleport zu diesem Warp fest.|
+|/warphidden &lt;Warpname&gt;|Setzt den Warp auf Versteckt.|
+|/warpaddmember &lt;Warpname&gt; &lt;Spielername&gt;|Fügt einen Spieler als Mitglied dem Warp hinzu.|
+|/warpremovemember &lt;Warpname&gt; &lt;Spielername&gt;|Entfernt einen Spieler als Mitglied.|
+|/warpaddblacklist &lt;Warpname&gt; &lt;Spielername&gt;|Fügt einen Spieler zu der Blackliste hinzu.|
+|/warpremoveblacklist &lt;Warpname&gt; &lt;Spielername&gt;|Entfernt einen Spieler von der Blackliste.|
+|/warpsetcategory &lt;Warpname&gt; &lt;Kategorie&gt;|Setzt die Kategorie des Warps.|
+|/warpsdeleteserverworld &lt;Server&gt; &lt;Welte&gt;|Löscht alle Warps auf dem Server und der Welt. (Beide müssen zutreffen um den Warp zu löschen)|
