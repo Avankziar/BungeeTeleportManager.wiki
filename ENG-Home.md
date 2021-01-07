@@ -63,7 +63,7 @@ A rather abstract mechanic. This is the API for external plugins. For example, i
 |Uses Forbidden Lists|No|
 
 ## Home
-One of the standard mechanics in teleport. Homes are used to give players individual teleport options that ONLY they can use. The number of homes is controlled by the permission level. More about this here. (Link is still missing)
+One of the standard teleport mechanics. Homes are used to give players individual teleport options that ONLY they can use. The number of homes is controlled by the permission level. More about this here. (Link is still missing)
 |Description
 | ------------- | ------------- |
 |Uses PermissionLevel and Cluster|Yes|
@@ -73,4 +73,62 @@ One of the standard mechanics in teleport. Homes are used to give players indivi
 |Adjustable command cooldown|No|
 |Adjustable time delay before teleport|Yes|
 |Access to Economy|Yes|
-|Requires confirmation on possible costs
+|Requires confirmation on possible costs|No|
+|Uses Forbidden Lists|Yes|
+
+## Teleport Request
+Also known as "Tpa" are teleport requests from player to player. Thereby one distinguishes from player A to B, where A has requested. As well as the reverse case player B to A, where again A has requested.<br>
+The most important here is however that the requested player must accept this also, before the Teleport can take place.<br>.
+While the tpas are not mysql based, there is a table for TeleportsIgnore. Means, players can enter there other players around thus directly with the inquiry automatically reject.
+|Description||
+| ------------- | ------------- |
+|Uses PermissionLevel and Cluster|No|
+|Mysql-based|No|
+|Can be disabled by config|Yes|
+|Gives effects before and after teleport|Yes|
+|Adjustable command cooldown|No|
+|Adjustable time delay before teleport|Yes|
+|Access to Economy|Yes|
+|Requires confirmation on possible costs|No|
+|Uses forbidden lists|Yes|
+
+## Teleport
+Also known as forced teleport or the actual standard teleport. Because unlike the Tpa, no one has to accept anything here. As soon as the command is sent, teleportation takes place. But also different from the Tpa, but also a specific location can be controlled by the specifications of server, world, x, y, z etc..
+| description||
+| ------------- | ------------- |
+|Uses PermissionLevel and Cluster|No|
+|Mysql-based|No|
+|Can be disabled by config|Yes|
+|Gives effects before and after teleport|Yes|
+|Adjustable command cooldown|No|
+|Adjustable time delay before teleport|Yes|
+|Access to Economy|No|
+|Requires confirmation on possible costs|No|
+|Uses Forbidden Lists|Yes|
+
+# Warp
+Warps join the classic teleport mechanics. Unlike homes, which only provide individual teleport points for the players themselves, warps are publicly usable teleport points. However, they are written with the background of allowing normal players to set warps as well. Meaning, warps have membership lists, blacklists, cost per warp teleport, passwords, can have an owner (but doesn't have to be), can have permissions, and can be "hidden". To describe everything in detail, see here! (link is still missing)
+| description||
+| ------------- | ------------- |
+|Uses PermissionLevel and Cluster|Yes|
+|Mysql-based|Yes|
+|Per Config disableable|Yes|
+|Gives effects before and after teleport|Yes|
+|Adjustable command cooldown|No|
+|Adjustable time delay before teleport|Yes|
+|Access to Economy|Yes|
+|Requires confirmation on possible costs|Yes|
+|Uses Forbidden Lists|Yes|
+
+# Planned mechanics
+Here all mechanics are listed, which are still in planning.
+* SavePoints
+* RandomTeleport
+* EntityTeleport
+* EntityTransport
+* Portals
+* Firstspawn
+* Respawn
+* Deathzone
+* Deathplan
+* Bedspawn
