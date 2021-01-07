@@ -65,8 +65,8 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |/warpinfo <Warpname>|Zeigt alle Informationen des Warps an. Nicht alle Informationen sind für alle sichtbar.|
 |/warpsetname <Warpname> <neuer Warpname>|Ändert den Warpnamen.|
 |/warpsetposition <Warpname>|Setzt die Position des Warps neu.|
-|/warpsetowner <Warpname> <Spielername|null>|Setzt einen neuen Eigentümer.<br>Zusatz, wenn "null" geschrieben wird, wird der Eigentümer entfernt. Defakto geht der Warp damit in den Besitz des Server über.|
-|/warpsetpermission <Warpname> <Permission|null>|Setzt eine Permission für den Warp.<br>Zusatz, wenn "null" geschrieben wird, wird die Permission entfernt.|
+|/warpsetowner <Warpname> <Spielername Oder null>|Setzt einen neuen Eigentümer.<br>Zusatz, wenn "null" geschrieben wird, wird der Eigentümer entfernt. Defakto geht der Warp damit in den Besitz des Server über.|
+|/warpsetpermission <Warpname> <Permission Oder null>|Setzt eine Permission für den Warp.<br>Zusatz, wenn "null" geschrieben wird, wird die Permission entfernt.|
 |/warpsetpasswort <Warpname> <Passwort>|Setzt ein Passwort auf den Warp.|
 |/warpsetprice <Warpname> <Preis>|Setzte einen Preis für den Teleport zu diesem Warp fest.|
 |/warphidden <Warpname>|Setzt den Warp auf Versteckt.|
