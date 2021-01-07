@@ -20,6 +20,7 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |/deathback|Teleportiert den Spieelr zu seinem Deathback.|
 
 # Custom
+Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Befehle von den externen Plugins wichtig zu wissen.
 
 # Home
 |Benutzung|Beschreibung|
