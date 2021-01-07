@@ -17,26 +17,46 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 # Deathback
 |Benutzung|Beschreibung|
 |---------|---------|
-|/||
+|/deathback|Teleportiert den Spieelr zu seinem Deathback.|
 
 # Custom
 
 # Home
 |Benutzung|Beschreibung|
 |---------|---------|
+|/home <Homename> ||
+|/sethome <Homename>||
+|/homecreate <Homename>||
+|/delhome <Homename>||
+|/||
+|/||
 |/||
 
 # Tpa
 |Benutzung|Beschreibung|
 |---------|---------|
 |/||
+|/||
+|/||
+|/||
+|/||
+|/||
 
 # Tp
 |Benutzung|Beschreibung|
 |---------|---------|
 |/||
+|/||
+|/||
+|/||
+|/||
 
 # Warp
 |Benutzung|Beschreibung|
 |---------|---------|
+|/||
+|/||
+|/||
+|/||
+|/||
 |/||
