@@ -55,7 +55,7 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 
 # Warp
 |Benutzung|Beschreibung|
-|---------|---------|
+|------------|------------|
 |/warp <Warpname> [bestätigen]|Teleportiert den Spieler zum Warp. Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
 |/warp <Warpname> <Passwort> [bestätigen]|Teleportiert den Spieler zum Warp. Falls der Warp ein Passwort besitzt und man kein Mitglied, Eigentümer oder Admin ist, muss es angegeben werden. Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
 |/warpcreate <Warpname>|Erstellt den Warp.|
