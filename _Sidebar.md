@@ -16,4 +16,5 @@ Commands [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Comma
 * Tp [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#tp) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#tp)
 * Warp [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#warp) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#warp)
 
-Permission [ENG] [GER]
+Permission [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Permission) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Permission)
+How to
