@@ -2,7 +2,7 @@
 Hier werden komplexeren Teilmechaniken erklärt.
 
 # Config
-Die config.yml ist die Haupteinstellungsdatei für das Plugin. Hier nun eine Erklärung zu allem in der Config.
+Die config.yml ist die Haupteinstellungsdatei für das Plugin. Hier nun eine Erklärung zu allem in der Config.<br>
 `//Hier ist die Sprachangabe. GER für Deutsch und ENG für Englisch. Für alle anderen Sprachen siehe bei Sprachen.
 Language: GER
 Prefix: '&7[&dBungeeTeleportManager&7] &r'
