@@ -213,8 +213,7 @@ Seperator:
   Space: +
   HoverNewLine: ~!~
 MinimumTimeBeforeRandom:
-  Teleport: 2000
-`
+  Teleport: 2000`
 
 # Sprachen
 Insgesamt werden etwa 450 Sprachen unterstützt aber nur Deutsch und Englisch sind von Haus aus dabei. Wenn Ihr andere Sprachen nutzt, so könnt ihr mir gerne eure Übersetztung zukommen lassen, dann pflege ich sie ein.
