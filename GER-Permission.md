@@ -48,4 +48,4 @@ Alle Permissionpfade in der commands.yml starten mit "Bypass."
 |Warp.Toomany|btm.bypass.warp.toomany|Lässt den Spieler warpen obwohl er zuviele Warps hat.|
 |Warp.Cost|btm.bypass.warp.cost|Umgeht die Kosten beim /warpcreate und /warp|
 |Warp.Forbidden|btm.bypass.warp.forbidden|Lässt den Spieler Warps auf Verbotenen Server und Welten erstellen.|
-|Warp.Delay|btm.bypass.warp.delay||
+|Warp.Delay|btm.bypass.warp.delay|Umgeht den Config-Delay für /warp.|
