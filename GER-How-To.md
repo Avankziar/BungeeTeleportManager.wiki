@@ -74,7 +74,7 @@ Nun zu den eigenlichen Abläufen:
 ||Kein Mitglied|Man wird Teleportiert|
 |Warp ist mit Permission, aber ohne Passwort, Kosten, nicht Versteckt|Mitglied|Sofern man nicht die Permission hat, kann man nicht teleportiert werden.|
 ||Kein Mitglied|Sofern man nicht die Permission hat, kann man nicht teleportiert werden.|
-|Warp ist ohne Permission, mit Passwort, aber ohne Kosten, nicht Versteckt|Mitglied|Man braucht kein Passwort angeben. Durch den Mitgliedstatus kann man einfach Teleportieren.|
+|Warp ist ohne Permission, mit Passwort, aber ohne Kosten, nicht Versteckt|Mitglied|Man braucht kein Passwort angeben. Durch den Mitgliedstatus wird man einfach Teleportiert.|
 ||Kein Mitglied|Sofern man das Passwort nicht kennt, bzw. nicht korrekt eingibt, kann man sich nicht Teleportieren.|
 |Warp ist ohne Permission, ohne Passwort, aber mit Kosten, nicht Versteckt|Mitglied|Man kann sich einfach Teleportieren. Es werden keine Kosten abgezogen.|
 ||Kein Mitglied|Man muss vor dem Teleport bezahlen, sowie falls die Config das bei "MustConfirmWarpWhereYouPayForIt" true ist, muss der Spieler zusätztlich noch "bestätigen" bzw. "confirm" als Argument hinzufügen.|
