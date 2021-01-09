@@ -17,8 +17,8 @@ Commands [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Comma
 * Warp [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#warp) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#warp)
 
 Permission [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Permission) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Permission)<br><br>
-How to [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To)
-* Forbidden List [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#forbidden-list)
-* PermissionLevel [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#permissionlevel)
-* RandomTeleport [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#randomteleport)
-* Warp [ENG] [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#warp)
+How to [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-How-To) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To)
+* Forbidden List [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-How-To#forbidden-list) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#forbidden-list)
+* PermissionLevel [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-How-To#permissionlevel) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#permissionlevel)
+* RandomTeleport [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-How-To#randomteleport) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#randomteleport)
+* Warp [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-How-To#warp) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#warp)
