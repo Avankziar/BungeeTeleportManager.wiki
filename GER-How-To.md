@@ -3,7 +3,10 @@ Hier werden komplexeren Teilmechaniken erklärt.
 
 # Config
 Die config.yml ist die Haupteinstellungsdatei für das Plugin. Hier nun eine Erklärung zu allem in der Config.<br>
-`//Hier ist die Sprachangabe. GER für Deutsch und ENG für Englisch. Für alle anderen Sprachen siehe bei Sprachen.
+
+***
+
+//Hier ist die Sprachangabe. GER für Deutsch und ENG für Englisch. Für alle anderen Sprachen siehe bei Sprachen.
 Language: GER
 Prefix: '&7[&dBungeeTeleportManager&7] &r'
 Bungee: true
@@ -149,7 +152,7 @@ BackCooldown: 5
 TpAcceptCooldown: 3
 DeleteDeathBackAfterUsing: true
 
-//Dies
+//Dies ist die Verzögerung beim Teleport in Millisekunden.
 MinimumTimeBefore:
   Back: 1000
   DeathBack: 1000
@@ -159,6 +162,8 @@ MinimumTimeBefore:
   SavePoint: 1000
   Teleport: 1000
   Warp: 1000
+
+//Die Economyeinstellungen, wieviel was kosten soll.
 useVault: true
 CostPer:
   BackRequest: 0.0
@@ -168,8 +173,8 @@ CostPer:
   TeleportRequest: 0.0
   WarpCreate: 0.0
 MustConfirmWarpWhereYouPayForIt: true
-NotifyPlayerWhenUseHome: false
-NotifyPlayerWhenUseTPA: true
+
+//Hier alles zu den Verbotenen Listen. Mehr dazu weiter unten.
 UploadForbiddenAreList: true
 ForbiddenServerHome:
 - hub
@@ -198,6 +203,8 @@ ForbiddenWorldWarp:
 Can:
   UpdateBackInForbiddenAreas: true
   UpdateDeathbackInForbiddenAreas: true
+
+//Hier alles zum Randomteleport
 RandomTeleport:
   UseSimpleTarget: true
   SimpleTarget: farmwelt;spawn_farmwelt_one@-146.5;60;49.5[]-166.5;80;69.5
@@ -213,7 +220,11 @@ Seperator:
   Space: +
   HoverNewLine: ~!~
 MinimumTimeBeforeRandom:
-  Teleport: 2000`
+  Teleport: 2000
+
+
+***
+
 
 # Sprachen
 Insgesamt werden etwa 450 Sprachen unterstützt aber nur Deutsch und Englisch sind von Haus aus dabei. Wenn Ihr andere Sprachen nutzt, so könnt ihr mir gerne eure Übersetztung zukommen lassen, dann pflege ich sie ein.
