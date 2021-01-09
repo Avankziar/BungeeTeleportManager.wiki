@@ -3,16 +3,15 @@ Hier werden komplexeren Teilmechaniken erklärt.
 
 # Config
 Die config.yml ist die Haupteinstellungsdatei für das Plugin. Hier nun eine Erklärung zu allem in der Config.
-`
-#Hier ist die Sprachangabe. GER für Deutsch und ENG für Englisch. Für alle anderen Sprachen siehe bei Sprachen.
+`//Hier ist die Sprachangabe. GER für Deutsch und ENG für Englisch. Für alle anderen Sprachen siehe bei Sprachen.
 Language: GER
 Prefix: '&7[&dBungeeTeleportManager&7] &r'
 Bungee: true
 
-#Das hier ist der Servername des Spigotserver, wie er auf Bungeecord heißt.
+//Das hier ist der Servername des Spigotserver, wie er auf Bungeecord heißt.
 ServerName: wirtschaft
 
-#Hier werden die PermissionLevel eingestellt. Mehr dazu bei PermissionLevels.
+//Hier werden die PermissionLevel eingestellt. Mehr dazu bei PermissionLevels.
 UseGlobalPermissionLevel: false
 UseServerPermissionLevel: true
 UseWorldPermissionLevel: false
@@ -29,7 +28,7 @@ hubCluster:
 - hubWorld
 - hubNether
 
-#Mysql Einstellungen
+//Mysql Einstellungen
 Mysql:
   Status: false
   Host: 127.0.0.1
@@ -58,10 +57,10 @@ Use:
   Teleport: true
   Warp: true
 
-#Diese Cooldown in Sekunden, gibt an, wielange der Spieler beim Joinen auf einem Server mit nichts interagieren kann.
+//Diese Cooldown in Sekunden, gibt an, wielange der Spieler beim Joinen auf einem Server mit nichts interagieren kann.
 TPJoinCooldown: 5
 
-#Effekte
+//Effekte, welche beim teleport dem Spieler gegeben werden sollen.
 GiveEffects:
   BACK:
     Before: true
@@ -86,6 +85,8 @@ GiveEffects:
 Effectlist:
   BACK:
     Before:
+//40 sind die Ticks. 20 Ticks sind eine Sekunde
+//1 ist die Stufe des Effekts.
     - FIRE_RESISTANCE;40;1
     - DAMAGE_RESISTANCE;40;1
     After:
@@ -137,10 +138,18 @@ Effectlist:
     After:
     - FIRE_RESISTANCE;40;1
     - DAMAGE_RESISTANCE;40;1
+
+//Bestimmt, wann eine Tpa automatisch abgelehnt wird.
 CancelInviteRun: 30
+
+//Wie lange der Cooldown in Sekunden ist, bevor man wieder /back eingeben kann.
 BackCooldown: 5
+
+//Wie lange man warten muss und wieder eine Tpa akzeptieren zu können.
 TpAcceptCooldown: 3
 DeleteDeathBackAfterUsing: true
+
+//Dies
 MinimumTimeBefore:
   Back: 1000
   DeathBack: 1000
