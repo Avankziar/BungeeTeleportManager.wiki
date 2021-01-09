@@ -1,6 +1,217 @@
 # Vorwort
 Hier werden komplexeren Teilmechaniken erklärt.
 
+# Config
+Die config.yml ist die Haupteinstellungsdatei für das Plugin. Hier nun eine Erklärung zu allem in der Config.
+`
+#Hier ist die Sprachangabe. GER für Deutsch und ENG für Englisch. Für alle anderen Sprachen siehe bei Sprachen.
+Language: GER
+Prefix: '&7[&dBungeeTeleportManager&7] &r'
+Bungee: true
+
+#Das hier ist der Servername des Spigotserver, wie er auf Bungeecord heißt.
+ServerName: wirtschaft
+
+#Hier werden die PermissionLevel eingestellt. Mehr dazu bei PermissionLevels.
+UseGlobalPermissionLevel: false
+UseServerPermissionLevel: true
+UseWorldPermissionLevel: false
+ServerClusterActive: false
+ServerCluster: wirtschaftsbereich
+ServerClusterList:
+- hub
+- hub_nether
+WorldClusterActive: false
+WorldClusterList:
+- hubCluster
+- farmweltCluster
+hubCluster:
+- hubWorld
+- hubNether
+
+#Mysql Einstellungen
+Mysql:
+  Status: false
+  Host: 127.0.0.1
+  Port: 3306
+  DatabaseName: database
+  SSLEnabled: false
+  AutoReconnect: true
+  VerifyServerCertificate: false
+  User: admin
+  Password: not_1234567
+  TableNameI: btmHomes
+  TableNameII: btmPortals
+  TableNameIII: btmBack
+  TableNameIV: btmRespawnPoints
+  TableNameV: btmWarps
+  TableNameVI: btmTeleportIgnored
+  TableNameVII: btmSavePoints
+
+#Hier wird deklariert, welche Mechanik und deren Befehle aktiviert werden soll
+Use:
+  Home: true
+  Portal: false
+  RandomTeleport: true
+  RespawnPoint: true
+  SavePoint: true
+  Teleport: true
+  Warp: true
+
+#Diese Cooldown in Sekunden, gibt an, wielange der Spieler beim Joinen auf einem Server mit nichts interagieren kann.
+TPJoinCooldown: 5
+
+#Effekte
+GiveEffects:
+  BACK:
+    Before: true
+    After: true
+  DEATHBACK:
+    Before: true
+    After: true
+  CUSTOM:
+    Before: true
+    After: true
+  HOME:
+    Before: true
+    After: true
+  SAVEPOINT:
+    Before: true
+    After: true
+  TELEPORT:
+    After: true
+  WARP:
+    Before: true
+    After: true
+Effectlist:
+  BACK:
+    Before:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+  DEATHBACK:
+    Before:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+  CUSTOM:
+    Before:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+  HOME:
+    Before:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+  RANDOMTELEPORT:
+    Before:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+  SAVEPOINT:
+    Before:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+  TELEPORT:
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+  WARP:
+    Before:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+CancelInviteRun: 30
+BackCooldown: 5
+TpAcceptCooldown: 3
+DeleteDeathBackAfterUsing: true
+MinimumTimeBefore:
+  Back: 1000
+  DeathBack: 1000
+  Home: 1000
+  Custom: 1000
+  RandomTeleport: 1000
+  SavePoint: 1000
+  Teleport: 1000
+  Warp: 1000
+useVault: true
+CostPer:
+  BackRequest: 0.0
+  HomeTeleport: 0.0
+  HomeCreate: 0.0
+  RandomTeleport: 0.0
+  TeleportRequest: 0.0
+  WarpCreate: 0.0
+MustConfirmWarpWhereYouPayForIt: true
+NotifyPlayerWhenUseHome: false
+NotifyPlayerWhenUseTPA: true
+UploadForbiddenAreList: true
+ForbiddenServerHome:
+- hub
+- hubTwo
+ForbiddenWorldHome:
+- hubsworld
+- hubsnethder
+ForbiddenServerRandomTeleport:
+- hub
+- hubTwo
+ForbiddenWorldRandomTeleport:
+- hubsworld
+- hubsnether
+ForbiddenServerTeleport:
+- hub
+- hubTwo
+ForbiddenWorldTeleport:
+- hubsworld
+- hubsnether
+ForbiddenServerWarp:
+- hubsworld
+- hubsnethder
+ForbiddenWorldWarp:
+- hubsworld
+- hubsnethder
+Can:
+  UpdateBackInForbiddenAreas: true
+  UpdateDeathbackInForbiddenAreas: true
+RandomTeleport:
+  UseSimpleTarget: true
+  SimpleTarget: farmwelt;spawn_farmwelt_one@-146.5;60;49.5[]-166.5;80;69.5
+  ComplexTarget:
+  - spawn>>wirtschaft;spawn@-1070;60;-76[]-1090;74;-90
+  - spawn>>wirtschaft;spawn@-1083;67;-83()15
+Identifier:
+  Click: click
+  Hover: hover
+Seperator:
+  BetweenFunction: '~'
+  WhithinFuction: '@'
+  Space: +
+  HoverNewLine: ~!~
+MinimumTimeBeforeRandom:
+  Teleport: 2000
+`
+
+# Sprachen
+Insgesamt werden etwa 450 Sprachen unterstützt aber nur Deutsch und Englisch sind von Haus aus dabei. Wenn Ihr andere Sprachen nutzt, so könnt ihr mir gerne eure Übersetztung zukommen lassen, dann pflege ich sie ein.
+Hier eine bildliche Angabe, welche Sprachen unterstützt werden:
+![ISO639-2B](https://user-images.githubusercontent.com/48923414/103370012-fab64d80-4acb-11eb-9b3f-3e7a133d0e4c.JPG)
+
 # Forbidden List
 Bei den Verbotenen Listen gibt es zwei unterschiedliche Aufgaben. Einmal das verhindern, das Bspw. Homes und Warps angelegt werden können auf Welt x und Server y. Zum anderen kann somit kontrolliert werden, wann das Back und Deathback gespeichert werden soll.
 
