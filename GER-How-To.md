@@ -6,221 +6,221 @@ Die config.yml ist die Haupteinstellungsdatei für das Plugin. Hier nun eine Erk
 
 ***
 
-//Hier ist die Sprachangabe. GER für Deutsch und ENG für Englisch. Für alle anderen Sprachen siehe bei Sprachen.
-Language: GER
-Prefix: '&7[&dBungeeTeleportManager&7] &r'
-Bungee: true
+//Hier ist die Sprachangabe. GER für Deutsch und ENG für Englisch. Für alle anderen Sprachen siehe bei Sprachen.<br>
+Language: GER<br>
+Prefix: '&7[&dBungeeTeleportManager&7] &r'<br>
+Bungee: true<br>
 
-//Das hier ist der Servername des Spigotserver, wie er auf Bungeecord heißt.
+//Das hier ist der Servername des Spigotserver, wie er auf Bungeecord heißt.<br>
 ServerName: wirtschaft
 
-//Hier werden die PermissionLevel eingestellt. Mehr dazu bei PermissionLevels.
-UseGlobalPermissionLevel: false
-UseServerPermissionLevel: true
-UseWorldPermissionLevel: false
-ServerClusterActive: false
-ServerCluster: wirtschaftsbereich
-ServerClusterList:
-- hub
-- hub_nether
-WorldClusterActive: false
-WorldClusterList:
-- hubCluster
-- farmweltCluster
-hubCluster:
-- hubWorld
-- hubNether
+//Hier werden die PermissionLevel eingestellt. Mehr dazu bei PermissionLevels.<br>
+UseGlobalPermissionLevel: false<br>
+UseServerPermissionLevel: true<br>
+UseWorldPermissionLevel: false<br>
+ServerClusterActive: false<br>
+ServerCluster: wirtschaftsbereich<br>
+ServerClusterList:<br>
+- hub<br>
+- hub_nether<br>
+WorldClusterActive: false<br>
+WorldClusterList:<br>
+- hubCluster<br>
+- farmweltCluster<br>
+hubCluster:<br>
+- hubWorld<br>
+- hubNether<br>
 
-//Mysql Einstellungen
-Mysql:
-  Status: false
-  Host: 127.0.0.1
-  Port: 3306
-  DatabaseName: database
-  SSLEnabled: false
-  AutoReconnect: true
-  VerifyServerCertificate: false
-  User: admin
-  Password: not_1234567
-  TableNameI: btmHomes
-  TableNameII: btmPortals
-  TableNameIII: btmBack
-  TableNameIV: btmRespawnPoints
-  TableNameV: btmWarps
-  TableNameVI: btmTeleportIgnored
-  TableNameVII: btmSavePoints
+//Mysql Einstellungen<br>
+Mysql:<br>
+  Status: false<br>
+  Host: 127.0.0.1<br>
+  Port: 3306<br>
+  DatabaseName: database<br>
+  SSLEnabled: false<br>
+  AutoReconnect: true<br>
+  VerifyServerCertificate: false<br>
+  User: admin<br>
+  Password: not_1234567<br>
+  TableNameI: btmHomes<br>
+  TableNameII: btmPortals<br>
+  TableNameIII: btmBack<br>
+  TableNameIV: btmRespawnPoints<br>
+  TableNameV: btmWarps<br>
+  TableNameVI: btmTeleportIgnored<br>
+  TableNameVII: btmSavePoints<br>
 
-#Hier wird deklariert, welche Mechanik und deren Befehle aktiviert werden soll
-Use:
-  Home: true
-  Portal: false
-  RandomTeleport: true
-  RespawnPoint: true
-  SavePoint: true
-  Teleport: true
-  Warp: true
+#Hier wird deklariert, welche Mechanik und deren Befehle aktiviert werden soll<br>
+Use:<br>
+  Home: true<br>
+  Portal: false<br>
+  RandomTeleport: true<br>
+  RespawnPoint: true<br>
+  SavePoint: true<br>
+  Teleport: true<br>
+  Warp: true<br>
 
-//Diese Cooldown in Sekunden, gibt an, wielange der Spieler beim Joinen auf einem Server mit nichts interagieren kann.
+//Diese Cooldown in Sekunden, gibt an, wielange der Spieler beim Joinen auf einem Server mit nichts interagieren kann.<br>
 TPJoinCooldown: 5
 
-//Effekte, welche beim teleport dem Spieler gegeben werden sollen.
-GiveEffects:
-  BACK:
-    Before: true
-    After: true
-  DEATHBACK:
-    Before: true
-    After: true
-  CUSTOM:
-    Before: true
-    After: true
-  HOME:
-    Before: true
-    After: true
-  SAVEPOINT:
-    Before: true
-    After: true
-  TELEPORT:
-    After: true
-  WARP:
-    Before: true
-    After: true
-Effectlist:
-  BACK:
-    Before:
-//40 sind die Ticks. 20 Ticks sind eine Sekunde
-//1 ist die Stufe des Effekts.
-    - FIRE_RESISTANCE;40;1
-    - DAMAGE_RESISTANCE;40;1
-    After:
-    - FIRE_RESISTANCE;40;1
-    - DAMAGE_RESISTANCE;40;1
-  DEATHBACK:
-    Before:
-    - FIRE_RESISTANCE;40;1
-    - DAMAGE_RESISTANCE;40;1
-    After:
-    - FIRE_RESISTANCE;40;1
-    - DAMAGE_RESISTANCE;40;1
-  CUSTOM:
-    Before:
-    - FIRE_RESISTANCE;40;1
-    - DAMAGE_RESISTANCE;40;1
-    After:
-    - FIRE_RESISTANCE;40;1
-    - DAMAGE_RESISTANCE;40;1
-  HOME:
-    Before:
-    - FIRE_RESISTANCE;40;1
-    - DAMAGE_RESISTANCE;40;1
-    After:
-    - FIRE_RESISTANCE;40;1
-    - DAMAGE_RESISTANCE;40;1
-  RANDOMTELEPORT:
-    Before:
-    - FIRE_RESISTANCE;40;1
-    - DAMAGE_RESISTANCE;40;1
-    After:
-    - FIRE_RESISTANCE;40;1
-    - DAMAGE_RESISTANCE;40;1
-  SAVEPOINT:
-    Before:
-    - FIRE_RESISTANCE;40;1
-    - DAMAGE_RESISTANCE;40;1
-    After:
-    - FIRE_RESISTANCE;40;1
-    - DAMAGE_RESISTANCE;40;1
-  TELEPORT:
-    After:
-    - FIRE_RESISTANCE;40;1
-    - DAMAGE_RESISTANCE;40;1
-  WARP:
-    Before:
-    - FIRE_RESISTANCE;40;1
-    - DAMAGE_RESISTANCE;40;1
-    After:
-    - FIRE_RESISTANCE;40;1
-    - DAMAGE_RESISTANCE;40;1
+//Effekte, welche beim teleport dem Spieler gegeben werden sollen.<br>
+GiveEffects:<br>
+  BACK:<br>
+    Before: true<br>
+    After: true<br>
+  DEATHBACK:<br>
+    Before: true<br>
+    After: true<br>
+  CUSTOM:<br>
+    Before: true<br>
+    After: true<br>
+  HOME:<br>
+    Before: true<br>
+    After: true<br>
+  SAVEPOINT:<br>
+    Before: true<br>
+    After: true<br>
+  TELEPORT:<br>
+    After: true<br>
+  WARP:<br>
+    Before: true<br>
+    After: true<br>
+Effectlist:<br>
+  BACK:<br>
+    Before:<br>
+//40 sind die Ticks. 20 Ticks sind eine Sekunde<br>
+//1 ist die Stufe des Effekts.<br>
+    - FIRE_RESISTANCE;40;1<br>
+    - DAMAGE_RESISTANCE;40;1<br>
+    After:<br>
+    - FIRE_RESISTANCE;40;1<br>
+    - DAMAGE_RESISTANCE;40;1<br>
+  DEATHBACK:<br>
+    Before:<br>
+    - FIRE_RESISTANCE;40;1<br>
+    - DAMAGE_RESISTANCE;40;1<br>
+    After:<br>
+    - FIRE_RESISTANCE;40;1<br>
+    - DAMAGE_RESISTANCE;40;1<br>
+  CUSTOM:<br>
+    Before:<br>
+    - FIRE_RESISTANCE;40;1<br>
+    - DAMAGE_RESISTANCE;40;1<br>
+    After:<br>
+    - FIRE_RESISTANCE;40;1<br>
+    - DAMAGE_RESISTANCE;40;1<br>
+  HOME:<br>
+    Before:<br>
+    - FIRE_RESISTANCE;40;1<br>
+    - DAMAGE_RESISTANCE;40;1<br>
+    After:<br>
+    - FIRE_RESISTANCE;40;1<br>
+    - DAMAGE_RESISTANCE;40;1<br>
+  RANDOMTELEPORT:<br>
+    Before:<br>
+    - FIRE_RESISTANCE;40;1<br>
+    - DAMAGE_RESISTANCE;40;1<br>
+    After:<br>
+    - FIRE_RESISTANCE;40;1<br>
+    - DAMAGE_RESISTANCE;40;1<br>
+  SAVEPOINT:<br>
+    Before:<br>
+    - FIRE_RESISTANCE;40;1<br>
+    - DAMAGE_RESISTANCE;40;1<br>
+    After:<br>
+    - FIRE_RESISTANCE;40;1<br>
+    - DAMAGE_RESISTANCE;40;1<br>
+  TELEPORT:<br>
+    After:<br>
+    - FIRE_RESISTANCE;40;1<br>
+    - DAMAGE_RESISTANCE;40;1<br>
+  WARP:<br>
+    Before:<br>
+    - FIRE_RESISTANCE;40;1<br>
+    - DAMAGE_RESISTANCE;40;1<br>
+    After:<br>
+    - FIRE_RESISTANCE;40;1<br>
+    - DAMAGE_RESISTANCE;40;1<br>
 
-//Bestimmt, wann eine Tpa automatisch abgelehnt wird.
+//Bestimmt, wann eine Tpa automatisch abgelehnt wird.<br>
 CancelInviteRun: 30
 
-//Wie lange der Cooldown in Sekunden ist, bevor man wieder /back eingeben kann.
+//Wie lange der Cooldown in Sekunden ist, bevor man wieder /back eingeben kann.<br>
 BackCooldown: 5
 
-//Wie lange man warten muss und wieder eine Tpa akzeptieren zu können.
-TpAcceptCooldown: 3
+//Wie lange man warten muss und wieder eine Tpa akzeptieren zu können.<br>
+TpAcceptCooldown: 3<br>
 DeleteDeathBackAfterUsing: true
 
-//Dies ist die Verzögerung beim Teleport in Millisekunden.
-MinimumTimeBefore:
-  Back: 1000
-  DeathBack: 1000
-  Home: 1000
-  Custom: 1000
-  RandomTeleport: 1000
-  SavePoint: 1000
-  Teleport: 1000
-  Warp: 1000
+//Dies ist die Verzögerung beim Teleport in Millisekunden.<br>
+MinimumTimeBefore:<br>
+  Back: 1000<br>
+  DeathBack: 1000<br>
+  Home: 1000<br>
+  Custom: 1000<br>
+  RandomTeleport: 1000<br>
+  SavePoint: 1000<br>
+  Teleport: 1000<br>
+  Warp: 1000<br>
 
-//Die Economyeinstellungen, wieviel was kosten soll.
-useVault: true
-CostPer:
-  BackRequest: 0.0
-  HomeTeleport: 0.0
-  HomeCreate: 0.0
-  RandomTeleport: 0.0
-  TeleportRequest: 0.0
-  WarpCreate: 0.0
-MustConfirmWarpWhereYouPayForIt: true
+//Die Economyeinstellungen, wieviel was kosten soll.<br>
+useVault: true<br>
+CostPer:<br>
+  BackRequest: 0.0<br>
+  HomeTeleport: 0.0<br>
+  HomeCreate: 0.0<br>
+  RandomTeleport: 0.0<br>
+  TeleportRequest: 0.0<br>
+  WarpCreate: 0.0v
+MustConfirmWarpWhereYouPayForIt: true<br>
 
-//Hier alles zu den Verbotenen Listen. Mehr dazu weiter unten.
-UploadForbiddenAreList: true
-ForbiddenServerHome:
-- hub
-- hubTwo
-ForbiddenWorldHome:
-- hubsworld
-- hubsnethder
-ForbiddenServerRandomTeleport:
-- hub
-- hubTwo
-ForbiddenWorldRandomTeleport:
-- hubsworld
-- hubsnether
-ForbiddenServerTeleport:
-- hub
-- hubTwo
-ForbiddenWorldTeleport:
-- hubsworld
-- hubsnether
-ForbiddenServerWarp:
-- hubsworld
-- hubsnethder
-ForbiddenWorldWarp:
-- hubsworld
-- hubsnethder
-Can:
-  UpdateBackInForbiddenAreas: true
-  UpdateDeathbackInForbiddenAreas: true
+//Hier alles zu den Verbotenen Listen. Mehr dazu weiter unten.<br>
+UploadForbiddenAreList: true<br>
+ForbiddenServerHome:<br>
+- hub<br>
+- hubTwo<br>
+ForbiddenWorldHome:<br>
+- hubsworld<br>
+- hubsnethder<br>
+ForbiddenServerRandomTeleport:<br>
+- hub<br>
+- hubTwo<br>
+ForbiddenWorldRandomTeleport:<br>
+- hubsworld<br>
+- hubsnether<br>
+ForbiddenServerTeleport:<br>
+- hub<br><br>
+- hubTwo<br><br>
+ForbiddenWorldTeleport:<br>
+- hubsworld<br>
+- hubsnether<br>
+ForbiddenServerWarp:<br>
+- hubsworld<br>
+- hubsnethder<br>
+ForbiddenWorldWarp:<br>
+- hubsworld<br>
+- hubsnethder<br>
+Can:<br>
+  UpdateBackInForbiddenAreas: true<br>
+  UpdateDeathbackInForbiddenAreas: true<br>
 
-//Hier alles zum Randomteleport
-RandomTeleport:
-  UseSimpleTarget: true
-  SimpleTarget: farmwelt;spawn_farmwelt_one@-146.5;60;49.5[]-166.5;80;69.5
-  ComplexTarget:
-  - spawn>>wirtschaft;spawn@-1070;60;-76[]-1090;74;-90
-  - spawn>>wirtschaft;spawn@-1083;67;-83()15
-Identifier:
-  Click: click
-  Hover: hover
-Seperator:
-  BetweenFunction: '~'
-  WhithinFuction: '@'
-  Space: +
-  HoverNewLine: ~!~
-MinimumTimeBeforeRandom:
-  Teleport: 2000
+//Hier alles zum Randomteleport<br>
+RandomTeleport:<br>
+  UseSimpleTarget: true<br>
+  SimpleTarget: farmwelt;spawn_farmwelt_one@-146.5;60;49.5[]-166.5;80;69.5<br>
+  ComplexTarget:<br>
+  - spawn>>wirtschaft;spawn@-1070;60;-76[]-1090;74;-90<br>
+  - spawn>>wirtschaft;spawn@-1083;67;-83()15<br>
+Identifier:<br>
+  Click: click<br>
+  Hover: hover<br>
+Seperator:<br>
+  BetweenFunction: '~'<br>
+  WhithinFuction: '@'<br>
+  Space: +<br>
+  HoverNewLine: ~!~<br>
+MinimumTimeBeforeRandom:<br>
+  Teleport: 2000<br>
 
 
 ***
