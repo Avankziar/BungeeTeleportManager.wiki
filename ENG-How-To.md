@@ -77,7 +77,7 @@ Now to the actual procedures:
 |Warp is without permission, with password, but without costs, not hidden|Member|You don't need to enter a password. By being a member you will be teleported easily.
 ||No member|If you don't know the password, or don't enter it correctly, you can't teleport.|
 |Warp is without permission, without password, but with costs, not hidden|Member|You can simply teleport. There are no costs deducted.
-||No Member|You have to pay before teleporting, as well as if the config is true for "MustConfirmWarpWhereYouPayForIt", the player has to add "confirm" as an argument.
+||No Member|You have to pay before teleporting, as well as if the config is true for "MustConfirmWarpWhereYouPayForIt", the player has to add "confirm" or "bestätigen" as an argument.
 |Warp is without permission, without password, without cost, but Hidden|Member|Can teleport.|
 ||No member|Cannot teleport. As well as the warp will not be displayed as a tab suggestion.|
 
