@@ -33,8 +33,8 @@ Die config.yml ist die Haupteinstellungsdatei für das Plugin. Hier nun eine Erk
 
 >//Mysql Einstellungen<br>
 >Mysql:<br>
->  Status: false<br>
->  Host: 127.0.0.1<br>
+>  Status: false
+>  Host: 127.0.0.1
 >  Port: 3306<br>
 >  DatabaseName: database<br>
 >  SSLEnabled: false<br>
