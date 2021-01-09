@@ -16,39 +16,39 @@ Die config.yml ist die Haupteinstellungsdatei für das Plugin. Hier nun eine Erk
 
 >//Hier werden die PermissionLevel eingestellt. Mehr dazu bei PermissionLevels.<br>
 >UseGlobalPermissionLevel: false<br>
-UseServerPermissionLevel: true<br>
-UseWorldPermissionLevel: false<br>
-ServerClusterActive: false<br>
-ServerCluster: wirtschaftsbereich<br>
-ServerClusterList:<br>
-- hub<br>
-- hub_nether<br>
-WorldClusterActive: false<br>
-WorldClusterList:<br>
-- hubCluster<br>
-- farmweltCluster<br>
-hubCluster:<br>
-- hubWorld<br>
-- hubNether<br>
+>UseServerPermissionLevel: true<br>
+>UseWorldPermissionLevel: false<br>
+>ServerClusterActive: false<br>
+>ServerCluster: wirtschaftsbereich<br>
+>ServerClusterList:<br>
+>- hub<br>
+>- hub_nether<br>
+>WorldClusterActive: false<br>
+>WorldClusterList:<br>
+>- hubCluster<br>
+>- farmweltCluster<br>
+>hubCluster:<br>
+>- hubWorld<br>
+>- hubNether<br>
 
-//Mysql Einstellungen<br>
-Mysql:<br>
-  Status: false<br>
-  Host: 127.0.0.1<br>
-  Port: 3306<br>
-  DatabaseName: database<br>
-  SSLEnabled: false<br>
-  AutoReconnect: true<br>
-  VerifyServerCertificate: false<br>
-  User: admin<br>
-  Password: not_1234567<br>
-  TableNameI: btmHomes<br>
-  TableNameII: btmPortals<br>
-  TableNameIII: btmBack<br>
-  TableNameIV: btmRespawnPoints<br>
-  TableNameV: btmWarps<br>
-  TableNameVI: btmTeleportIgnored<br>
-  TableNameVII: btmSavePoints<br>
+>//Mysql Einstellungen<br>
+>Mysql:<br>
+>  Status: false<br>
+>  Host: 127.0.0.1<br>
+>  Port: 3306<br>
+>  DatabaseName: database<br>
+>  SSLEnabled: false<br>
+>  AutoReconnect: true<br>
+>  VerifyServerCertificate: false<br>
+>  User: admin<br>
+>  Password: not_1234567<br>
+>  TableNameI: btmHomes<br>
+>  TableNameII: btmPortals<br>
+>  TableNameIII: btmBack<br>
+>  TableNameIV: btmRespawnPoints<br>
+>  TableNameV: btmWarps<br>
+>  TableNameVI: btmTeleportIgnored<br>
+>  TableNameVII: btmSavePoints<br>
 
 #Hier wird deklariert, welche Mechanik und deren Befehle aktiviert werden soll<br>
 Use:<br>
