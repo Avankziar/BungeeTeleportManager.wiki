@@ -6,16 +6,16 @@ Die config.yml ist die Haupteinstellungsdatei für das Plugin. Hier nun eine Erk
 
 ***
 
-//Hier ist die Sprachangabe. GER für Deutsch und ENG für Englisch. Für alle anderen Sprachen siehe bei Sprachen.<br>
-Language: GER<br>
-Prefix: '&7[&dBungeeTeleportManager&7] &r'<br>
-Bungee: true<br>
+>//Hier ist die Sprachangabe. GER für Deutsch und ENG für Englisch. Für alle anderen Sprachen siehe bei Sprachen.<br>
+>Language: GER<br>
+>Prefix: '&7[&dBungeeTeleportManager&7] &r'<br>
+>Bungee: true<br>
 
-//Das hier ist der Servername des Spigotserver, wie er auf Bungeecord heißt.<br>
-ServerName: wirtschaft
+>//Das hier ist der Servername des Spigotserver, wie er auf Bungeecord heißt.<br>
+>ServerName: wirtschaft
 
-//Hier werden die PermissionLevel eingestellt. Mehr dazu bei PermissionLevels.<br>
-UseGlobalPermissionLevel: false<br>
+>//Hier werden die PermissionLevel eingestellt. Mehr dazu bei PermissionLevels.<br>
+>UseGlobalPermissionLevel: false<br>
 UseServerPermissionLevel: true<br>
 UseWorldPermissionLevel: false<br>
 ServerClusterActive: false<br>
