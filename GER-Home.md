@@ -76,6 +76,34 @@ Einer der Standart Mechaniken beim Teleport. Die Homes sind dafür da, Spieler i
 |Benötigt Bestätigung bei möglichen Kosten|Nein|
 |Nutzt Verbotene Listen|Ja|
 
+## RandomTeleport
+Der RandomTeleport ist ein pro Server bzw. Welt eingestellte Config. Dort können ein bis mehrere ZielLocations angegeben werden. Mehr dazu bei How To.
+|Beschreibung||
+| ------------- | ------------- |
+|Nutzt PermissionLevel und Cluster|Nein|
+|Mysql-Basierend|Nein|
+|Per Config ausschaltbar|Ja|
+|Gibt Effekte Vor und nach Teleport|Ja|
+|Einstellbarer Befehlscooldown|Nein|
+|Einstellbarer Zeitverzug vor dem Teleport|Ja|
+|Zugriff auf Economy|Ja|
+|Benötigt Bestätigung bei möglichen Kosten|Nein|
+|Nutzt Verbotene Listen|Ja|
+
+## Savepoint
+Die Savepoints sind vom Server bereitgestellte individuelle Teleportpunkte. Diese sind als wortwörtliche Speicherpunkte zu verstehen, die für Jumpn Runs oder ähnliches per Commandblock eingestellt werde können. Savepoints können überschrieben sowie gezielt gelöscht werden.
+|Beschreibung||
+| ------------- | ------------- |
+|Nutzt PermissionLevel und Cluster|Nein|
+|Mysql-Basierend|Ja|
+|Per Config ausschaltbar|Ja|
+|Gibt Effekte Vor und nach Teleport|Ja|
+|Einstellbarer Befehlscooldown|Nein|
+|Einstellbarer Zeitverzug vor dem Teleport|Ja|
+|Zugriff auf Economy|Nein|
+|Benötigt Bestätigung bei möglichen Kosten|Nein|
+|Nutzt Verbotene Listen|Nein|
+
 ## Teleport Request
 Auch bekannt unter "Tpa" sind Teleportanfragen von Spieler an Spieler. Dabei unterscheidet man von Spieler A zu B, wobei A angefragt hat. Sowie den umgekehrten Fall Spieler B zu A, wobei auch wieder A angefragt hat.<br>
 Das wichtigste hier ist jedoch, dass der angefragte Spieler dies auch akzeptieren muss, bevor der Teleport stattfindet kann.<br>
