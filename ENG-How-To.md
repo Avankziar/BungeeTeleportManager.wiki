@@ -313,6 +313,17 @@ Now to the actual procedures:
 
 Keep in mind though, you must have Vault on in the config, otherwise the price will be ignored.
 
+# BTM-Events & Hooks
+The plugin automatically connects to Vault. For this purpose, if the AdvanceEconomyPlus plugin is installed, the costs incurred when creating Homes and Warp and using them are entered in the two logs.
+
+The plugin also has an api for this purpose. Simply call one of the two events that the plugin provides. Both events are listened to by the plugin itself and are also teleported across servers.
+
+Both events act with the EventPrority.HIGHEST, so it is the last one. So you can cancel them if you want to. But plugin internal teleportations to homes and warps are not yet processed in events.
+```
+Bukkit.getPluginManager().callEvent(new PlayerTeleportToPlayerEvent(player, toPlayerUUID, toPlayername));
+Bukkit.getPluginManager().callEvent(new PlayerTeleportToPositionEvent(player, server, location,preMmessage, postMessage));
+```
+
 # Yaml Click- and HoverEvents
 In the config.yml there are different separators and identifiers. Of course you can use them, but here I refer to the defaults.
 
