@@ -16,9 +16,9 @@ Alle Mechaniken, außer Back und Deathback, sowie deren Befehle können per Conf
 Desweiteren sind alle Mechaniken mit einem Vorher und Nachher "GiveEffect" Methode ausgestattet, welche aber per Config natürlich auch deaktiviert werden kann.<br>
 Auch haben alle Mechaniken einen einstellbaren Delay, wann man teleportiert wird. Per Bypass Permission kann dies umgangen werden, jedoch ist der Minimum Cooldown auf 25 Millisekunden eingestellt, dies ist deshalb so eingerichtet, dass der Server mindestens 1 Tick hat um reagieren zu können.<br>
 Falls ein Economy-System und Vault eingestellt sind, kann man für alle außer Deathback und Tp (Tpa geht!) Geld fordern. Jedoch wird NUR bei Warps eine Bestätigung eingefordert!<br>
-Eine weitere Einstellmöglichkeit sind PermissionsLevel sowie deren Cluster. Mehr dazu hier (Link fehlt noch)<br>
-Zuletzt gibt es noch die Verbotenen Listen. Siehe dafür hier! (Link fehlt noch)<br>
-Um zum Anfang der Config zu gehen, klicke hier! (Link fehlt noch)<br>
+Eine weitere Einstellmöglichkeit sind PermissionsLevel sowie deren Cluster. [Mehr dazu hier!](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#permissionlevel)<br>
+Zuletzt gibt es noch die Verbotenen Listen. [Siehe dafür hier!](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#forbidden-list)<br>
+Um zum Anfang der Config zu gehen, [klicke hier!](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#config)<br>
 
 ## Back
 Diese Mechanik ist die Möglichkeit an seinem letzten Ort zurück zu kehren, von wo aus man sich zuletzt teleportiert hat. Somit ist es eine direkter Support vom Server für die Spieler. Jeder Spieler kann nur ein Back haben.
@@ -135,7 +135,7 @@ Auch bekannt als gezwungener Teleport bzw. der eigentliche Standartteleport. Den
 |Nutzt Verbotene Listen|Ja|
 
 # Warp
-Die Warps reihen sich in die klassischen Teleportmechaniken ein. Anderes als die Homes, welche nur individuelle Teleportpunkte für die Spieler selbst bereit stellen, sind Warps öffentlich nutzbare Teleportpunkte. Sie sind jedoch mit dem Hintergrund geschrieben worden, damit auch normale Spieler sich Warps setzten können. Bedeutet, Warps besitzten Mitgliedslisten, Blacklisten, Kosten pro Warpteleport, Passwörter, können einen Eigentümer haben (muss aber nicht sein), können aber auch mit Permissions belegt werden sowie können sie als "versteckt" werden. Um alles im Detail zu beschreiben, siehe hier! (Link fehlt noch)
+Die Warps reihen sich in die klassischen Teleportmechaniken ein. Anderes als die Homes, welche nur individuelle Teleportpunkte für die Spieler selbst bereit stellen, sind Warps öffentlich nutzbare Teleportpunkte. Sie sind jedoch mit dem Hintergrund geschrieben worden, damit auch normale Spieler sich Warps setzten können. Bedeutet, Warps besitzten Mitgliedslisten, Blacklisten, Kosten pro Warpteleport, Passwörter, können einen Eigentümer haben (muss aber nicht sein), können aber auch mit Permissions belegt werden sowie können sie als "versteckt" werden. Um alles im Detail zu beschreiben, [siehe hier!](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#warp)
 |Beschreibung||
 | ------------- | ------------- |
 |Nutzt PermissionLevel und Cluster|Ja|
