@@ -1,6 +1,231 @@
 # Preface
 More complex sub-mechanics are explained here.
 
+# Config
+```
+Language: ENG #Language Included are GER and ENG, for all other languages see at Languages
+Prefix: '&7[&dBungeeTeleportManager&7] &r'
+Bungee: true
+ServerName: hub //The name of the spigot server, as it is called on Bungeecord.
+
+//From here the PermissionLevels start. More about this in Permissionlevel below.
+UseGlobalPermissionLevel: true
+UseServerPermissionLevel: true
+UseWorldPermissionLevel: true
+ServerClusterActive: false
+ServerCluster: economyrange
+ServerClusterList:
+- hub
+- hubTwo
+WorldClusterActive: false
+WorldClusterList:
+- hubCluster
+- farmworldCluster
+hubCluster:
+- hubWorld
+- hubNether
+farmworldCluster:
+- farmworld_1
+- farmworld_2
+
+//Mysql and so
+mysql:
+  Status: false
+  host: 127.0.0.1
+  Port: 3306
+  DatabaseName: mydatabase
+  SSLEnabled: false
+  AutoReconnect: true
+  VerifyServerCertificate: false
+  User: admin
+  Password: not_0123456789
+  TableNameI: btmHomes
+  TableNameII: btmPortals
+  TableNameIII: btmBack
+  TableNameIV: btmRespawnPoints
+  TableNameV: btmWarps
+  TableNameVI: btmTeleportIgnored
+  TableNameVII: btmSavePoints
+
+//Here you can set which mechanics and their associated commands should be used. Portal and respawnpoint are without function
+Use:
+  Home: true
+  Portal: false
+  RandomTeleport: true
+  RespawnPoint: true
+  SavePoint: true
+  Teleport: true
+  Warp: true
+
+//The number of seconds for which the player cannot interact with anything after the server join.
+TPJoinCooldown: 5
+
+//Here you can set all effects that should be given to the player during teleportation.
+GiveEffects:
+  BACK:
+    Before: true
+    After: true
+  DEATHBACK:
+    Before: true
+    After: true
+  CUSTOM:
+    Before: true
+    After: true
+  HOME:
+    Before: true
+    After: true
+  SAVEPOINT:
+    Before: true
+    After: true
+  TELEPORT:
+    After: true
+  WARP:
+    Before: true
+    After: true
+Effectlist:
+  BACK:
+    Before:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+  DEATHBACK:
+    Before:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+  CUSTOM:
+    Before:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+  HOME:
+    Before:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+  RANDOMTELEPORT:
+    Before:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+  SAVEPOINT:
+    Before:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+  TELEPORT:
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+  WARP:
+    Before:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+    After:
+    - FIRE_RESISTANCE;40;1
+    - DAMAGE_RESISTANCE;40;1
+
+//The number in seconds when a Tpa request should run.
+CancelInviteRun: 15
+
+//The number in seconds how long you have to wait to be able to enter /back again.
+BackCooldown: 5
+
+//The number in seconds how fast to accept Tpa.
+TpAcceptCooldown: 3
+
+//The setting whether the deathback should be deleted after use.
+DeleteDeathBackAfterUsing: true
+
+//Here are all delays in milliseconds that occur before the teleport.
+MinimumTimeBefore:
+  Back: 2000
+  DeathBack: 2000
+  Custom: 2000
+  Home: 2000
+  RandomTeleport: 2000
+  SavePoint: 2000
+  Teleport: 2000
+  Warp: 2000
+
+//All Economy Things
+useVault: true
+CostPer:
+  BackRequest: 100.0
+  HomeTeleport: 100.0
+  HomeCreate: 1000.0
+  RandomTeleport: 100.0
+  TeleportRequest: 100.0
+  WarpCreate: 9142.0
+MustConfirmWarpWhereYouPayForIt: true
+
+// Still without function
+NotifyPlayerWhenUseHome: false
+NotifyPlayerWhenUseTPA: true
+
+//Banned lists. More on this below.
+//If false, then the server will NOT upload the Forbidden lists on Bungeecord!
+UploadForbiddenAreList: true
+ForbiddenServerHome:
+- hub
+- hubTwo
+ForbiddenWorldHome:
+- hubsworld
+- hubsnethder
+ForbiddenServerRandomTeleport:
+- hub
+- hubTwo
+ForbiddenWorldRandomTeleport:
+- hubsworld
+- hubsnether
+ForbiddenServerTeleport:
+- hub
+- hubTwo
+ForbiddenWorldTeleport:
+- hubsworld
+- hubsnether
+ForbiddenServerWarp:
+- hubsworld
+- hubsnethher
+ForbiddenWorldWarp:
+- hubsworld
+- hubsnethder
+//Extra Boolean to define if Back and Deathback in forbidden worlds/servers are updated at all. Does NOT apply to SavePoints.
+Can:
+  UpdateBackInForbiddenAreas: true
+  UpdateDeathbackInForbiddenAreas: true
+
+//RandomTeleport. More on this below.
+RandomTeleport:
+  UseSimpleTarget: true
+  SimpleTarget: ServerTarget;WorldTarget@500;50;500[]-500;255;-500
+  ComplexTarget:
+  - WorldOne>>ServerTarget;WorldTarget@500;50;500[]-500;255;-500
+  - WorldTwo>>ServerTarget;WorldTarget@500;50;500()50
+
+//Do not touchy!
+Identifier:
+  Click: click
+  Hover: hover
+Seperator:
+  BetweenFunction: '~'
+  WhithinFuction: '@'
+  Space: +
+  HoverNewLine: ~!~
+```
+
 # Languages
 In total about 450 languages are supported but only English and German are included by default. If you use other languages, feel free to send me your translation and I will add it.
 Here a pictorial indication, which languages are supported:
