@@ -92,6 +92,34 @@ While the tpas are not mysql based, there is a table for TeleportsIgnore. Means,
 |Requires confirmation on possible costs|No|
 |Uses forbidden lists|Yes|
 
+## RandomTeleport
+The RandomTeleport is a Config set per server or world. One or more target locations can be specified there. More about this at How To.
+|Description
+| ------------- | ------------- |
+|Uses PermissionLevel and Cluster|No|
+|Mysql-Based|No|
+|Can be disabled by config|Yes|
+|Gives effects before and after teleport|Yes|
+|Adjustable command cooldown|No|
+|Adjustable time delay before teleport|Yes|
+|Access to Economy|Yes|
+|Requires confirmation on possible costs|No|
+|Uses Forbidden Lists|Yes|
+
+## Savepoint
+Savepoints are individual teleport points provided by the server. These are to be understood as literal savepoints, which can be set for jumpn runs or similar by command block. Savepoints can be overwritten or deleted.
+|Description
+| ------------- | ------------- |
+|Uses PermissionLevel and Cluster|No|
+|Mysql-based|Yes|
+|Per Config disableable|Yes|
+|Gives effects before and after teleport|Yes|
+|Adjustable command cooldown|No|
+|Adjustable time delay before teleport|Yes|
+|Access to Economy|No|
+|Requires confirmation on possible costs|No|
+|Uses Forbidden Lists|No|
+
 ## Teleport
 Also known as forced teleport or the actual standard teleport. Because unlike the Tpa, no one has to accept anything here. As soon as the command is sent, teleportation takes place. But also different from the Tpa, but also a specific location can be controlled by the specifications of server, world, x, y, z etc..
 | description||
