@@ -46,6 +46,21 @@ The mechanic has no commands, at least not directly from BTM. Here are the comma
 |/tpaignore &lt;player name&gt;|Places the player on the personal teleport request owner list. All future requests from this player, will be automatically denied|
 |/tpaignorelist|Lists all players on the teleport request assignor list. |
 
+# RandomTeleport
+|Use|Description|
+|---------|---------|
+|/randomteleport|Teleports the player to a random location (Which are defined by config)|
+
+# SavePoint
+|usage|description|
+|---------|---------|
+|/savepoint [SavePoinName] [PlayerName]|Teleports the player to his last savepoint or to the specified savepoint. Addition, if you specify the player name, you teleport to the player's SavePoint.|
+|/savepoints [page number] [player name]|Displays the own savepoints or the savepoints of the specified player.|
+|/savepointlist [page number]|Displays all savepoints.|
+|/savepointcreate &lt;Player&gt; &lt;Savepointname&gt; [&lt;Server&gt; &lt;World&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt; &lt;Yaw&gt; &lt;Pitch&gt;]| Creates the savepoint for the player. Is console compatible.
+|/savepointdelte &lt;Player&gt; [Savepointname]|Deletes all savepoints of a player or only the specified savepoint of the player.|
+|/savepointcreate &lt;Server&gt; &lt;World|Deletes all savepoints on server x and world y.|
+
 # Tp
 |usage|description|
 |---------|---------|
