@@ -319,31 +319,31 @@ In the config.yml there are different separators and identifiers. Of course you 
 ClickEvent:
 A Click Event, is when you click on a word or phrase with your mouse and then either a web page is called, a command is executed or something is suggested in your chat line. You can read about the actions here.
 
-By default a ClickEvent looks like this:
-§c/dsgvolink~click@RUN_COMMAND@/dsgvolink
-The separator between the functions is the ~ symbol.
-The separator in the function is the @ symbol.
-The §c/dsgvolink is the displayed word in the chat.
-click@RUN_COMMAND@/dsgvolink is the actual click event.
-The click is the recognition word for the ClickEvent.
-The RUN_COMMAND is the action that the ClickEvent should do. In this case a command should be executed directly.
-The last part /dsgvolink is what is to be executed as a command.
+By default a ClickEvent looks like this:<br>
+`§c/dsgvolink~click@RUN_COMMAND@/dsgvolink`<br>
+The separator between the functions is the ~ symbol.<br>
+The separator in the function is the @ symbol.<br>
+The §c/dsgvolink is the displayed word in the chat.<br>
+`click@RUN_COMMAND@/dsgvolink` is the actual click event.<br>
+The click is the recognition word for the ClickEvent.<br>
+The RUN_COMMAND is the action that the ClickEvent should do. In this case a command should be executed directly.<br>
+The last part /dsgvolink is what is to be executed as a command.<br>
 
-HoverEvent:
+HoverEvent:<br>
 A hover event is a text which is displayed over the chat message when you hover the mouse over the word or phrase. You can read about the actions here. But only the SHOW_TEXT is supported.
 
-By default a HoverEvent looks like this:
-§c/dsgvolink~hover@SHOW_TEXT@Hover.Message.LineTwo
-The separator between the functions is the ~ symbol.
-The separator in the function is the @ symbol.
-The §c/dsgvolink is the displayed word in the chat.
-The hover is the recognition word for the HoverEvent.
-The SHOW_TEXT is the action of the hover.
+By default a HoverEvent looks like this:<br>
+`§c/dsgvolink~hover@SHOW_TEXT@Hover.Message.LineTwo`<br>
+The separator between the functions is the ~ symbol.<br>
+The separator in the function is the @ symbol.<br>
+The §c/dsgvolink is the displayed word in the chat.<br>
+The hover is the recognition word for the HoverEvent.<br>
+The SHOW_TEXT is the action of the hover.<br>
 The Hover.Message.LineTwo is the file path which HoverMessage should be displayed. If this path is incorrect, it will throw a null pointer error in the console.
 
-HoverEvent New Line:
+HoverEvent New Line:<br>
 You can reach in hover messages new line with a certain separator.
 
-By default it looks like this:
-&eClick here to execute the command &c/dsgvolink &directly.~!~&eThis will redirect you to the DSGVO guidelines.
+By default it looks like this:<br>
+&eClick here to execute the command &c/dsgvolink &edirectly.~!~&eThis will redirect you to the DSGVO guidelines.<br>
 The combination symbol ~!~ means a new line. But beware, a new line can currently only be created in a HoverEvent.
