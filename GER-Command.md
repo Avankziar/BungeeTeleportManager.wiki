@@ -46,8 +46,8 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 |/savepoints [Seitenzahl] [Spielername]|Zeigt die eigenen Savepoints oder die Savepoints des angegebenen Spieler an.|
 |/savepointlist [Seitenzahl]|Zeigt alle Savepoints an.|
 |/savepointcreate &lt;Spieler&gt; &lt;Savepointname&gt; [&lt;Server&gt; &lt;Welt&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt; &lt;Yaw&gt; &lt;Pitch&gt;]| Erstellt den Savepoint für den Spieler. Ist consolenfähig.|
-|/savepointdelte &lt;Spieler&gt; [Savepointname]|Löscht all Savepoints eines Spieler oder nur den angegebenen Savepoint des Spielers.|
-|/savepointcreate &lt;Server&gt; &lt;World|Löscht alle Savepoint auf Server x und Welt y.|
+|/savepointdelete &lt;Spieler&gt; [Savepointname]|Löscht all Savepoints eines Spieler oder nur den angegebenen Savepoint des Spielers.|
+|/savepointdeleteall &lt;Server&gt; &lt;World|Löscht alle Savepoint auf Server x und Welt y.|
 
 # Tpa
 |Benutzung|Beschreibung|
