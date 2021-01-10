@@ -312,3 +312,38 @@ Nun zu den eigenlichen Abläufen:
 ||Kein Mitglied|Kann sich nicht teleportieren. Sowie der Warp wird nicht als Tabvorschlag angezeigt.|
 
 Bedenkt aber, man muss in der Config Vault an haben, sonst wird der Preis ignoriert.
+
+# Yaml Click- and HoverEvents
+In den config.yml sind verschiedene Seperatoren und Erkennungszeichen vorhanden. Diese könnt ihr natürlich verwändern, jedoch beziehe ich mich hier auf die Defaults.
+
+ClickEvent:
+Ein Click Event, ist wenn man auf ein Wort oder Satz mit der Maus klick und dann entweder eine Webseite aufgerufen wird, ein Befehl ausgeführt wird oder etwas in deine ChatZeile vorgeschlagen wird. Die Aktionen kannst du hier nach lesen.
+
+Bei Default sie ein ClickEvent so aus:
+§c/dsgvolink~click@RUN_COMMAND@/dsgvolink
+Der Seperator zwischen den Funktionen ist das ~ Symbol.
+Der Seperator in den Funktion ist das @ Symbol.
+Das §c/dsgvolink ist dabei das angezeigte Wort im Chat.
+click@RUN_COMMAND@/dsgvolink ist das eigentliche ClickEvent.
+Das click ist das Erkennungswort für das ClickEvent.
+Das RUN_COMMAND ist die Aktion, welche das ClickEvent machen soll. In diesem Fall soll ein ein Befehl direkt ausführen.
+Der letzte Teil /dsgvolink ist das was als Befehl ausgeführt werden soll.
+
+HoverEvent:
+Ein Hover Event ist ein Text welcher über der Chat Nachricht angezeigt wird, wenn man mit der Maus über das Wort oder den Satz "hovert". Die Aktionen kannst du hier nach lesen. Jedoch wird nur das SHOW_TEXT unterstützt.
+
+Bei Default sieht ein HoverEvent so aus:
+§c/dsgvolink~hover@SHOW_TEXT@Hover.Message.LineTwo
+Der Seperator zwischen den Funktionen ist das ~ Symbol.
+Der Seperator in den Funktion ist das @ Symbol.
+Das §c/dsgvolink ist dabei das angezeigte Wort im Chat.
+Das hover ist das Erkennungswort für das HoverEvent.
+Das SHOW_TEXT ist die Aktion des Hovers.
+Der Hover.Message.LineTwo ist der Datei-Pfad welche HoverMessage angezeigt werden soll. Ist dieser Pfad fehlerhaft, wird es ein Nullpointer Fehler in der Konsole werfen.
+
+HoverEvent Neue Linie:
+Man kann in Hover Nachrichten neue Linie mit einem bestimmten Seperator erreichen.
+
+Bei Default sieht das so aus:
+&eKlicke hier um den Befehl &c/dsgvolink &edirekt auszuführen.~!~&eDieses leitet dich dann zu den DSGVO Richtlinien weiter.
+Dabei bedeutet das Kombinationssymbol ~!~ eine Neue Linie. Aber Achtung, eine neue Linie, kann derzeit nur in einem HoverEvent erzeugt werden.
