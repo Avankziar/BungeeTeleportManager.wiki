@@ -1,6 +1,11 @@
 # Preface
 More complex sub-mechanics are explained here.
 
+# Languages
+In total about 450 languages are supported but only English and German are included by default. If you use other languages, feel free to send me your translation and I will add it.
+Here a pictorial indication, which languages are supported:
+![ISO639-2B](https://user-images.githubusercontent.com/48923414/103370012-fab64d80-4acb-11eb-9b3f-3e7a133d0e4c.JPG)
+
 # Forbidden List
 With the Forbidden Lists there are two different tasks. Once the prevent, that e.g. Homes and Warps can be created on world x and server y. On the other hand it can be controlled when the back and deathback should be saved.
 
