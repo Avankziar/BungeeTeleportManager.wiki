@@ -150,13 +150,11 @@ Warps join the classic teleport mechanics. Unlike homes, which only provide indi
 
 # Planned mechanics
 Here all mechanics are listed, which are still in planning.
-* SavePoints
-* RandomTeleport
-* EntityTeleport
-* EntityTransport
-* Portals
 * Firstspawn
 * Respawn
 * Deathzone
 * Deathplan
 * Bedspawn
+* EntityTeleport
+* EntityTransport
+* Portals
