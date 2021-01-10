@@ -1,6 +1,12 @@
 # Vorwort
 Hier werden komplexeren Teilmechaniken erklärt.
 
+# Config
+```
+Testen tun
+Die Besten
+```
+
 # Sprachen
 Insgesamt werden etwa 450 Sprachen unterstützt aber nur Deutsch und Englisch sind von Haus aus dabei. Wenn Ihr andere Sprachen nutzt, so könnt ihr mir gerne eure Übersetztung zukommen lassen, dann pflege ich sie ein.
 Hier eine bildliche Angabe, welche Sprachen unterstützt werden:
