@@ -319,31 +319,31 @@ In den config.yml sind verschiedene Seperatoren und Erkennungszeichen vorhanden.
 ClickEvent:
 Ein Click Event, ist wenn man auf ein Wort oder Satz mit der Maus klick und dann entweder eine Webseite aufgerufen wird, ein Befehl ausgeführt wird oder etwas in deine ChatZeile vorgeschlagen wird. Die Aktionen kannst du hier nach lesen.
 
-Bei Default sie ein ClickEvent so aus:
-§c/dsgvolink~click@RUN_COMMAND@/dsgvolink
-Der Seperator zwischen den Funktionen ist das ~ Symbol.
-Der Seperator in den Funktion ist das @ Symbol.
-Das §c/dsgvolink ist dabei das angezeigte Wort im Chat.
-click@RUN_COMMAND@/dsgvolink ist das eigentliche ClickEvent.
-Das click ist das Erkennungswort für das ClickEvent.
-Das RUN_COMMAND ist die Aktion, welche das ClickEvent machen soll. In diesem Fall soll ein ein Befehl direkt ausführen.
+Bei Default sie ein ClickEvent so aus:<br>
+`§c/dsgvolink~click@RUN_COMMAND@/dsgvolink`<br>
+Der Seperator zwischen den Funktionen ist das ~ Symbol.<br>
+Der Seperator in den Funktion ist das @ Symbol.<br>
+Das §c/dsgvolink ist dabei das angezeigte Wort im Chat.<br>
+`click@RUN_COMMAND@/dsgvolink` ist das eigentliche ClickEvent.<br>
+Das click ist das Erkennungswort für das ClickEvent.<br>
+Das RUN_COMMAND ist die Aktion, welche das ClickEvent machen soll. In diesem Fall soll ein ein Befehl direkt ausführen.<br>
 Der letzte Teil /dsgvolink ist das was als Befehl ausgeführt werden soll.
 
-HoverEvent:
+HoverEvent:<br>
 Ein Hover Event ist ein Text welcher über der Chat Nachricht angezeigt wird, wenn man mit der Maus über das Wort oder den Satz "hovert". Die Aktionen kannst du hier nach lesen. Jedoch wird nur das SHOW_TEXT unterstützt.
 
-Bei Default sieht ein HoverEvent so aus:
-§c/dsgvolink~hover@SHOW_TEXT@Hover.Message.LineTwo
-Der Seperator zwischen den Funktionen ist das ~ Symbol.
-Der Seperator in den Funktion ist das @ Symbol.
-Das §c/dsgvolink ist dabei das angezeigte Wort im Chat.
-Das hover ist das Erkennungswort für das HoverEvent.
-Das SHOW_TEXT ist die Aktion des Hovers.
+Bei Default sieht ein HoverEvent so aus:<br>
+`§c/dsgvolink~hover@SHOW_TEXT@Hover.Message.LineTwo`<br>
+Der Seperator zwischen den Funktionen ist das ~ Symbol.<br>
+Der Seperator in den Funktion ist das @ Symbol.<br>
+Das §c/dsgvolink ist dabei das angezeigte Wort im Chat.<br>
+Das hover ist das Erkennungswort für das HoverEvent.<br>
+Das SHOW_TEXT ist die Aktion des Hovers.<br>
 Der Hover.Message.LineTwo ist der Datei-Pfad welche HoverMessage angezeigt werden soll. Ist dieser Pfad fehlerhaft, wird es ein Nullpointer Fehler in der Konsole werfen.
 
-HoverEvent Neue Linie:
+HoverEvent Neue Linie:<br>
 Man kann in Hover Nachrichten neue Linie mit einem bestimmten Seperator erreichen.
 
-Bei Default sieht das so aus:
-&eKlicke hier um den Befehl &c/dsgvolink &edirekt auszuführen.~!~&eDieses leitet dich dann zu den DSGVO Richtlinien weiter.
+Bei Default sieht das so aus:<br>
+&eKlicke hier um den Befehl &c/dsgvolink &edirekt auszuführen.~!~&eDieses leitet dich dann zu den DSGVO Richtlinien weiter.<br>
 Dabei bedeutet das Kombinationssymbol ~!~ eine Neue Linie. Aber Achtung, eine neue Linie, kann derzeit nur in einem HoverEvent erzeugt werden.
