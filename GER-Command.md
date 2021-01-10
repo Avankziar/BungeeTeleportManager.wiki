@@ -34,6 +34,21 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 |/homeliste [Seitenzahl] [Server Oder Welt]|Zeigt alle Homes an. Filterbar nach Server oder Weltnamen|
 |/homesdeleteserverworld &lt;Server&gt; &lt;Welt&gt;|Löscht alle Homes auf dem spezifizierten Server und Welt. (Beispiel: Farmweltresets!)|
 
+# RandomTeleport
+|Benutzung|Beschreibung|
+|---------|---------|
+|/randomteleport|Teleportiert den Spieler zu einer zufälligen Location (Welche per config definiert wurden)|
+
+# SavePoint
+|Benutzung|Beschreibung|
+|---------|---------|
+|/savepoint [SavePoinName] [Spielername]|Teleport den Spieler zu seinem letzten oder dem angegebenen Savepoint. Zusatz, bei Angabe des Spielernamens teleportiert man sich zu dem SavePoint des Spielers.|
+|/savepoints [Seitenzahl] [Spielername]|Zeigt die eigenen Savepoints oder die Savepoints des angegebenen Spieler an.|
+|/savepointlist [Seitenzahl]|Zeigt alle Savepoints an.|
+|/savepointcreate &lt;Spieler&gt; &lt;Savepointname&gt; [&lt;Server&gt; &lt;Welt&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt; &lt;Yaw&gt; &lt;Pitch&gt;]| Erstellt den Savepoint für den Spieler. Ist consolenfähig.|
+|/savepointdelte &lt;Spieler&gt; [Savepointname]|Löscht all Savepoints eines Spieler oder nur den angegebenen Savepoint des Spielers.|
+|/savepointcreate &lt;Server&gt; &lt;World|Löscht alle Savepoint auf Server x und Welt y.|
+
 # Tpa
 |Benutzung|Beschreibung|
 |---------|---------|
