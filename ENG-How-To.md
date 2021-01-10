@@ -312,3 +312,38 @@ Now to the actual procedures:
 ||No member|Cannot teleport. As well as the warp will not be displayed as a tab suggestion.|
 
 Keep in mind though, you must have Vault on in the config, otherwise the price will be ignored.
+
+# Yaml Click- and HoverEvents
+In the config.yml there are different separators and identifiers. Of course you can use them, but here I refer to the defaults.
+
+ClickEvent:
+A Click Event, is when you click on a word or phrase with your mouse and then either a web page is called, a command is executed or something is suggested in your chat line. You can read about the actions here.
+
+By default a ClickEvent looks like this:
+§c/dsgvolink~click@RUN_COMMAND@/dsgvolink
+The separator between the functions is the ~ symbol.
+The separator in the function is the @ symbol.
+The §c/dsgvolink is the displayed word in the chat.
+click@RUN_COMMAND@/dsgvolink is the actual click event.
+The click is the recognition word for the ClickEvent.
+The RUN_COMMAND is the action that the ClickEvent should do. In this case a command should be executed directly.
+The last part /dsgvolink is what is to be executed as a command.
+
+HoverEvent:
+A hover event is a text which is displayed over the chat message when you hover the mouse over the word or phrase. You can read about the actions here. But only the SHOW_TEXT is supported.
+
+By default a HoverEvent looks like this:
+§c/dsgvolink~hover@SHOW_TEXT@Hover.Message.LineTwo
+The separator between the functions is the ~ symbol.
+The separator in the function is the @ symbol.
+The §c/dsgvolink is the displayed word in the chat.
+The hover is the recognition word for the HoverEvent.
+The SHOW_TEXT is the action of the hover.
+The Hover.Message.LineTwo is the file path which HoverMessage should be displayed. If this path is incorrect, it will throw a null pointer error in the console.
+
+HoverEvent New Line:
+You can reach in hover messages new line with a certain separator.
+
+By default it looks like this:
+&eClick here to execute the command &c/dsgvolink &directly.~!~&eThis will redirect you to the DSGVO guidelines.
+The combination symbol ~!~ means a new line. But beware, a new line can currently only be created in a HoverEvent.
