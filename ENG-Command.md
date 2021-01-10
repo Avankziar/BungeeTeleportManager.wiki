@@ -46,8 +46,8 @@ The mechanic has no commands, at least not directly from BTM. Here are the comma
 |/savepoints [page number] [player name]|Displays the own savepoints or the savepoints of the specified player.|
 |/savepointlist [page number]|Displays all savepoints.|
 |/savepointcreate &lt;Player&gt; &lt;Savepointname&gt; [&lt;Server&gt; &lt;World&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt; &lt;Yaw&gt; &lt;Pitch&gt;]| Creates the savepoint for the player. Is console compatible.
-|/savepointdelte &lt;Player&gt; [Savepointname]|Deletes all savepoints of a player or only the specified savepoint of the player.|
-|/savepointcreate &lt;Server&gt; &lt;World|Deletes all savepoints on server x and world y.|
+|/savepointdelete &lt;Player&gt; [Savepointname]|Deletes all savepoints of a player or only the specified savepoint of the player.|
+|/savepointdeleteall &lt;Server&gt; &lt;World|Deletes all savepoints on server x and world y.|
 
 # Tpa
 |Use|Description|
