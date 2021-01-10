@@ -14,6 +14,8 @@ Commands [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Comma
 * Deathback [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#deathback) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#deathback)
 * Custom [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#custom) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#custom)
 * Home [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#home) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#home)
+* RandomTeleport [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#randomteleport) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#randomteleport)
+* SavePoint [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#savepoint) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#savepoint)
 * Tpa [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#tpa) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#tpa)
 * Tp [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#tp) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#tp)
 * Warp [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Command#warp) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Command#warp)
