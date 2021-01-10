@@ -34,18 +34,6 @@ The mechanic has no commands, at least not directly from BTM. Here are the comma
 |/homelist [page number] [server or world]|Displays all homes. Filterable by server or world name|
 |/homesdeleteserverworld &lt;Server&gt; &lt;World&gt;|Deletes all homes on the specified server and world. (Example: farm world resets!)|
 
-# Tpa
-|Use|Description|
-|---------|---------|
-|/tpa &lt;player name&gt;|Sends a teleport request to the player. (Requesting player to requested player)|
-|/tpahere &lt;playername&gt;|Sends a teleport request to the player (requesting player to requesting player)|
-|/tpaccept &lt;player name&gt;|Accepts the teleport request. Will be displayed via clickable chat.
-|/tpdeny &lt;player name&gt;|Rejects the teleport request. Displayed via clickable chat.
-|/tpaquit|Deletes all pending teleport requests|
-|/tpatoggle|Blocks all teleport requests or allows them again.|
-|/tpaignore &lt;player name&gt;|Places the player on the personal teleport request owner list. All future requests from this player, will be automatically denied|
-|/tpaignorelist|Lists all players on the teleport request assignor list. |
-
 # RandomTeleport
 |Use|Description|
 |---------|---------|
@@ -60,6 +48,18 @@ The mechanic has no commands, at least not directly from BTM. Here are the comma
 |/savepointcreate &lt;Player&gt; &lt;Savepointname&gt; [&lt;Server&gt; &lt;World&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt; &lt;Yaw&gt; &lt;Pitch&gt;]| Creates the savepoint for the player. Is console compatible.
 |/savepointdelte &lt;Player&gt; [Savepointname]|Deletes all savepoints of a player or only the specified savepoint of the player.|
 |/savepointcreate &lt;Server&gt; &lt;World|Deletes all savepoints on server x and world y.|
+
+# Tpa
+|Use|Description|
+|---------|---------|
+|/tpa &lt;player name&gt;|Sends a teleport request to the player. (Requesting player to requested player)|
+|/tpahere &lt;playername&gt;|Sends a teleport request to the player (requesting player to requesting player)|
+|/tpaccept &lt;player name&gt;|Accepts the teleport request. Will be displayed via clickable chat.
+|/tpdeny &lt;player name&gt;|Rejects the teleport request. Displayed via clickable chat.
+|/tpaquit|Deletes all pending teleport requests|
+|/tpatoggle|Blocks all teleport requests or allows them again.|
+|/tpaignore &lt;player name&gt;|Places the player on the personal teleport request owner list. All future requests from this player, will be automatically denied|
+|/tpaignorelist|Lists all players on the teleport request assignor list. |
 
 # Tp
 |usage|description|
