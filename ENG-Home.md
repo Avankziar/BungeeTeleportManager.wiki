@@ -108,7 +108,7 @@ The RandomTeleport is a Config set per server or world. One or more target locat
 
 ## Savepoint
 Savepoints are individual teleport points provided by the server. These are to be understood as literal savepoints, which can be set for jumpn runs or similar by command block. Savepoints can be overwritten or deleted.
-|Description
+|Description||
 | ------------- | ------------- |
 |Uses PermissionLevel and Cluster|No|
 |Mysql-based|Yes|
