@@ -150,13 +150,11 @@ Die Warps reihen sich in die klassischen Teleportmechaniken ein. Anderes als die
 
 # Geplante Mechaniken
 Hier werden alle Mechaniken aufgelistet, welche noch in Planung sind.
-* SavePoints
-* RandomTeleport
-* EntityTeleport
-* EntityTransport
-* Portale
 * Firstspawn
 * Respawn
 * Deathzone
 * Deathplan
 * Bedspawn
+* EntityTeleport
+* EntityTransport
+* Portale
