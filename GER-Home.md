@@ -157,4 +157,4 @@ Hier werden alle Mechaniken aufgelistet, welche noch in Planung sind.
 * Bedspawn
 * EntityTeleport
 * EntityTransport
-* Portale
+* Portale (WildPortals, sowas wie rtp, aber mit Portalen)
