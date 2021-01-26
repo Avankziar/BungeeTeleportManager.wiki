@@ -49,6 +49,8 @@ Mysql:
 
 //Hier kann man einstellen, welche Mechanik und dere zugehörige Befehle genutzt werden sollen. Portal und Respawnpoint sind ohne Funktion
 Use:
+  Back: true
+  Deathback: true
   Home: true
   Portal: false
   RandomTeleport: true
