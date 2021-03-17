@@ -269,7 +269,8 @@ Der RandomTeleport wird immer pro Server in dessen Config definiert.
   SimpleTarget: farmwelt;farmwelt_one@-146.5;60;49.5[]-166.5;80;69.5
   ComplexTarget:
   - spawn>>wirtschaft;spawn@-1070;60;-76[]-1090;74;-90
-  - hub>>wirtschaft;spawn@-1083;67;-83()15```
+  - hub>>wirtschaft;spawn@-1083;67;-83()15
+```
 
 Beim RandomTeleport gibt es zwei Varianten, einmal das einfache Ziel und einmal das Komplexe Ziel.
 Beim einfachen Ziel nutzt man einfach das "SimpleTarget". Dies Teleportiert den Spieler immer nun zu dem einem angegebenen Ziel.
