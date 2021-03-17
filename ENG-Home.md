@@ -26,7 +26,7 @@ This mechanic is the ability to return to your last location from where you last
 | ------------- | ------------- |
 |Uses PermissionLevel and Cluster|No|
 |Mysql-based|Yes|
-|Per Config disableable|No|
+|Per Config disableable|Partial, only Commands are deactivated|
 |Gives effects before and after teleport|Yes|
 |Adjustable command cooldown|Yes|
 |Adjustable time delay before teleport|Yes|
