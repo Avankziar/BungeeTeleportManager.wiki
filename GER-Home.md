@@ -155,6 +155,6 @@ Hier werden alle Mechaniken aufgelistet, welche noch in Planung sind.
 * Deathzone
 * Deathplan
 * Bedspawn
-* EntityTeleport
-* EntityTransport
+* EntityTeleport, per Interaktion mit einem Entity, wird der Spieler zu dem jeweiligen Koordinaten geschickt.
+* EntityTransport, alle Entitys, die mit dem Spieler per Boot(Das Boot ist auch ein Entity) oder Leihne verbunden sind, werden mitteleportiert.
 * Portale (WildPortals, sowas wie rtp, aber mit Portalen)
