@@ -63,7 +63,7 @@ Eine eher abstakte Mechanik. Diese ist die API für externe Plugins. Bspw. falls
 |Nutzt Verbotene Listen|Nein|
 
 ## Home
-Einer der Standart Mechaniken beim Teleport. Die Homes sind dafür da, Spieler individuelle Teleportmöglichkeiten zu geben, die jedoch NUR sie selbst nutzten können. Die Anzahl der Homes wird über die Permissionslevel geregelt. Mehr dazu hier. (Link fehlt noch)
+Einer der Standart Mechaniken beim Teleport. Die Homes sind dafür da, Spieler individuelle Teleportmöglichkeiten zu geben, die jedoch NUR sie selbst nutzten können. Die Anzahl der Homes wird über die Permissionslevel geregelt. [Mehr dazu hier!](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#permissionlevel)
 |Beschreibung||
 | ------------- | ------------- |
 |Nutzt PermissionLevel und Cluster|Ja|
