@@ -63,7 +63,7 @@ A rather abstract mechanic. This is the API for external plugins. For example, i
 |Uses Forbidden Lists|No|
 
 ## Home
-One of the standard teleport mechanics. Homes are used to give players individual teleport options that ONLY they can use. The number of homes is controlled by the permission level. More about this here. (Link is still missing)
+One of the standard teleport mechanics. Homes are used to give players individual teleport options that ONLY they can use. The number of homes is controlled by the permission level. [More about this here!](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#permissionlevel)
 |Description||
 | ------------- | ------------- |
 |Uses PermissionLevel and Cluster|Yes|
