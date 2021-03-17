@@ -26,7 +26,7 @@ Diese Mechanik ist die Möglichkeit an seinem letzten Ort zurück zu kehren, von
 | ------------- | ------------- |
 |Nutzt PermissionLevel und Cluster|Nein|
 |Mysql-Basierend|Ja|
-|Per Config ausschaltbar|Nein|
+|Per Config ausschaltbar|Teils, nur Befehle werden deaktiviert.|
 |Gibt Effekte Vor und nach Teleport|Ja|
 |Einstellbarer Befehlscooldown|Ja|
 |Einstellbarer Zeitverzug vor dem Teleport|Ja|
