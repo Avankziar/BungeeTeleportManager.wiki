@@ -49,7 +49,7 @@ Deathback is the ability to have the player return to their death spot after dea
 |Uses Forbidden Lists|Yes|
 
 ## Custom
-A rather abstract mechanic. This is the API for external plugins. For example, if a PlotPlugin offers a Plothome, this can be realized at BTM through the Custom mechanic. Internally this is done by two callable BTM events. More about this here! (Link is still missing)
+A rather abstract mechanic. This is the API for external plugins. For example, if a PlotPlugin offers a Plothome, this can be realized at BTM through the Custom mechanic. Internally this is done by two callable BTM events. [More about this here!](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-How-To#btm-events--hooks))
 | description||
 | ------------- | ------------- |
 |Uses PermissionLevel and Cluster|No|
