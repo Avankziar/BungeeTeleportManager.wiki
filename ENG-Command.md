@@ -40,7 +40,7 @@ The mechanic has no commands, at least not directly from BTM. Here are the comma
 |/randomteleport|Teleports the player to a random location (Which are defined by config)|
 
 # SavePoint
-If you want to execute this command via commandblock, I can highly recommend the plugin [CommandHook](https://www.spigotmc.org/resources/commandhook.61415/). This will allow you to replace the <player name> value with @p or @a etc.
+If you want to execute this command via commandblock, I can highly recommend the plugin [CommandHook](https://www.spigotmc.org/resources/commandhook.61415/). This will allow you to replace the **playername** value with @p or @a etc.
 
 |usage|description|
 |---------|---------|
