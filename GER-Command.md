@@ -40,7 +40,7 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 |/randomteleport|Teleportiert den Spieler zu einer zufälligen Location (Welche per config definiert wurden)|
 
 # SavePoint
-Falls du/er/sie/es per Commandblock diesen Befehl ausführen wollt, kann ich euch das Plugin [CommandHook](https://www.spigotmc.org/resources/commandhook.61415/) wärmstens empfehlen. Dadurch kannst du den Wert **<Spielernamen>** durch @p oder @a etc. ersetzten.
+Falls du/er/sie/es per Commandblock diesen Befehl ausführen wollt, kann ich euch das Plugin [CommandHook](https://www.spigotmc.org/resources/commandhook.61415/) wärmstens empfehlen. Dadurch kannst du den Wert **Spielernamen** durch @p oder @a etc. ersetzten.
 
 |Benutzung|Beschreibung|
 |---------|---------|
