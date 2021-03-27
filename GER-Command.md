@@ -75,9 +75,9 @@ Falls du/er/sie/es per Commandblock diesen Befehl ausführen wollt, kann ich euc
 |Benutzung|Beschreibung|
 |------------|------------|
 |/warp &lt;Warpname&gt; [bestätigen]|Teleportiert den Spieler zum Warp. Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
-|**/warp <Warpname> [Spielername]**|Teleportiert den anderen Spieler zum Warp.|
+|**/warp &lt;Warpname&gt; [Spielername]**|Teleportiert den anderen Spieler zum Warp.|
 |/warp &lt;Warpname&gt; &lt;Passwort&gt; [bestätigen]|Teleportiert den Spieler zum Warp. Falls der Warp ein Passwort besitzt und man kein Mitglied, Eigentümer oder Admin ist, muss es angegeben werden. Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
-|**/warp <Warpname> <Passwort> [Spielername] [bestätigen]**|Teleportiert den anderen Spieler zum Warp. Falls der Warp ein Passwort besitzt und man kein Mitglied, Eigentümer oder Admin ist, muss es angegeben werden. Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
+|/warp &lt;Warpname&gt; &lt;Passwort&gt; [Spielername] [bestätigen]|Teleportiert den anderen Spieler zum Warp. Falls der Warp ein Passwort besitzt und man kein Mitglied, Eigentümer oder Admin ist, muss es angegeben werden. Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
 |/warpcreate &lt;Warpname&gt;|Erstellt den Warp.|
 |/warpremove &lt;Warpname&gt;|Löscht den Warp.|
 |/warps [Seitenzahl] [Spielername]|Zeigt alle Spielereigenen Warp, sortiert nach Server und Welt, an.|
