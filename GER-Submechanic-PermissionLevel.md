@@ -21,6 +21,7 @@ Damit die config_permissionlevel.yml funktionieren kann, muss für jedes aktive 
 2. **btm.count.home.server.** für das Server und ServerCluster Level (Hier für die Homes)<br>
 3. **btm.count.warp.world.** für das Welten und WeltenCluster Level. (Hier für die Warps)<br>
 Wie Ihr bestimmt bemerkt habt, hören diese Permission mit einem Punkt am Ende auf. Das hat damit zu tun, dass am Ende der Permission etwas erwartet wird.<br>
+
 Für das globale Level wird IMMER eine Zahl oder ein Sternchen erwartet. Diese Zahl, welche auch IMMER am Ende der anderen Permission erwartet wird, definiert, wieviel der Spieler maximal an Homes etc in diesem Level maximal haben darf. Mehr dazu weiter unten.<br>
 Für das server und world Level muss man vor der Zahl noch eine weitere Sache definieren. Das ist der Server/Welt oder der ServerCluster/WeltenCluster an sich. Das ist dafür, damit der Server checken kann, dass wenn sich der Spieler auf einem bestimmten Server oder Welt ist, dies unterscheiden kann.<br>
 Somit ist die eigentliche Angabe für die Permission wie folgt:<br>
