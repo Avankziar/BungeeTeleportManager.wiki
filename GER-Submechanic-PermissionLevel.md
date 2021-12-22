@@ -3,13 +3,11 @@ PermissionLevel ist eine Submechanik um zu definieren, wo welche Spieler wieviel
 Dazu werden Configeinstellungen und bestimmte "Zähl"-permission genutzt.<br>
 Aufgeteilt in der config_permissionlevel.yml und der commands.yml.<br>
 
-&lt; &gt;
-
 # Config PermissionLevel
 In dieser Datei wird größtenteils alles definiert um zu bestimmen wer wo wieviele Homes, Portale und Warps hat. Dabei wird es in 3 Stufen, auch Level genannt, aufgeteilt.<br>
-**Global**: Steht für den gesamten Proxy.<br>
-**Server**: Steht für den einzelnen Server oder Servergruppen (im weiteren Servercluster genannt), welcher in der normalen config.yml unter "ServerName" eingetragen ist.<br>
-**World**: Steht für die einzelne Welt oder Weltengruppen (im weiteren Worldcluster genannt).<br>
+1. **Global**: Steht für den gesamten Proxy.<br>
+2. **Server**: Steht für den einzelnen Server oder Servergruppen (im weiteren Servercluster genannt), welcher in der normalen config.yml unter "ServerName" eingetragen ist.<br>
+3. **World**: Steht für die einzelne Welt oder Weltengruppen (im weiteren Worldcluster genannt).<br>
 Möchte man eine oder spezielle Level nicht nutzten, stellt man diese für die Mechanik einfach auf **false**. Möchte man auf den Abgleich von Homes, Portale und Warps komplett verzichten und allen Spieler eine unbegrenzte Anzahl ermöglichen, stellt man alles auf **false**.
 
 **ClusterActive**: Definiert, ob man nur den einzelen Server/Welt nehmen möchte, wo sich später der Spieler befindet oder ob man Gruppen von Server/Welten nutzten möchte.<br>
