@@ -4,7 +4,7 @@ Dazu werden Configeinstellungen und bestimmte "Zähl"-permission genutzt.
 Aufgeteilt in der config_permissionlevel.yml und der commands.yml.
 
 # Config PermissionLevel
-In dieser Datei wird größtenteils alles definiert um zu bestimmen wer wo wieviele Homes, Portale und Warps hat. Dabei wird es in 3 Stufen, auch Level genannt, aufgeteilt.
+In dieser Datei wird größtenteils alles definiert um zu bestimmen wer wo wieviele Homes, Portale und Warps hat. Dabei wird es in 3 Stufen, auch Level genannt, aufgeteilt.<br>
 **Global**: Steht für den gesamten Proxy.
 **Server**: Steht für den einzelnen Server oder Servergruppen (im weiteren Servercluster genannt), welcher in der normalen config.yml unter "ServerName" eingetragen ist.
 **World**: Steht für die einzelne Welt oder Weltengruppen (im weiteren Worldcluster genannt).
