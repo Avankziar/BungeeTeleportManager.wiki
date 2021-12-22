@@ -3,6 +3,7 @@ PermissionLevel ist eine Submechanik um zu definieren, wo welche Spieler wieviel
 Dazu werden Configeinstellungen und bestimmte "Zähl"-permission genutzt.<br>
 Aufgeteilt in der config_permissionlevel.yml und der commands.yml.<br>
 
+
 # Config PermissionLevel
 In dieser Datei wird größtenteils alles definiert um zu bestimmen wer wo wieviele Homes, Portale und Warps hat. Dabei wird es in 3 Stufen, auch Level genannt, aufgeteilt.<br>
 **Global**: Steht für den gesamten Proxy.<br>
@@ -25,9 +26,9 @@ Wie Ihr bestimmt bemerkt habt, hören diese Permission mit einem Punkt am Ende a
 Für das globale Level wird IMMER eine Zahl oder ein Sternchen erwartet. Diese Zahl, welche auch IMMER am Ende der anderen Permission erwartet wird, definiert, wieviel der Spieler maximal an Homes etc in diesem Level maximal haben darf. Mehr dazu weiter unten.<br>
 Für das server und world Level muss man vor der Zahl noch eine weitere Sache definieren. Das ist der Server/Welt oder der ServerCluster/WeltenCluster an sich. Das ist dafür, damit der Server checken kann, dass wenn sich der Spieler auf einem bestimmten Server oder Welt ist, dies unterscheiden kann.<br>
 Somit ist die eigentliche Angabe für die Permission wie folgt:<br>
-**btm.count.portal.global.<Zahl oder * >**<br>
-**btm.count.home.server.<Server oder ServerCluster >.<Zahl oder * >**<br>
-**btm.count.warp.world.<Welt oder WeltCluster >.<Zahl oder * >**<br>
+**btm.count.portal.global.&lt;Zahl oder *&gt;**<br>
+**btm.count.home.server.&lt;Server oder ServerCluster&gt;.&lt;Zahl oder *&gt;**<br>
+**btm.count.warp.world.&lt;Welt oder WeltCluster&gt;.&lt;Zahl oder *&gt;**<br>
 
 # Interner Ablauf der config_permissionlevel.yml
 Beim Erstellen sowie beim Benutzen von Homes, Portale und Warps, wird geprüft ob der Spieler respektiv nicht zu viele Homes, Portale oder Warps hat pro Level.<br>
