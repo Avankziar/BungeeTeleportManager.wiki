@@ -26,8 +26,8 @@ Für das globale Level wird IMMER eine Zahl oder ein Sternchen erwartet. Diese Z
 Für das server und world Level muss man vor der Zahl noch eine weitere Sache definieren. Das ist der Server/Welt oder der ServerCluster/WeltenCluster an sich. Das ist dafür, damit der Server checken kann, dass wenn sich der Spieler auf einem bestimmten Server oder Welt ist, dies unterscheiden kann.<br>
 Somit ist die eigentliche Angabe für die Permission wie folgt:<br>
 **btm.count.portal.global.<Zahl oder * >**<br>
-**btm.count.home.server.<Server oder ServerCluster>.<Zahl oder * >**<br>
-**btm.count.warp.world.<Welt oder WeltCluster>.<Zahl oder * >**<br>
+**btm.count.home.server.<Server oder ServerCluster >.<Zahl oder * >**<br>
+**btm.count.warp.world.<Welt oder WeltCluster >.<Zahl oder * >**<br>
 
 # Interner Ablauf der config_permissionlevel.yml
 Beim Erstellen sowie beim Benutzen von Homes, Portale und Warps, wird geprüft ob der Spieler respektiv nicht zu viele Homes, Portale oder Warps hat pro Level.<br>
