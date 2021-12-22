@@ -29,7 +29,7 @@ Somit ist die eigentliche Angabe für die Permission wie folgt:<br>
 2. **btm.count.home.server.&lt;Server oder ServerCluster&gt;.&lt;Zahl oder *&gt;**<br>
 3. **btm.count.warp.world.&lt;Welt oder WeltCluster&gt;.&lt;Zahl oder *&gt;**<br>
 
-# Interner Ablauf der config_permissionlevel.yml
+# Interner Ablauf der Permissionlevel
 Beim Erstellen sowie beim Benutzen von Homes, Portale und Warps, wird geprüft ob der Spieler respektiv nicht zu viele Homes, Portale oder Warps hat pro Level.<br>
 Nehmen wir an, dass alle Level bei den Homes aktiv sind. Bei der Abfrage geht das System erst in den globalen Level.
 Nun kommt es zu Bestimmung, wie das System die gesetzte Anzahl an Homes werten soll. Dazu geht das System in die config.yml und schaut sich folgendes an:<br>
