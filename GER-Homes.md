@@ -3,7 +3,7 @@ Einer der Standart Mechaniken beim Teleport. Die Homes sind dafür da, Spieler i
 ## Home
 |Beschreibung||
 | ------------- | ------------- |
-|Nutzt PermissionLevel und Cluster|Ja|
+|[Nutzt PermissionLevel und Cluster](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-PermissionLevel)|Ja|
 |Mysql-Basierend|Ja|
 |Per Config ausschaltbar|Ja|
 |Gibt Effekte Vor und nach Teleport|Ja|
