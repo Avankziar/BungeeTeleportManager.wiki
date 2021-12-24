@@ -40,3 +40,4 @@ Home [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Home) [GE
 Submechanics
 * PermissionLevel [ENG]() [GER]()<br>
 * AccessPermission [ENG]() [GER]()<br>
+* InterfaceHub [ENG]() [GER]()<br>
