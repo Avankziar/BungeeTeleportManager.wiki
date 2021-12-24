@@ -4,4 +4,17 @@ Es gibt zurzeit 2 aufrufbare Events:<br>
 * **main.java.me.avankziar.spigot.btm.events.callable.PlayerTeleportToPlayerEvent.class** zum Teleport zu einem Spieler.
 * **main.java.me.avankziar.spigot.btm.events.callable.PlayerTeleportToPositionEvent.class** zum Teleport zu einem bestimmtem Ort.
 
-Sobald man eines dieser Events aufgerufen wird, hört BTM dies ab und kümmert sich um den Rest. In den Events kann man noch definieren, 
+## Custom
+|Beschreibung||
+| ------------- | ------------- |
+|Nutzt PermissionLevel und Cluster|Nein|
+|Mysql-Basierend|Ja/Nein<br>Externe Plugin abhängig|
+|Per Config ausschaltbar|Nein|
+|Gibt Effekte Vor und nach Teleport|Ja|
+|Einstellbarer Befehlscooldown|Nein|
+|Einstellbarer Zeitverzug vor dem Teleport|Nein|
+|Zugriff auf Economy|Nein|
+|Benötigt Bestätigung bei möglichen Kosten|Nein|
+|Nutzt Verbotene Listen|Nein|
+|Nutzt AccessPermission|Nein|
+|Extern Listenable Event|Nein|
