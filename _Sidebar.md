@@ -31,6 +31,7 @@ How to [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-How-To)
 * Warp [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-How-To#warp) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#warp)
 * BTM-Events & Hooks [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-How-To#btm-events--hooks) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#btm-events--hooks)
 * Yamls Click- and HoverEvent [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-How-To#yaml-click--and-hoverevents) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#yaml-click--and-hoverevents)
-<br>Old
+
+Old
 ***
 New Build
