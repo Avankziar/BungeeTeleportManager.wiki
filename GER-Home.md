@@ -35,7 +35,6 @@ Diese Mechanik ist die Möglichkeit an seinem letzten Ort zurück zu kehren, von
 |Nutzt Verbotene Listen|Ja|
 |Nutzt AccessPermission|Nein|
 |Extern Listenable Event|Nein|
-|Extern Callable Event|Nein|
 
 ## Deathback
 Deathback ist die Möglichkeit den Spieler nach seinem Tod an seine Todesstelle zurückkehren zu lassen. Bitte beachtet, falls keine Effekte eingestellt sind, kann es sein, dass der Spieler wieder stribt bei Nutzung des Befehls (unteranderm Lava). Jeder Spieler hat nur ein Deathback, welches nur auf dem Bungeecord Server intern gespeichert wird. Bedeutet, sobald der Server neustarte ist der gelöscht.
@@ -52,7 +51,6 @@ Deathback ist die Möglichkeit den Spieler nach seinem Tod an seine Todesstelle 
 |Nutzt Verbotene Listen|Ja|
 |Nutzt AccessPermission|Nein|
 |Extern Listenable Event|Nein|
-|Extern Callable Event|Nein|
 
 ## Custom
 Eine eher abstakte Mechanik. Diese ist die API für externe Plugins. Bspw. falls ein PlotPlugin einen Plothome anbietet, so kann dies an BTM durch die Custom Mechanik verwirklicht werden. Intern wird dies über zwei aufrufbare BTM-Events gemacht. [Mehr dazu hier!](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#btm-events--hooks)
@@ -67,6 +65,8 @@ Eine eher abstakte Mechanik. Diese ist die API für externe Plugins. Bspw. falls
 |Zugriff auf Economy|Nein|
 |Benötigt Bestätigung bei möglichen Kosten|Nein|
 |Nutzt Verbotene Listen|Nein|
+|Nutzt AccessPermission|Nein|
+|Extern Listenable Event|Nein|
 
 ## Home
 Einer der Standart Mechaniken beim Teleport. Die Homes sind dafür da, Spieler individuelle Teleportmöglichkeiten zu geben, die jedoch NUR sie selbst nutzten können. Die Anzahl der Homes wird über die Permissionslevel geregelt. [Mehr dazu hier!](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#permissionlevel)
@@ -81,6 +81,8 @@ Einer der Standart Mechaniken beim Teleport. Die Homes sind dafür da, Spieler i
 |Zugriff auf Economy|Ja|
 |Benötigt Bestätigung bei möglichen Kosten|Nein|
 |Nutzt Verbotene Listen|Ja|
+|Nutzt AccessPermission|Nein|
+|Extern Listenable Event|Nein|
 
 ## RandomTeleport
 Der RandomTeleport ist ein pro Server bzw. Welt eingestellte Config. Dort können ein bis mehrere ZielLocations angegeben werden. Mehr dazu bei How To.
