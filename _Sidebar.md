@@ -40,6 +40,7 @@ Home [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Home) [GE
 Mechanics
 * Back & Deathback [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Back-&-Deathback)
 * Homes [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Homes)
+* RandomTeleport [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-RandomTeleport)
 
 Submechanics
 * PermissionLevel [ENG]() [GER]()
