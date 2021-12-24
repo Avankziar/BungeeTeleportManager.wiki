@@ -1,4 +1,4 @@
-Einer der Standart Mechaniken beim Teleport. Die Homes sind dafür da, Spieler individuelle Teleportmöglichkeiten zu geben, die jedoch NUR sie selbst nutzten können. Die Anzahl der Homes wird über die Permissionslevel geregelt. [Mehr dazu hier!](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-PermissionLevel)
+Einer der Standart Mechaniken beim Teleport. Die Homes sind dafür da, Spieler individuelle Teleportmöglichkeiten zu geben, die jedoch NUR sie selbst nutzten können. Die Anzahl der Homes wird über die [Permissionslevel](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-PermissionLevel) geregelt.
 
 ## Home
 |Beschreibung||
