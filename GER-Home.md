@@ -33,6 +33,7 @@ Diese Mechanik ist die Möglichkeit an seinem letzten Ort zurück zu kehren, von
 |Zugriff auf Economy|Ja|
 |Benötigt Bestätigung bei möglichen Kosten|Nein|
 |Nutzt Verbotene Listen|Ja|
+|Kann einen sicheren Teleport benutzen|Nein|
 |Nutzt AccessPermission|Nein|
 |Extern Listenable Event|Nein|
 
@@ -49,6 +50,7 @@ Deathback ist die Möglichkeit den Spieler nach seinem Tod an seine Todesstelle 
 |Zugriff auf Economy|Nein|
 |Benötigt Bestätigung bei möglichen Kosten|Nein|
 |Nutzt Verbotene Listen|Ja|
+|Kann einen sicheren Teleport benutzen|Nein|
 |Nutzt AccessPermission|Nein|
 |Extern Listenable Event|Nein|
 
@@ -65,6 +67,7 @@ Eine eher abstakte Mechanik. Diese ist die API für externe Plugins. Bspw. falls
 |Zugriff auf Economy|Nein|
 |Benötigt Bestätigung bei möglichen Kosten|Nein|
 |Nutzt Verbotene Listen|Nein|
+|Kann einen sicheren Teleport benutzen|Nein|
 |Nutzt AccessPermission|Nein|
 |Extern Listenable Event|Nein|
 
@@ -81,6 +84,7 @@ Einer der Standart Mechaniken beim Teleport. Die Homes sind dafür da, Spieler i
 |Zugriff auf Economy|Ja|
 |Benötigt Bestätigung bei möglichen Kosten|Nein|
 |Nutzt Verbotene Listen|Ja|
+|Kann einen sicheren Teleport benutzen|Ja|
 |Nutzt AccessPermission|Nein|
 |Extern Listenable Event|Nein|
 
@@ -97,6 +101,9 @@ Der RandomTeleport ist ein pro Server bzw. Welt eingestellte Config. Dort könne
 |Zugriff auf Economy|Ja|
 |Benötigt Bestätigung bei möglichen Kosten|Nein|
 |Nutzt Verbotene Listen|Ja|
+|Kann einen sicheren Teleport benutzen|Nein|
+|Nutzt AccessPermission|Nein|
+|Extern Listenable Event|Nein|
 
 ## Savepoint
 Die Savepoints sind vom Server bereitgestellte individuelle Teleportpunkte. Diese sind als wortwörtliche Speicherpunkte zu verstehen, die für Jumpn Runs oder ähnliches per Commandblock eingestellt werde können. Savepoints können überschrieben sowie gezielt gelöscht werden.
@@ -111,6 +118,9 @@ Die Savepoints sind vom Server bereitgestellte individuelle Teleportpunkte. Dies
 |Zugriff auf Economy|Nein|
 |Benötigt Bestätigung bei möglichen Kosten|Nein|
 |Nutzt Verbotene Listen|Nein|
+|Kann einen sicheren Teleport benutzen|Ja|
+|Nutzt AccessPermission|Nein|
+|Extern Listenable Event|Nein|
 
 ## Teleport Request
 Auch bekannt unter "Tpa" sind Teleportanfragen von Spieler an Spieler. Dabei unterscheidet man von Spieler A zu B, wobei A angefragt hat. Sowie den umgekehrten Fall Spieler B zu A, wobei auch wieder A angefragt hat.<br>
@@ -127,6 +137,9 @@ Zwar sind die Tpas nicht Mysql basierend, jedoch gibt es eine Tabelle für Telep
 |Zugriff auf Economy|Ja|
 |Benötigt Bestätigung bei möglichen Kosten|Nein|
 |Nutzt Verbotene Listen|Ja|
+|Kann einen sicheren Teleport benutzen|Nein|
+|Nutzt AccessPermission|Ja|
+|Extern Listenable Event|Ja|
 
 ## Teleport
 Auch bekannt als gezwungener Teleport bzw. der eigentliche Standartteleport. Denn anderes als beim Tpa, muss hier keiner etwas akzeptieren. Sobald der Befehl gesendet ist, wird teleportiert. Aber auch anderes als beim Tpa, kann aber auch eine spezifische Location durch die Angaben von Server, Welt, x, y, z etc. angesteuert werden.
@@ -141,6 +154,9 @@ Auch bekannt als gezwungener Teleport bzw. der eigentliche Standartteleport. Den
 |Zugriff auf Economy|Nein|
 |Benötigt Bestätigung bei möglichen Kosten|Nein|
 |Nutzt Verbotene Listen|Ja|
+|Kann einen sicheren Teleport benutzen|Nein|
+|Nutzt AccessPermission|Ja|
+|Extern Listenable Event|Ja|
 
 # Warp
 Die Warps reihen sich in die klassischen Teleportmechaniken ein. Anderes als die Homes, welche nur individuelle Teleportpunkte für die Spieler selbst bereit stellen, sind Warps öffentlich nutzbare Teleportpunkte. Sie sind jedoch mit dem Hintergrund geschrieben worden, damit auch normale Spieler sich Warps setzten können. Bedeutet, Warps besitzten Mitgliedslisten, Blacklisten, Kosten pro Warpteleport, Passwörter, können einen Eigentümer haben (muss aber nicht sein), können aber auch mit Permissions belegt werden sowie können sie als "versteckt" werden. Um alles im Detail zu beschreiben, [siehe hier!](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#warp)
@@ -155,6 +171,9 @@ Die Warps reihen sich in die klassischen Teleportmechaniken ein. Anderes als die
 |Zugriff auf Economy|Ja|
 |Benötigt Bestätigung bei möglichen Kosten|Ja|
 |Nutzt Verbotene Listen|Ja|
+|Kann einen sicheren Teleport benutzen|Ja|
+|Nutzt AccessPermission|Ja|
+|Extern Listenable Event|Ja|
 
 # Geplante Mechaniken
 Hier werden alle Mechaniken aufgelistet, welche noch in Planung sind.
