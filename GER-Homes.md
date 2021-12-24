@@ -12,5 +12,5 @@ Einer der Standart Mechaniken beim Teleport. Die Homes sind dafür da, Spieler i
 |Zugriff auf Economy|Ja|
 |Benötigt Bestätigung bei möglichen Kosten|Nein|
 |Nutzt Verbotene Listen|Ja|
-|Nutzt AccessPermission|Nein|
+|[Nutzt AccessPermission](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-AccessPermission)|Nein|
 |Extern Listenable Event|Ja|
