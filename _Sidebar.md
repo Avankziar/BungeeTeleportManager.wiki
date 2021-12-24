@@ -35,3 +35,8 @@ How to [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-How-To)
 Old
 ***
 New Build
+
+Home [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Home) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Home)<br>
+Submechanics
+* PermissionLevel [ENG]() [GER]()<br>
+* AccessPermission [ENG]() [GER]()<br>
