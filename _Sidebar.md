@@ -38,9 +38,9 @@ New Build
 
 Home [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Home) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Home)<br>
 Mechanics
-* Back & Deathback [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Back-&-Deathback)<br>
+* Back & Deathback [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Back-&-Deathback)
 
 Submechanics
-* PermissionLevel [ENG]() [GER]()<br>
-* AccessPermission [ENG]() [GER]()<br>
-* InterfaceHub [ENG]() [GER]()<br>
+* PermissionLevel [ENG]() [GER]()
+* AccessPermission [ENG]() [GER]()
+* InterfaceHub [ENG]() [GER]()
