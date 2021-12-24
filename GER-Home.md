@@ -33,9 +33,12 @@ Diese Mechanik ist die Möglichkeit an seinem letzten Ort zurück zu kehren, von
 |Zugriff auf Economy|Ja|
 |Benötigt Bestätigung bei möglichen Kosten|Nein|
 |Nutzt Verbotene Listen|Ja|
+|Nutzt AccessPermission|Nein|
+|Extern Listenable Event|Nein|
+|Extern Callable Event|Nein|
 
 ## Deathback
-Deathback ist die Möglichkeit den Spieler nach seinem Tod an seine Todesstelle zurückkehren zu lassen. Bitte beachtet, falls keine Effekte eingestellt sind, kann es sein, dass der Spieler wieder stribt bei Nutzung des Befehls (Lava). Jeder Spieler hat nur ein Deathback, welches nur auf dem Bungeecord Server intern gespeichert wird. Bedeutet, sobald der Server neustarte ist der gelöscht.
+Deathback ist die Möglichkeit den Spieler nach seinem Tod an seine Todesstelle zurückkehren zu lassen. Bitte beachtet, falls keine Effekte eingestellt sind, kann es sein, dass der Spieler wieder stribt bei Nutzung des Befehls (unteranderm Lava). Jeder Spieler hat nur ein Deathback, welches nur auf dem Bungeecord Server intern gespeichert wird. Bedeutet, sobald der Server neustarte ist der gelöscht.
 |Beschreibung||
 | ------------- | ------------- |
 |Nutzt PermissionLevel und Cluster|Nein|
@@ -47,6 +50,9 @@ Deathback ist die Möglichkeit den Spieler nach seinem Tod an seine Todesstelle 
 |Zugriff auf Economy|Nein|
 |Benötigt Bestätigung bei möglichen Kosten|Nein|
 |Nutzt Verbotene Listen|Ja|
+|Nutzt AccessPermission|Nein|
+|Extern Listenable Event|Nein|
+|Extern Callable Event|Nein|
 
 ## Custom
 Eine eher abstakte Mechanik. Diese ist die API für externe Plugins. Bspw. falls ein PlotPlugin einen Plothome anbietet, so kann dies an BTM durch die Custom Mechanik verwirklicht werden. Intern wird dies über zwei aufrufbare BTM-Events gemacht. [Mehr dazu hier!](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-How-To#btm-events--hooks)
