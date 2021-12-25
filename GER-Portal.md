@@ -1,4 +1,4 @@
-Portale sind neben Warps und Homes klassische Teleportmöglichkeiten. Anderes als Warps und Homes, wird aber kein Befehl audgeführt um sich zu den jeweiligen Zielpunkten zu teleportieren. Deshalb bedarf es ein Wenig mehr Aufwand um Portale zu erstellen. Ich füge hinzu, dass auch Portale so geschrieben wurden, dass theoretisch Spieler Portale erstellen und einstellen können. Jedoch auf wie bei den Warps, kann man das auch nur den Admins überlassen.
+Portale sind neben Warps und Homes klassische Teleportmöglichkeiten. Anderes als Warps und Homes, wird aber kein Befehl ausgeführt um sich zu den jeweiligen Zielpunkten zu teleportieren. Deshalb bedarf es ein Wenig mehr Aufwand um Portale zu erstellen. Ich füge hinzu, dass auch Portale so geschrieben wurden, dass theoretisch Spieler Portale erstellen und einstellen können. Jedoch auf wie bei den Warps, kann man das auch nur den Admins überlassen.
 
 |Beschreibung||
 | ------------- | ------------- |
@@ -36,6 +36,9 @@ Portale beinhalten viele Einstellungsmöglichkeiten, die wie folgt sind:
 * Erster Eckpunkt des Portals
 * Zweiter Eckpunkt des Portals
 * Eigener Ausgangspunkt => Der Punkt, wo man herauskommt, wenn das Portal das Ziel eines anderen Portals ist.
+
+### Portal erstellen
+Um ein Portal zu erstellen, nutzt man zuerst den **/portalmode** Befehl. Dieser versetzt einen in den Modus um die 2 Eckpunkte, links und rechtsklick, zu erstellen. Sollten beide gesetzt sein, kann man das Portal nun über die klickbare Nachricht erstellen. Danach sollte man alle anderen Eigenschaften des Portals bearbeiten, mehr dazu bei den Befehlen.
 
 ### Portalziel setzten
 Um ein Portalziel zu setzten wird der Befehl **/portalsettarget** benutzt.<br>
