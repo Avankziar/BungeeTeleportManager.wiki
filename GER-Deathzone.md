@@ -19,4 +19,7 @@ Deathzone (dt.Todeszone) ist ein Ingame definiert Raum durch zwei Eckpunkte. Es 
 Für alle Pluginnutzer, solltet Ihr schon alles mit Deathzone, FirstSpawn und Respawn eingestellt haben, so könnt ihr den Befehl **/deathzonesimulatedeath** nutzen um eure Einstellung zu testen und somit einen simulierten Tod nachvollziehen.
 
 ### Ablauf
-Wir nehmen an, ein Spieler A stirbt. BTM wird nun durch die [**config_respawn.yml**, link fehlt] gehen um herauszufinden, wie der Spieler wiederbelebt werden soll. 
+Wir nehmen an, ein Spieler A stirbt. BTM wird nun durch die [**config_respawn.yml**, link fehlt] gehen um herauszufinden, wie der Spieler wiederbelebt werden soll.
+1. Wenn **Use.BTMRespawn** **false** ist, so wird der normale Vanilla Respawn genutzt. Wenn **true** geht es in der Liste weiter.
+2. Wenn **Use.PreferSimpleRespawnMechanic** **true** ist, so wird **Use.SimpleRespawnMechanic.RespawnAt** genutzt. Das ist vereinfachte Version und hier wird auch keine Deathzone abgefragt. Heißt, dies wäre die intern Serverübergreifende einzelne Lösung.
+3. 
