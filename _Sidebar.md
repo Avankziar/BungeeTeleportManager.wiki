@@ -21,7 +21,7 @@ Submechanics
 * InterfaceHub [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-InterfaceHub)
 
 Files
-* config.yml [ENG]() [GER]()
+* config.yml [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Config)
 * commands.yml [ENG]() [GER]()
 * config_forbiddenlist.yml [ENG]() [GER]()
 * config_permission.yml [ENG]() [GER]()
