@@ -16,9 +16,9 @@ Mechanics
 * Warp [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Warp)
 
 Submechanics
-* PermissionLevel [ENG]() [GER]()
-* AccessPermission [ENG]() [GER]()
-* InterfaceHub [ENG]() [GER]()
+* PermissionLevel [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-PermissionLevel)
+* AccessPermission [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-AccessPermission)
+* InterfaceHub [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-InterfaceHub)
 
 Files
 * config.yml [ENG]() [GER]()
