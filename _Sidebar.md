@@ -7,7 +7,7 @@ Mechanics
 * Entitytransport [ENG]() [GER]()
 * Firstspawn [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Firstspawn)
 * Homes [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Homes)
-* Portals [ENG]() [GER]()
+* Portals [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Portal)
 * RandomTeleport [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-RandomTeleport)
 * Respawn [ENG]() [GER]()
 * SavePoint [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-SavePoint)
