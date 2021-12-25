@@ -44,6 +44,7 @@ Mechanics
 * SavePoint [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-SavePoint)
 * Teleport [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Teleport)
 * Teleport Request(TPA) [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-TeleportRequest)
+* Warp [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Warp)
 
 Submechanics
 * PermissionLevel [ENG]() [GER]()
