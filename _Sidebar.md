@@ -39,7 +39,7 @@ New Build
 Home [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Home) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Home)<br>
 Mechanics
 * Back & Deathback [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Back-&-Deathback)
-* Custom [ENG]() [GER]()
+* Custom [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-CustomMechanic)
 * Deathzone [ENG]() [GER]()
 * Entitytransport [ENG]() [GER]()
 * Firstspawn [ENG]() [GER]()
