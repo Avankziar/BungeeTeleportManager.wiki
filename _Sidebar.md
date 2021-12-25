@@ -42,6 +42,7 @@ Mechanics
 * Homes [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Homes)
 * RandomTeleport [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-RandomTeleport)
 * SavePoint [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-SavePoint)
+* Teleport Request(TPA) [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-TeleportRequest)
 
 Submechanics
 * PermissionLevel [ENG]() [GER]()
