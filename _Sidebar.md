@@ -3,7 +3,7 @@ Import [ENG]() [GER]()<br>
 Mechanics
 * Back & Deathback [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Back-&-Deathback)
 * Custom [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-CustomMechanic)
-* Deathzone [ENG]() [GER]()
+* Deathzone [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Deathzone)
 * Entitytransport [ENG]() [GER]()
 * Firstspawn [ENG]() [GER]()
 * Homes [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Homes)
