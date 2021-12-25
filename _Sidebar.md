@@ -39,8 +39,14 @@ New Build
 Home [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Home) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Home)<br>
 Mechanics
 * Back & Deathback [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Back-&-Deathback)
+* Custom [ENG]() [GER]()
+* Deathzone [ENG]() [GER]()
+* Entitytransport [ENG]() [GER]()
+* Firstspawn [ENG]() [GER]()
 * Homes [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Homes)
+* Portals [ENG]() [GER]()
 * RandomTeleport [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-RandomTeleport)
+* Respawn [ENG]() [GER]()
 * SavePoint [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-SavePoint)
 * Teleport [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Teleport)
 * Teleport Request(TPA) [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-TeleportRequest)
@@ -50,3 +56,13 @@ Submechanics
 * PermissionLevel [ENG]() [GER]()
 * AccessPermission [ENG]() [GER]()
 * InterfaceHub [ENG]() [GER]()
+
+Files
+* config.yml [ENG]() [GER]()
+* commands.yml [ENG]() [GER]()
+* config_forbiddenlist.yml [ENG]() [GER]()
+* config_permission.yml [ENG]() [GER]()
+* config_respawn.yml [ENG]() [GER]()
+* config_spawncommands.yml [ENG]() [GER]()
+* randomteleports.yml [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-RandomTeleport)
+* language.yml [ENG]() [GER]()
