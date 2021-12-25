@@ -25,7 +25,7 @@ Files
 * commands.yml [ENG]() [GER]()
 * config_forbiddenlist.yml [ENG]() [GER]()
 * config_permission.yml [ENG]() [GER]()
-* config_respawn.yml [ENG]() [GER]()
+* config_respawn.yml [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Deathzone)
 * config_spawncommands.yml [ENG]() [GER]()
 * randomteleports.yml [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-RandomTeleport)
 * language.yml [ENG]() [GER]()
