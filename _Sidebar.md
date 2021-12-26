@@ -1,7 +1,7 @@
 Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
 Import [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
 Mechanics
-* Back & Deathback [[ENG|ENG-Back-&-Deathback]] [[GER|GER-Back-&-Deathback]]
+* Back & Deathback [[ENG|ENG-Back-and-Deathback]] [[GER|GER-Back-and-Deathback]]
 * Custom [[ENG|ENG-CustomMechanic]] [[GER|GER-CustomMechanic]]
 * Deathzone [[ENG|ENG-Deathzone]] [[GER|GER-Deathzone]]
 * Entitytransport [[ENG|ENG-Entitytransport]] [[GER|GER-Entitytransport]]
