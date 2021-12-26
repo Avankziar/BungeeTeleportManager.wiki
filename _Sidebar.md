@@ -9,9 +9,9 @@ Mechanics
 * Homes [[ENG|ENG-Homes]] [[GER|GER-Homes]]
 * Portals [[ENG|ENG-Portal]] [[GER|GER-Portal]]
 * RandomTeleport [[ENG|ENG-RandomTeleport]] [[GER|GER-RandomTeleport]]
-* Respawn [[ENG|ENG-Respawn]] [[GER|GER-Respawn]](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Respawn)
-* SavePoint [[ENG|ENG-SavePoint]] [[GER|GER-SavePoint]](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-SavePoint)
-* Teleport [[ENG|ENG-Teleport]] [[GER|GER-Teleport]](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Teleport)
+* Respawn [[ENG|ENG-Respawn]] [[GER|GER-Respawn]]
+* SavePoint [[ENG|ENG-SavePoint]] [[GER|GER-SavePoint]]
+* Teleport [[ENG|ENG-Teleport]] [[GER|GER-Teleport]]
 * Teleport Request(TPA) [[ENG|ENG-TeleportRequest]] [[GER|GER-TeleportRequest]]
 * Warp [[ENG|ENG-Warp]] [[GER|GER-Warp]]
 
