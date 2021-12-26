@@ -4,7 +4,7 @@ Mechanics
 * Back & Deathback [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Back-&-Deathback)
 * Custom [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-CustomMechanic)
 * Deathzone [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Deathzone)
-* Entitytransport [ENG]() [GER]()
+* Entitytransport [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Entitytransport)
 * Firstspawn [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Firstspawn)
 * Homes [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Homes)
 * Portals [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Portal)
