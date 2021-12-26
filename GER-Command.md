@@ -25,19 +25,20 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 # Home
 |Benutzung|Beschreibung|
 |---------|---------|
-|/home &lt;Homename&gt; [Spielername]|Teleportiert den Spieler zu dem Home. Zusatzt, bei Angabe eines Spielernamens wird das Home des Spielers anvisiert|
-|/sethome &lt;Homename&gt;|Erstellt oder setzt das Home neu.|
-|/homecreate &lt;Homename&gt;|Erstellt oder setzt das Home neu.|
+|/home [Homename] [Spielername]|Teleportiert den Spieler zu dem Home. Zusatz, bei Angabe eines Spielernamens wird das Home des Spielers anvisiert. Ohne Argumente wird das priorisierte Home genutzt.|
+|/sethome &lt;Homename&gt; [Priorisiert(boolean)]|Erstellt oder setzt das Home neu. Optional macht es dieses home zu Haupthome|
+|/homecreate &lt;Homename&gt;[Priorisiert(boolean)]|Erstellt oder setzt das Home neu. Optional macht es dieses home zu Haupthome|
 |/delhome &lt;Homename&gt;|Löscht das Home.|
 |/homeremove &lt;Homename&gt;|Löscht das Home.|
 |/homes [Seitenzahl] [Spielername]|Zeigt alle Homes, sortiert nach Server und Welt, des Spielers an.<br>Zusatz, die Seitenzahl ermöglicht eine Seitenansicht.<br>Zusatz 2, bei Angabe des Spielernamens, zeigt es alle Home des Spielers an.|
 |/homeliste [Seitenzahl] [Server Oder Welt]|Zeigt alle Homes an. Filterbar nach Server oder Weltnamen|
 |/homesdeleteserverworld &lt;Server&gt; &lt;Welt&gt;|Löscht alle Homes auf dem spezifizierten Server und Welt. (Beispiel: Farmweltresets!)|
+|/homesetpriority &lt;Homename&gt;|Priorisiert das angegebene Home.|
 
 # RandomTeleport
 |Benutzung|Beschreibung|
 |---------|---------|
-|/randomteleport|Teleportiert den Spieler zu einer zufälligen Location (Welche per config definiert wurden)|
+|/randomteleport [Name des RTP]|Teleportiert den Spieler zu einer zufälligen Location (Welche per config definiert wurden). Mehr dazu [[hier|GER-RandomTeleport]].|
 
 # SavePoint
 Falls du/er/sie/es per Commandblock diesen Befehl ausführen wollt, kann ich euch das Plugin [CommandHook](https://www.spigotmc.org/resources/commandhook.61415/) wärmstens empfehlen. Dadurch kannst du den Wert **Spielernamen** durch @p oder @a etc. ersetzten.
@@ -70,6 +71,7 @@ Falls du/er/sie/es per Commandblock diesen Befehl ausführen wollt, kann ich euc
 |/tphere &lt;Spielername&gt;|Teleportiert den angegebenen Spieler zu einem selbst.|
 |/tpall|Teleportiert alle Spieler zu einem.|
 |/tppos &lt;&lt;[Server] [Welt]&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt; [Yaw] [Pitch]>|Teleportiert den Spieler zu den angegebenen Koordinaten.|
+|/tpsilent &lt;Spielername&gt;|Teleportiert den ausführenden Spieler leise zum angegebenen Spieler. Je nach Konfiguration wird der ausführende Spieler ins Vanish gesetzt.|
 
 # Warp
 |Benutzung|Beschreibung|
@@ -96,3 +98,4 @@ Falls du/er/sie/es per Commandblock diesen Befehl ausführen wollt, kann ich euc
 |/warpremoveblacklist &lt;Warpname&gt; &lt;Spielername&gt;|Entfernt einen Spieler von der Blackliste.|
 |/warpsetcategory &lt;Warpname&gt; &lt;Kategorie&gt;|Setzt die Kategorie des Warps.|
 |/warpsdeleteserverworld &lt;Server&gt; &lt;Welte&gt;|Löscht alle Warps auf dem Server und der Welt. (Beide müssen zutreffen um den Warp zu löschen)|
+|/warpsetportalaccess &lt;Warpname&gt; &lt;Wert&gt;|Stellt den Zugang des Warp ein. Erlaubte Werte sind: ONLY, IRRELEVANT, FORBIDDEN|
