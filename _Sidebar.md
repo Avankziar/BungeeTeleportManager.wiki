@@ -1,5 +1,4 @@
-Test [[blub|ENG-Home]] 
-Home [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Home) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Home)<br>
+Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
 Import [ENG]() [GER]()<br>
 Mechanics
 * Back & Deathback [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Back-&-Deathback)
