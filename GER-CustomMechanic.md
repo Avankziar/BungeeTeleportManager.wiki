@@ -7,13 +7,15 @@ Es gibt zurzeit 2 aufrufbare Events:<br>
 
 Listenable Events (dt.zuhörbare Events) sind von BTM zur Verfügung gestellte Events, welche BTM selbst aufruft und andere Plugins dann zuhören können um dort etwas zu tun.
 Derweil gibt es 7 solcher Events, welche sind:
-* **main.java.me.avankziar.spigot.btm.events.listenable.miscellaneous.EntityTeleportToPlayerEvent**
-* **main.java.me.avankziar.spigot.btm.events.listenable.miscellaneous.**
-* ****
-* ****
-* ****
-* ****
-* ****
+1. **main.java.me.avankziar.spigot.btm.events.listenable.miscellaneous.EntityTeleportToPlayerEvent**
+2. **main.java.me.avankziar.spigot.btm.events.listenable.miscellaneous.EntityTeleportToPositionEvent**
+3. **main.java.me.avankziar.spigot.btm.events.listenable.playertoplayer.TpAPreRequestEvent**
+4. **main.java.me.avankziar.spigot.btm.events.listenable.playertoplayer.TpPreTeleportEvent**
+5. **main.java.me.avankziar.spigot.btm.events.listenable.playertoposition.HomePreTeleportEvent**
+6. **main.java.me.avankziar.spigot.btm.events.listenable.playertoposition.PortalPreTeleportEvent**
+7. **main.java.me.avankziar.spigot.btm.events.listenable.playertoposition.WarpPreTeleportEvent**
+
+Diese Events werden in der jeweiligen Mechanik aufgerufen.
 
 |Beschreibung||
 | ------------- | ------------- |
