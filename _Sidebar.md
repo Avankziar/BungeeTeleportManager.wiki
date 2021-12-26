@@ -1,34 +1,47 @@
 Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
-Import [ENG]() [GER]()<br>
+Import [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
 Mechanics
-* Back & Deathback [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Back-&-Deathback)
-* Custom [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-CustomMechanic)
-* Deathzone [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Deathzone)
-* Entitytransport [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Entitytransport)
-* Firstspawn [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Firstspawn)
-* Homes [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Homes)
-* Portals [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Portal)
-* RandomTeleport [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-RandomTeleport)
-* Respawn [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Respawn)
-* SavePoint [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-SavePoint)
-* Teleport [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Teleport)
-* Teleport Request(TPA) [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-TeleportRequest)
-* Warp [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Warp)
+* Back & Deathback [[ENG|ENG-Back-&-Deathback]] [[GER|GER-Back-&-Deathback]]
+* Custom [[ENG|ENG-CustomMechanic]] [[GER|GER-CustomMechanic]]
+* Deathzone [[ENG|ENG-Deathzone]] [[GER|GER-Deathzone]]
+* Entitytransport [[ENG|ENG-Entitytransport]] [[GER|GER-Entitytransport]]
+* Firstspawn [[ENG|ENG-Firstspawn]] [[GER|GER-Firstspawn]]
+* Homes [[ENG|ENG-Homes]] [[GER|GER-Homes]]
+* Portals [[ENG|ENG-Portal]] [[GER|GER-Portal]]
+* RandomTeleport [[ENG|ENG-RandomTeleport]] [[GER|GER-RandomTeleport]]
+* Respawn [[ENG|ENG-Respawn]] [[GER|GER-Respawn]](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Respawn)
+* SavePoint [[ENG|ENG-SavePoint]] [[GER|GER-SavePoint]](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-SavePoint)
+* Teleport [[ENG|ENG-Teleport]] [[GER|GER-Teleport]](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Teleport)
+* Teleport Request(TPA) [[ENG|ENG-TeleportRequest]] [[GER|GER-TeleportRequest]]
+* Warp [[ENG|ENG-Warp]] [[GER|GER-Warp]]
 
 Submechanics
-* PermissionLevel [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-PermissionLevel)
-* AccessPermission [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-AccessPermission)
-* InterfaceHub [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-InterfaceHub)
+* PermissionLevel [[ENG|ENG-PermissionLevel]] [[GER|GER-PermissionLevel]]
+* AccessPermission [[ENG|ENG-AccessPermission]] [[GER|GER-AccessPermission]]
+* InterfaceHub [[ENG|ENG-InterfaceHub]] [[GER|GER-InterfaceHub]]
+
+Commands [[ENG|ENG-Command]] [[GER|GER-Command]]
+* Back [[ENG|ENG-Command#back]] [[GER|GER-Command#back]]
+* Deathback [[ENG|ENG-Command#deathback]] [[GER|GER-Command#deathback]]
+* Custom [[ENG|ENG-Command#custom]] [[GER|GER-Command#custom]]
+* Home [[ENG|ENG-Command#home]] [[GER|GER-Command#home]]
+* RandomTeleport [[ENG|ENG-Command#randomteleport]] [[GER|GER-Command#randomteleport]]
+* SavePoint [[ENG|ENG-Command#savepoint]] [[GER|GER-Command#savepoint]]
+* Tp [[ENG|ENG-Command#tp]] [[GER|GER-Command#tp]]
+* Tpa [[ENG|ENG-Command#tpa]] [[GER|GER-Command#tpa]]
+* Warp [[ENG|ENG-Command#warp]] [[GER|GER-Command#warp]]
+
+Permission [[ENG|ENG-Permission]] [[GER|GER-Permission]]
 
 Files
-* config.yml [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Config)
-* commands.yml [ENG]() [GER]()
-* config_forbiddenlist.yml [ENG]() [GER]()
-* config_permission.yml [ENG]() [GER]()
-* config_respawn.yml [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Deathzone)
-* config_spawncommands.yml [ENG]() [GER]()
-* randomteleports.yml [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-RandomTeleport)
-* language.yml [ENG]() [GER]()
+* config.yml [[ENG|ENG-Config]] [[GER|GER-Config]]
+* commands.yml [[ENG|ENG-]] [[GER|GER-]]
+* config_forbiddenlist.yml [[ENG|ENG-]] [[GER|GER-]]
+* config_permission.yml [[ENG|ENG-]] [[GER|GER-]]
+* config_respawn.yml [[ENG|ENG-Deathzone]] [[GER|GER-Deathzone]]
+* config_spawncommands.yml [[ENG|ENG-]] [[GER|GER-]]
+* randomteleports.yml [[ENG|ENG-RandomTeleport]] [[GER|GER-RandomTeleport]]
+* language.yml [[ENG|ENG-]] [[GER|GER-]]
 
 New
 ***
