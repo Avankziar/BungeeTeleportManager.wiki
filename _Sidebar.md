@@ -1,3 +1,4 @@
+Test [[blub|ENG-Home]] 
 Home [ENG](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Home) [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Home)<br>
 Import [ENG]() [GER]()<br>
 Mechanics
@@ -9,7 +10,7 @@ Mechanics
 * Homes [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Homes)
 * Portals [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Portal)
 * RandomTeleport [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-RandomTeleport)
-* Respawn [ENG]() [GER]()
+* Respawn [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Respawn)
 * SavePoint [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-SavePoint)
 * Teleport [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Teleport)
 * Teleport Request(TPA) [ENG]() [GER](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-TeleportRequest)
