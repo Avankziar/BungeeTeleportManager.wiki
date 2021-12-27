@@ -12,40 +12,49 @@ Bedenkt auch, dass Bestimmte Permission mit einem "." (Punkt) enden. Diese Permi
 
 Alle Permissionpfade in der commands.yml starten mit "Bypass."
 
+Falls &lt;Mechanik&gt; in der **Permission** kommt, sind die Mechaniken in der Kleinschreibung gemeint:<br>
+back, deathback, deathzone, custom, entitytransport, firstspawn, home, portal, randomteleport, respawn, savepoint, tpa, teleport, warp<br>
+Mit einer &lt;Zahl&gt; sind ganze Zahlen (1 oder 2 oder 42) gemeint.<br>
+Mit &lt;EnityType&gt; sind alle [Entity Typen](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) in Minecraft gemeint in Kleinschreibung.<br>
+Mit &lt;Server&gt; sind Server oder ServerCluster des PermissionLevelSystem gemeint.
+Mit &lt;World&gt; sind Welten oder WeltenCluster des PermissionLevelSystem gemeint.
+
 |Pfad|Permission|Beschreibung|
 |----------|----------|----------|
-|Back.Cost|btm.bypass.back.cost|Umgeht die Kosten für den /back.|
-|Back.Delay|btm.bypass.back.delay|Umgeht den Config-Delay für /back.|
-|DeathBack.Delay|btm.bypass.deathback.delay|Umgeht den Config-Delay für /deathback.|
-|Custom.Delay|btm.bypass.custom.delay|Umgeht den Config-Delay für Custom-Teleports von externen Plugins.|
+|Cost|btm.bypass.cost.&lt;Mechanik&gt;|Umgeht die Kosten für die jeweilige Mechanik.|
+|Delay|btm.bypass.delay.&lt;Mechanik&gt;|Umgeht die Teleportverzögerung für die jeweilige Mechanik.|
+|Forbidden.Create|btm.bypass.forbidden.create.&lt;Mechanik&gt;|Umgeht das Verbot, in der jeweiligen Mechanik, bspw. Homes setzten zu können, wenn das in den Forbiddenlist drin stehen würde.|
+|Forbidden.Use|btm.bypass.forbidden.use.&lt;Mechanik&gt;|Umgeht das Verbot, in der jeweiligen Mechanik, bspw. Homes nutzen  zu können, wenn das in den Forbiddenlist drin stehen würde.|
+||||
+|EntityTransport.Admin|btm.bypass.entitytransport.admin|Übergeht alle nicht weiter genannten Entitytransport Permission Bypasse. Bspw. Eigentümerstatusabfrage|
+|EntityTransport.AccessList|btm.bypass.entitytransport.accesslist|Lässt die Zugriffslisten anderer Spieler sehen.|
+|EntityTransport.Serialization|btm.bypass.entitytransport.serialization.&lt;EnityType&gt;|Erteilt das Rechts, dass angegebene Entity transportieren zu dürfen(Sofern nicht andere Permission fehlen etc.)|
+||||
 |Home.Other|btm.cmd.staff.home.home.other|Lässt den Spieler zu Homes andere Spieler Teleportieren.|
 |Home.HomesOther|btm.cmd.staff.home.homes.other|Lässt den Spieler die Homes anderer Spieler einsehen.|
 |Home.Admin|btm.bypass.home.admin|Lässt beim /homelist nach einem Server oder Welt sortieren.|
 |Home.Toomany|btm.bypass.home.toomany|Lässt den Spieler zu seine Homes teleportieren, obwohl dieser schon zuviele Homes hat.|
-|Home.Cost|btm.bypass.home.cost|Umgeht die Kosten für /sethome und /home.|
-|Home.Forbidden|btm.bypass.home.forbidden|Lässt den Spieler trotz der Verbotenen Listen dort einen Home setzten.|
-|Home.Delay|btm.bypass.home.delay|Umgeht den Config-Delay für /home.|
-|Home.Count.World|btm.count.home.world.|Setzt mit einer Zahl am Ende, die Maximalen Homes auf dem PermissionLevel "Welt"|
-|Home.Count.Server|btm.count.home.server.|Setzt mit einer Zahl am Ende, die Maximalen Homes auf dem PermissionLevel "Server"|
-|Home.Count.Global|btm.count.home.global.|Setzt mit einer Zahl am Ende, die Maximalen Homes auf dem PermissionLevel "Global"|
-|RandomTeleport.Cost|btm.bypass.randomteleport.cost|Umgeht die Kosten bei /randomteleport.|
-|RandomTeleport.Delay|btm.bypass.randomteleport.delay|Umgeht den Config-Delay für /randomteleport.|
+|Home.Count.World|btm.count.home.world.&lt;World&gt;.&lt;Zahl&gt;|Setzt mit einer Zahl am Ende, die Maximalen Homes auf dem PermissionLevel "Welt"|
+|Home.Count.Server|btm.count.home.server.&lt;Server&gt;.&lt;Zahl&gt;|Setzt mit einer Zahl am Ende, die Maximalen Homes auf dem PermissionLevel "Server"|
+|Home.Count.Global|btm.count.home.global.&lt;Zahl&gt;|Setzt mit einer Zahl am Ende, die Maximalen Homes auf dem PermissionLevel "Global"|
+||||
+|Portal.Other|btm.bypass.portal.portals.other||
+|Portal.Admin|btm.bypass.portal.admin||
+|Portal.Placer|btm.bypass.portal.placer||
+|Portal.Blacklist|btm.bypass.portal.blacklist||
+|Portal.Toomany|btm.bypass.portal.toomany||
+||||
 |SavePoint.Other|btm.bypass.savepoint.other|Lässt den Spieler zu dem SavePoint eines anderen Teleportieren|
 |SavePoint.SavePointsOther|btm.bypass.savepoint.savepointsother|Lässt den Spieler die SavePoints von anderen Spieler einsehen.|
-|SavePoint.Delay|btm.bypass.savepoint.delay|Umgeht den Config-Delay von /savepoint|
+||||
 |Tp.Tpatoggle|btm.bypass.tp.tpatoggle|Umgeht die Automatische Anfrageblockierung von /tpa und /tpahere|
-|Tp.Cost|btm.bypass.tp.cost|Umgeht die Kosten von /tpa und /tpahere|
-|Tp.Forbidden|btm.bypass.tp.forbidden|Lässt Spieler trotz Verbotenlisten /tpa und /tpahere ausführen.|
 |Tp.Silent|btm.bypass.tp.silent|Sendet dem Spieler die Nachricht, falls sich ein anderer Spieler zu einem Teleportiert.|
-|Tp.Delay|btm.bypass.tp.delay|Umgeht den Config-Delay bei /tpa und /tpahere|
+||||
 |Warp.Other|btm.bypass.warp.warp.other|Lässt den Spieler andere Spieler zu Warps warpen. (Ohne deren Einwilligung)|
 |Warp.WarpsOther|btm.bypass.warp.warps.other|Lässt den Spieler die Warps anderer Spieler einsehen.|
-|Warp.Count.World|btm.count.warp.world.|Setzt mit einer Zahl am Ende, die Maximalen Warps auf dem PermissionLevel "Welt"|
-|Warp.Count.Server|btm.count.warp.server.|Setzt mit einer Zahl am Ende, die Maximalen Warps auf dem PermissionLevel "Server"|
-|Warp.Count.Global|btm.count.warp.global.|Setzt mit einer Zahl am Ende, die Maximalen Warps auf dem PermissionLevel "Global"|
 |Warp.Admin|btm.bypass.warp.admin|Falls die Perm vorhanden ist, kann man jeden Warp ändern sowie alle Warp-Permission/Passwort/Eigentümer Abfragen umgehen|
 |Warp.Blacklist|btm.bypass.warp.blacklist|Lässt den Spieler zu Warps warpen, wo er auf der Blackliste steht.|
 |Warp.Toomany|btm.bypass.warp.toomany|Lässt den Spieler warpen obwohl er zuviele Warps hat.|
-|Warp.Cost|btm.bypass.warp.cost|Umgeht die Kosten beim /warpcreate und /warp|
-|Warp.Forbidden|btm.bypass.warp.forbidden|Lässt den Spieler Warps auf Verbotenen Server und Welten erstellen.|
-|Warp.Delay|btm.bypass.warp.delay|Umgeht den Config-Delay für /warp.|
+|Warp.Count.World|btm.count.warp.world.&lt;World&gt;.&lt;Zahl&gt;|Setzt mit einer Zahl am Ende, die Maximalen Warps auf dem PermissionLevel "Welt"|
+|Warp.Count.Server|btm.count.warp.server.&lt;Server&gt;.&lt;Zahl&gt;|Setzt mit einer Zahl am Ende, die Maximalen Warps auf dem PermissionLevel "Server"|
+|Warp.Count.Global|btm.count.warp.global.&lt;Zahl&gt;|Setzt mit einer Zahl am Ende, die Maximalen Warps auf dem PermissionLevel "Global"|
