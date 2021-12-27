@@ -18,6 +18,7 @@ Mechanics
 Submechanics
 * PermissionLevel [[ENG|ENG-PermissionLevel]] [[GER|GER-PermissionLevel]]
 * AccessPermission [[ENG|ENG-AccessPermission]] [[GER|GER-AccessPermission]]
+* PortalCooldown [[ENG|ENG-PortalCooldown]] [[GER|GER-PortalCooldown]]
 * InterfaceHub [[ENG|ENG-InterfaceHub]] [[GER|GER-InterfaceHub]]
 
 Commands [[ENG|ENG-Command]] [[GER|GER-Command]]
