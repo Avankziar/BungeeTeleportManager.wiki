@@ -40,7 +40,7 @@ Permission [[ENG|ENG-Permission]] [[GER|GER-Permission]]
 
 Files
 * config.yml [[ENG|ENG-Config]] [[GER|GER-Config]]
-* commands.yml [[ENG|ENG-]] [[GER|GER-]]
+* commands.yml [[ENG|ENG-]] [[GER|GER-CommandsFile]]
 * config_forbiddenlist.yml [[ENG|ENG-]] [[GER|GER-]]
 * config_permission.yml [[ENG|ENG-]] [[GER|GER-]]
 * config_respawn.yml [[ENG|ENG-Deathzone]] [[GER|GER-Deathzone]]
