@@ -75,7 +75,7 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 |/portallist [Seitenzahl] [Kategorie]|Zeigt seitenbasiert alle Portale an.|
 |/portalinfo &lt;Portalname&gt;|Zeigt alle Portal Informationen an.|
 |/portaldeleteserverworld &lt;Server&gt; &lt;Welt&gt;|Löscht alle Portal auf einem bestimmten Server und Welt.|
-|/portalsearch &lt;Seitenzahl&gt; &lt;xxxx:Wert&gt;|Sucht mit den angegeben Argumenten eine Liste aus Portalen.|
+|/portalsearch &lt;Seitenzahl&gt; &lt;xxxx:Wert&gt;|Sucht mit den angegeben Argumenten eine Liste aus Portalen. Kürzel sind: server, world, owner(owner:null ist möglich), category, member|
 |/portalsetname &lt;Portalname&gt; &lt;neuer Name&gt;|Setzt den Namen des Portals.|
 |/portalsetowner &lt;Portalname&gt; &lt;Spielername/null&gt;|Setzt den Eigentümer des Portals.|
 |/portalsetpermission &lt;Portalname&gt; &lt;Permission/null&gt;|Setzt die Permission des Portals.|
@@ -87,12 +87,12 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 |/portalsetcategory &lt;Portalname&gt; &lt;Kategorie&gt;|Setzt eine Kategory für das Portal.|
 |/portalsetownexitpoint &lt;Portalname&gt;|Setzt den Teleportausgangspunkt des Portals.|
 |/portalsetposition &lt;Portalname&gt;|Setzt die Eckpunkt des Portal neu.|
-|/portalsetdefaultcooldown &lt;Portalname&gt; &lt;Zeitkürzel:value&gt;|Setzt den Default Cooldown des Portal. (Config Cooldown ist priorisiert)|
+|/portalsetdefaultcooldown &lt;Portalname&gt; &lt;Zeitkürzel:value&gt;|Setzt den Default Cooldown des Portal. (Config Cooldown ist priorisiert) Kürzel sind: y, year, d, day, h, hour, m, minute, s, second|
 |/portalsettarget &lt;Portalname&gt; &lt;TargetType&gt; [Zusatzinfo]|Setzt das Ziel des Portal mit Zusatztinfo. Beispiel: <BACK>; <HOME>; <HOME> [Lager] etc.|
 |/portalsetpostteleportmessage &lt;Portalname&gt; &lt;Nachricht&gt;|Setzt die Nachricht, welche nach dem Teleport gesendet wird.|
 |/portalsetaccessdenialmessage &lt;Portalname&gt; &lt;Nachricht&gt;|Setzt die Nachricht, welche gesendet wird, falls man das Portal nicht benutzten darf.|
 |/portalsettriggerblock &lt;Portalname&gt; &lt;Material&gt;|Setzt das Material welches als Portaltrigger dient. Dieser muss ein transparenter Block sein.|
-|/portalsetthrowback &lt;Portalname&gt; &lt;x.x Nummer&gt;|Setzt den Throwback Wert als Dezimalzahl.|
+|/portalsetthrowback &lt;Portalname&gt; &lt;x.x Nummer&gt;|Setzt den Throwback Wert als Dezimalzahl. Default ist 0.7|
 |/portalsetprotectionradius &lt;Portalname&gt;|Setzt den Radius an Blöcken, wo sich kein Block durch Wasser, Lava oder eine Creeperexplosion verändern kann.|
 |/portalsetsound &lt;Portalname&gt; &lt;Sound&gt;|Setzt den Sound der abgespielt wird, wenn man erfolgreich durch ein Portal teleportiert wird.|
 |/portalsetaccesstype &lt;Portalname&gt;|Toggelt ob ein Portal öffentlich oder privat ist. (Privat dürfen nur der Eigentümer und Mitglieder das Portal benutzten)|
