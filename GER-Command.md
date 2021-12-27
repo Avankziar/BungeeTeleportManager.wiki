@@ -77,8 +77,8 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 |/portaldeleteserverworld &lt;Server&gt; &lt;Welt&gt;|Löscht alle Portal auf einem bestimmten Server und Welt.|
 |/portalsearch &lt;Seitenzahl&gt; &lt;xxxx:Wert&gt;|Sucht mit den angegeben Argumenten eine Liste aus Portalen.|
 |/portalsetname &lt;Portalname&gt; &lt;neuer Name&gt;|Setzt den Namen des Portals.|
-|/portalsetowner &lt;Portalname&gt; &lt;Spielername|null&gt;|Setzt den Eigentümer des Portals.|
-|/portalsetpermission &lt;Portalname&gt; &lt;Permission&gt;|Setzt die Permission des Portals.|
+|/portalsetowner &lt;Portalname&gt; &lt;Spielername/null&gt;|Setzt den Eigentümer des Portals.|
+|/portalsetpermission &lt;Portalname&gt; &lt;Permission/null&gt;|Setzt die Permission des Portals.|
 |/portalsetprice &lt;Portalname&gt; &lt;Preis&gt;|Setzt den Benutzungspreis des Portals.|
 |/portaladdmember &lt;Portalname&gt; &lt;Spielername&gt;|Fügt einen Spieler dem Portal als Mitglied hinzu.|
 |/portalremovemember &lt;Portalname&gt; &lt;Spielername&gt;|Entfernt einen Spieler als Mitglied vom Portal.|
@@ -107,7 +107,10 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 # Respawn
 |Benutzung|Beschreibung|
 |---------|---------|
-|/||
+|/respawn &lt;Respawnname&gt;|Teleportiert dich zu dem Respawn.|
+|/respawncreate &lt;Respawnname&gt;|Erstellt oder setzt einen Respawn neu.|
+|/respawnremove &lt;Respawnname&gt;|Löscht den Respawn.|
+|/respawnlist [Seitenzahl]|Zeigt alle Respawn seitenbasiert an.|
 
 # SavePoint
 Falls du/er/sie/es per Commandblock diesen Befehl ausführen wollt, kann ich euch das Plugin [CommandHook](https://www.spigotmc.org/resources/commandhook.61415/) wärmstens empfehlen. Dadurch kannst du den Wert **Spielernamen** durch @p oder @a etc. ersetzten.
