@@ -46,7 +46,7 @@ Files
 * config_permissionlevel.yml [[ENG|ENG-PermissionLevel]] [[GER|GER-PermissionLevel]]
 * config_respawn.yml [[ENG|ENG-Deathzone]] [[GER|GER-Deathzone]]
 * randomteleports.yml [[ENG|ENG-RandomTeleport]] [[GER|GER-RandomTeleport]]
-* language.yml [[ENG|ENG-]] [[GER|GER-]]
+* language.yml [[ENG|ENG-]] [[GER|GER-Config#sprachen]]
 
 New
 ***
