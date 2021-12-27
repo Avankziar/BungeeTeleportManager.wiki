@@ -38,11 +38,14 @@ Mit &lt;World&gt; sind Welten oder WeltenCluster des PermissionLevelSystem gemei
 |Home.Count.Server|btm.count.home.server.&lt;Server&gt;.&lt;Zahl&gt;|Setzt mit einer Zahl am Ende, die Maximalen Homes auf dem PermissionLevel "Server"|
 |Home.Count.Global|btm.count.home.global.&lt;Zahl&gt;|Setzt mit einer Zahl am Ende, die Maximalen Homes auf dem PermissionLevel "Global"|
 ||||
-|Portal.Other|btm.bypass.portal.portals.other||
-|Portal.Admin|btm.bypass.portal.admin||
-|Portal.Placer|btm.bypass.portal.placer||
-|Portal.Blacklist|btm.bypass.portal.blacklist||
-|Portal.Toomany|btm.bypass.portal.toomany||
+|Portal.Other|btm.bypass.portal.portals.other|Um beim **/portals** Befehl die Portale der anderen Spieler zu sehen.|
+|Portal.Admin|btm.bypass.portal.admin|Falls die Perm vorhanden ist, kann man jedes Portal ändern sowie alle Portal-Permission/Eigentümer Abfragen umgehen, sowie sich alle Infos zu einem Portal anzeigen lassen.|
+|Portal.Placer|btm.bypass.portal.placer|Wird benötigt um durch die Blockreplacer des **/portalitem** diese in Netherportale, Endportale und Endgateway Blöcke zu ändern.|
+|Portal.Blacklist|btm.bypass.portal.blacklist|Lässt den Spieler zu Portale nutzen, obwohl er auf der Blackliste steht.|
+|Portal.Toomany|btm.bypass.portal.toomany|Lässt den Spieler Portale nutzen obwohl er zuviele Portale hat.|
+|Portal.Count.World|btm.count.portal.world.&lt;World&gt;.&lt;Zahl&gt;|Setzt mit einer Zahl am Ende, die Maximalen Portale auf dem PermissionLevel "Welt"|
+|Portal.Count.Server|btm.count.portal.server.&lt;Server&gt;.&lt;Zahl&gt;|Setzt mit einer Zahl am Ende, die Maximalen Portale auf dem PermissionLevel "Server"|
+|Portal.Count.Global|btm.count.portal.global.&lt;Zahl&gt;|Setzt mit einer Zahl am Ende, die Maximalen Portale auf dem PermissionLevel "Global"|
 ||||
 |SavePoint.Other|btm.bypass.savepoint.other|Lässt den Spieler zu dem SavePoint eines anderen Teleportieren|
 |SavePoint.SavePointsOther|btm.bypass.savepoint.savepointsother|Lässt den Spieler die SavePoints von anderen Spieler einsehen.|
