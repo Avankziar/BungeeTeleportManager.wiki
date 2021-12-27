@@ -17,7 +17,12 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 # Deathback
 |Benutzung|Beschreibung|
 |---------|---------|
-|/deathback|Teleportiert den Spieelr zu seinem Deathback.|
+|/deathback|Teleportiert den Spieler zu seinem Deathback.|
+
+# Deathzone
+|Benutzung|Beschreibung|
+|---------|---------|
+|/deathzone||
 
 # Custom
 Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Befehle von den externen Plugins wichtig zu wissen.
