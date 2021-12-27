@@ -25,17 +25,33 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 # Deathzone
 |Benutzung|Beschreibung|
 |---------|---------|
-|/||
+|/deathzonecreate &lt;Deathzonename&gt;|Erstellt eine Deathzone.|
+|/deathzoneremove &lt;Deathzonename&gt;|Löscht die Deathzone.|
+|/deathzonesetcategory &lt;Deathzonename&gt; &lt;Kategorie&gt; &lt;Subkategorie&gt;|Setzt die Kategorie und Subkategorie.|
+|/deathzonesetname &lt;Deathzonename&gt; &lt;Neuer Name&gt;|Setzt einen neuen Namen für die Deathzone.|
+|/deathzonesetpriority &lt;Deathzonename&gt; &lt;Priorität&gt;|Setzt eine Priorität für die Deathzone.|
+|/deathzonesetdeathzonepath &lt;deathzonename&gt; &lt;configpath&gt;|Setzt den Config-Pfad für das Deathzoneflowchart.|
+|/deathzoneinfo &lt;Deathzonename&gt;|Zeigt alle Infos zu der Deathzone an.|
+|/deathzonelist [Seite] [Kürzel:Wert]... |Listet alle Deathzone auf. Mögliche Kürzel sind: server/world/category/subcategory|
+|/deathzonesimulatedeath |Simuliert den Tod des Spielers mit Logeinträge, was genau gemacht wird.|
+|/deathzonemode |Toggelt den Modus um die Eckpunkte der Deathzone zu setzten.|
 
 # Entitytransport
 |Benutzung|Beschreibung|
 |---------|---------|
-|/||
+|/entitytransport [Kürzel:Ziel]|Teleportiert das angeleihnte oder angeschaute Entity zum Home, Spieler oder Warp (h/pl/w)|
+|/entitytransportsetaccess &lt;Spielername&gt;|Gibt oder nimmt dem Spieler die Erlaubnis, Entitys zu seinem Aufenthaltsort zu schicken.|
+|/entitytransportaccesslist [Spielername]|Zeigt alle Spieler mit einer Entitytransport Erlaubnis bei diesem Spieler auf.|
+|/entitytransportsetowner &lt;Spielername&gt;|Überträgt die Eigentümerrechte des Entity auf den angegebenen Spieler.|
+|/entitytransportbuytickets &lt;Anzahl&gt; [Spielername]|Kauft Entitytransporttickets für einen Preis x an.|
 
 # Firstspawn
 |Benutzung|Beschreibung|
 |---------|---------|
-|/||
+|/firstspawn &lt;Servername&gt;|Teleportiert zum FirstSpawn des angegebenen Servers.|
+|/firstspawnset|Erstellt einen FirstSpawn auf dem Server, wo man sich befindet.|
+|/firstspawnremove &lt;Servername&gt;|Löscht den FirstSpawn des Servers.|
+|/firstspawninfo|Zeigt alle FirstSpawn aller Server an.|
 
 # Home
 |Benutzung|Beschreibung|
@@ -53,7 +69,35 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 # Portal
 |Benutzung|Beschreibung|
 |---------|---------|
-|/||
+|/portalcreate &lt;Portalname&gt;|Erstellt einen Portal.|
+|/portalremove &lt;Portalname&gt;|Löscht das Portal.|
+|/portals [Seitenzahl] [Spielername] [Kategorie]|Zeigt seitenbasiert deine Portale an.|
+|/portallist [Seitenzahl] [Kategorie]|Zeigt seitenbasiert alle Portale an.|
+|/portalinfo &lt;Portalname&gt;|Zeigt alle Portal Informationen an.|
+|/portaldeleteserverworld &lt;Server&gt; &lt;Welt&gt;|Löscht alle Portal auf einem bestimmten Server und Welt.|
+|/portalsearch &lt;Seitenzahl&gt; &lt;xxxx:Wert&gt;|Sucht mit den angegeben Argumenten eine Liste aus Portalen.|
+|/portalsetname &lt;Portalname&gt; &lt;neuer Name&gt;|Setzt den Namen des Portals.|
+|/portalsetowner &lt;Portalname&gt; &lt;Spielername|null&gt;|Setzt den Eigentümer des Portals.|
+|/portalsetpermission &lt;Portalname&gt; &lt;Permission&gt;|Setzt die Permission des Portals.|
+|/portalsetprice &lt;Portalname&gt; &lt;Preis&gt;|Setzt den Benutzungspreis des Portals.|
+|/portaladdmember &lt;Portalname&gt; &lt;Spielername&gt;|Fügt einen Spieler dem Portal als Mitglied hinzu.|
+|/portalremovemember &lt;Portalname&gt; &lt;Spielername&gt;|Entfernt einen Spieler als Mitglied vom Portal.|
+|/portaladdblacklist &lt;Portalname&gt; &lt;Spielername&gt;|Setzt einen Spieler auf die Blacklist des Portals.|
+|/portalremoveblacklist &lt;Portalname&gt; &lt;Spielername&gt;|Entfernt einen Spieler von der Blacklist des Portals.|
+|/portalsetcategory &lt;Portalname&gt; &lt;Kategorie&gt;|Setzt eine Kategory für das Portal.|
+|/portalsetownexitpoint &lt;Portalname&gt;|Setzt den Teleportausgangspunkt des Portals.|
+|/portalsetposition &lt;Portalname&gt;|Setzt die Eckpunkt des Portal neu.|
+|/portalsetdefaultcooldown &lt;Portalname&gt; &lt;Zeitkürzel:value&gt;|Setzt den Default Cooldown des Portal. (Config Cooldown ist priorisiert)|
+|/portalsettarget &lt;Portalname&gt; &lt;TargetType&gt; [Zusatzinfo]|Setzt das Ziel des Portal mit Zusatztinfo. Beispiel: <BACK>; <HOME>; <HOME> [Lager] etc.|
+|/portalsetpostteleportmessage &lt;Portalname&gt; &lt;Nachricht&gt;|Setzt die Nachricht, welche nach dem Teleport gesendet wird.|
+|/portalsetaccessdenialmessage &lt;Portalname&gt; &lt;Nachricht&gt;|Setzt die Nachricht, welche gesendet wird, falls man das Portal nicht benutzten darf.|
+|/portalsettriggerblock &lt;Portalname&gt; &lt;Material&gt;|Setzt das Material welches als Portaltrigger dient. Dieser muss ein transparenter Block sein.|
+|/portalsetthrowback &lt;Portalname&gt; &lt;x.x Nummer&gt;|Setzt den Throwback Wert als Dezimalzahl.|
+|/portalsetprotectionradius &lt;Portalname&gt;|Setzt den Radius an Blöcken, wo sich kein Block durch Wasser, Lava oder eine Creeperexplosion verändern kann.|
+|/portalsetsound &lt;Portalname&gt; &lt;Sound&gt;|Setzt den Sound der abgespielt wird, wenn man erfolgreich durch ein Portal teleportiert wird.|
+|/portalsetaccesstype &lt;Portalname&gt;|Toggelt ob ein Portal öffentlich oder privat ist. (Privat dürfen nur der Eigentümer und Mitglieder das Portal benutzten)|
+|/portalmode &lt;Portalname&gt;|Versetzt den Spieler in den Modus um die Eckpunkte eines Portal zu bestimmen.|
+|/portalitem|Gibt ein Item, welches einen Netherportalblock rotieren lässt. Sowie Nether-, End- und Gateway Blockreplacer.|
 
 # RandomTeleport
 |Benutzung|Beschreibung|
