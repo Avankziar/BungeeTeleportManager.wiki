@@ -5,7 +5,7 @@ BTM ist gedacht als Plugin welches sich um alle Varianten des Teleports, Server 
 Dabei unterscheidet es nach den verschiedensten Mechaniken, die jeweils einen anderen Gedanken verfolgen. Mehr unter Mechaniken.
 
 # Features
-BTM bieten neben den normalen Homes, Tpa/Tp und Warps auch die Möglichkeit des CustomTeleports. Dies ist eine API für andere Plugins um Spieler über Server hinweg teleportieren zu können, ohne sich großartig darum kümmern zu müssen. Gleichzeitig bindet diese Möglichkeit die externen Plugins an die Back Mechanik an. Dazu kommen noch Deathback sowie noch viele weitere geplante Features.
+BTM bieten viele Arten des Teleport an, darunter Klassiker wie Home, Warps, Tp und Tpa sowie
 
 # CommandTree
 Der CommandTree ist eine seperate Mechanik, welche dem Plugin erlaubt, jeden Befehl und jede Permission änderbar zu machen. Die zugehörige Yaml ist commands.yml. Dort wird alles geändert, bedenkt aber es benötigt einen Serverstart um die Änderungen wirksam zu machen!
