@@ -1,5 +1,5 @@
 Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
-Import [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
+Import [[ENG|ENG-Import]] [[GER|GER-Import]]<br>
 Mechanics
 * Back & Deathback [[ENG|ENG-Back-and-Deathback]] [[GER|GER-Back-and-Deathback]]
 * Custom [[ENG|ENG-CustomMechanic]] [[GER|GER-CustomMechanic]]
