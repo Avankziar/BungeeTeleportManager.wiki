@@ -14,6 +14,9 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |---------|---------|
 |/back|Teleportiert den Spieler zu seinem Back.|
 
+# Custom
+Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Befehle von den externen Plugins wichtig zu wissen.
+
 # Deathback
 |Benutzung|Beschreibung|
 |---------|---------|
@@ -22,10 +25,17 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 # Deathzone
 |Benutzung|Beschreibung|
 |---------|---------|
-|/deathzone||
+|/||
 
-# Custom
-Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Befehle von den externen Plugins wichtig zu wissen.
+# Entitytransport
+|Benutzung|Beschreibung|
+|---------|---------|
+|/||
+
+# Firstspawn
+|Benutzung|Beschreibung|
+|---------|---------|
+|/||
 
 # Home
 |Benutzung|Beschreibung|
@@ -40,10 +50,20 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 |/homesdeleteserverworld &lt;Server&gt; &lt;Welt&gt;|Löscht alle Homes auf dem spezifizierten Server und Welt. (Beispiel: Farmweltresets!)|
 |/homesetpriority &lt;Homename&gt;|Priorisiert das angegebene Home.|
 
+# Portal
+|Benutzung|Beschreibung|
+|---------|---------|
+|/||
+
 # RandomTeleport
 |Benutzung|Beschreibung|
 |---------|---------|
 |/randomteleport [Name des RTP]|Teleportiert den Spieler zu einer zufälligen Location (Welche per config definiert wurden). Mehr dazu [[hier|GER-RandomTeleport]].|
+
+# Respawn
+|Benutzung|Beschreibung|
+|---------|---------|
+|/||
 
 # SavePoint
 Falls du/er/sie/es per Commandblock diesen Befehl ausführen wollt, kann ich euch das Plugin [CommandHook](https://www.spigotmc.org/resources/commandhook.61415/) wärmstens empfehlen. Dadurch kannst du den Wert **Spielernamen** durch @p oder @a etc. ersetzten.
