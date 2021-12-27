@@ -15,7 +15,7 @@ All permission paths in commands.yml start with "Bypass."
 If &lt; Mechanics &gt; in the **Permission**, the mechanics are meant in lower case: <br>
 back, deathback, deathzone, custom, entitytransport, firstspawn, home, portal, randomteleport, respawn, savepoint, tpa, teleport, warp <br>
 With a &lt; number &gt; means whole numbers (1 or 2 or 42). <br>
-With &lt; EnityType &gt; all [entity types] (https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) in Minecraft are meant in lower case. <br>
+With &lt; EnityType &gt; all [entity types](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html) in Minecraft are meant in lower case. <br>
 With &lt; Server &gt; are servers or server clusters of the PermissionLevelSystem.
 With &lt; World &gt; we mean worlds or world clusters of the Permission Level System.
 
