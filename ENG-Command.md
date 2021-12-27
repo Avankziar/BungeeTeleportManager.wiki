@@ -14,30 +14,91 @@ Commands always use characters to describe states. Here follows therefore a list
 |---------|---------|
 |/back|Teleports the player to his back.
 
+# Custom
+The mechanic has no commands, at least not directly from BTM. Here are the commands from the external plugins important to know.
+
 # Deathback
 |usage|description|
 |---------|---------|
 |/deathback|Teleports the player to his deathback.
 
-# Custom
-The mechanic has no commands, at least not directly from BTM. Here are the commands from the external plugins important to know.
+# Deathzone
+|Usage | Description |
+|--------- | --------- |
+|/deathzonecreate &lt; Deathzoneame &gt; | Creates a deathzone. |
+|/deathzoneremove &lt; Deathzoneame &gt; | Deletes the deathzone. |
+|/deathzonesetcategory &lt; deathzone name &gt; &lt; Category &gt; &lt; Subcategory &gt; | Sets the category and subcategory. |
+|/deathzonesetname &lt; deathzone name & gt; & lt; New Name &gt; | Set a new name for the Deathzone. |
+|/deathzonesetpriority &lt; deathzone name &gt; &lt; Priority &gt; | Set a priority for the death zone. |
+|/deathzonesetdeathzonepath &lt; death zone name &gt; &lt; configpath &gt; | Set the config path for the Deathzoneflowchart. |
+|/deathzoneinfo &lt; Deathzoneame &gt; | Shows all information about the deathzone. |
+|/deathzonelist [page] [shortcut: value] ... | Lists all deathzones. Possible abbreviations are: server / world / category / subcategory |
+|/deathzonesimulatedeath | Simulates the death of the player with log entries, what exactly is done. |
+|/deathzonemode | Toggles the mode to set the corner points of the death zone. |
 
-# Home
+# Entity transport
+|Usage | Description |
+|--------- | --------- |
+|/entitytransport [abbreviation: target] | Teleports the borrowed or viewed entity to the home, player or warp (h / pl / w) |
+|/entitytransportsetaccess &lt; playername &gt; | Gives or denies the player permission to send entities to his whereabouts. |
+|/entitytransportaccesslist [player name] | Shows all players with an Entitytransport permission for this player. |
+|/entitytransportsetowner &lt; player name &gt; | Transfers the ownership of the entity to the specified player. |
+|/entitytransportbuytickets &lt; number &gt; [Player Name] | Purchases entity transport tickets for a price x. |
+
+# Firstspawn
+|Usage|Description|
+|---------|---------|
+|/firstspawn & lt; Servername & gt; | Teleports to the FirstSpawn of the specified server. |
+|/firstspawnset | Creates a FirstSpawn on the server where you are. |
+|/firstspawnremove & lt; Servername & gt; | Deletes the FirstSpawn of the server. |
+|/firstspawninfo | Shows all FirstSpawn of all servers. |
+
+# Portal
 |Use|Description|
 |---------|---------|
-|/home &lt;Homename&gt; [Player name]|Teleports the player to the home. Addition, if a player name is specified, the home of the player is targeted|
-|/sethome &lt;Homename&gt;|Creates or resets the home.
-|/homecreate &lt;Homename&gt;|Creates or resets the home.|
-|/delhome &lt;Homename&gt;|Deletes the home.|
-|/homeremove &lt;Homename&gt;|Deletes the home.|
-|/homes [page number] [player name]|Displays all homes, sorted by server and world, of the player.<br>Additional, the page number allows a page view.<br>Additional 2, if the player name is specified, it shows all homes of the player.|
-|/homelist [page number] [server or world]|Displays all homes. Filterable by server or world name|
-|/homesdeleteserverworld &lt;Server&gt; &lt;World&gt;|Deletes all homes on the specified server and world. (Example: farm world resets!)|
+|/portalcreate &lt;Portalname&gt;|Creates a portal.|
+|/portalremove &lt;portalname&gt;|Deletes the portal.|
+|/portals [page number] [player name] [category]|Displays your portals page by page.|
+|/portallist [page number] [category]|Displays all portals page by page.|
+|/portalinfo &lt;portalname&gt;|Displays all portal information.|
+|/portaldeleteserverworld &lt;Server&gt; &lt;World&gt;|Deletes all portals on a given server and world.|
+|/portalsearch &lt;pagenumber&gt; &lt;xxxx:value&gt;|Searches a list of portals with the given arguments. Abbreviations are: server, world, owner(owner:null is possible), category, member|
+|/portalsetname &lt;portalname&gt; &lt;newname&gt;|Sets the name of the portal.|
+|/portalsetowner &lt;portalname&gt; &lt;playername/null&gt;|set the owner of the portal.|
+|/portalsetpermission &lt;portalname&gt; &lt;permission/null&gt;|Sets the permission of the portal.|
+|/portalsetprice &lt;Portalname&gt; &lt;Price&gt;|Sets the usage price of the portal.|
+|/portaladdmember &lt;portalname&gt; &lt;playername&gt;|Adds a player to the portal as a member.|
+|/portalremovemember &lt;portalname&gt; &lt;playername&gt;|Removes a player as a member from the portal.|
+|/portaladdblacklist &lt;portalname&gt; &lt;playername&gt;|Puts a player on the blacklist of the portal.|
+|/portalremoveblacklist &lt;portalname&gt; &lt;playername&gt;|Removes a player from the blacklist of the portal.|
+|/portalsetcategory &lt;Portalname&gt; &lt;Category&gt;|Sets a category for the portal.|
+|/portalsetownexitpoint &lt;portalname&gt;|Sets the teleport exit point of the portal.|
+|/portalsetposition &lt;portalname&gt;|Resets the corner point of the portal.|
+|/portalsetdefaultcooldown &lt;portalname&gt; &lt;timecode:value&gt;|Sets the default cooldown of the portal. (Config Cooldown is prioritized) Abbreviations are: y, year, d, day, h, hour, m, minute, s, second|
+|/portalsettarget &lt;Portalname&gt; &lt;TargetType&gt; [Additional info]|Sets the target of the portal with additional info. Example: <BACK>; <HOME>; <HOME> [warehouse] etc.|
+|/portalsetpostteleportmessage &lt;Portalname&gt; &lt;Message&gt;|Sets the message which will be sent after the teleport.|
+|/portalsetaccessdenialmessage &lt;portalname&gt; &lt;message&gt;|Sets the message which will be sent if you are not allowed to use the portal.|
+|/portalsettriggerblock &lt;Portalname&gt; &lt;Material&gt;|Sets the material which serves as portal trigger. This must be a transparent block.|
+|/portalsetthrowback &lt;Portalname&gt; &lt;x.x number&gt;|Sets the throwback value as decimal number. Default is 0.7|
+|/portalsetprotectionradius &lt;Portalname&gt;|Sets the radius at blocks where no block can be changed by water, lava or a creeper explosion.|
+|/portalsetsound &lt;Portalname&gt; &lt;Sound&gt;|Sets the sound that is played when you are successfully teleported through a portal.|
+|/portalsetaccesstype &lt;Portalname&gt;|Toggles if a portal is public or private. (Only the owner and members are allowed to use the portal privately).|
+|/portalmode &lt;Portalname&gt;|Sets the player into the mode to set the vertices of a portal.|
+|/portalitem|Gives an item that rotates a nether portal block. As well as nether, end and gateway block replacements.|
+
 
 # RandomTeleport
 |Use|Description|
 |---------|---------|
-|/randomteleport|Teleports the player to a random location (Which are defined by config)|
+|/randomteleport [name of RTP]|Teleports the player to a random location (Which are defined by config). Read more [[here|GER-RandomTeleport]].|
+
+# respawn
+|Use|Description|
+|---------|---------|
+|/respawn &lt;Respawnname&gt;|Teleports you to the respawn.|
+|/respawncreate &lt;Respawnname&gt;|creates or resets a respawn.|
+|/respawnremove &lt;Respawnname&gt;|Deletes the respawn.|
+|/respawnlist [pagenumber]|Displays all respawns page-based.|
 
 # SavePoint
 If you want to execute this command via commandblock, I can highly recommend the plugin [CommandHook](https://www.spigotmc.org/resources/commandhook.61415/). This will allow you to replace the **playername** value with @p or @a etc.
@@ -70,6 +131,7 @@ If you want to execute this command via commandblock, I can highly recommend the
 |/tphere &lt;playername&gt;|Teleports the specified player to you.|
 |/tpall|Teleports all players to one.|
 |/tppos &lt;&lt;[Server] [World]&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt; [Yaw] [Pitch]>|Teleports the specified player to the specified coordinates.|
+|/tpsilent &lt;player name&gt;|Silently teleports the executing player to the specified player. Depending on the setup, the executing player will be put into the vanish.|
 
 # Warp
 |usage|description|
@@ -94,3 +156,4 @@ If you want to execute this command via commandblock, I can highly recommend the
 |/warpremoveblacklist &lt;warpname&gt; &lt;playername&gt;|Removes a player from the blacklist.|
 |/warpsetcategory &lt;Warpname&gt; &lt;Category&gt;|Sets the category of the warp.|
 |/warpsdeleteserverworld &lt;Server&gt; &lt;World&gt;|Deletes all warps on the server and the world. (Both must apply to delete the warp)|
+|/warpsetportalaccess &lt;warpname&gt; &lt;value&gt;|Sets the access of the warp. Allowed values are: ONLY, IRRELEVANT, FORBIDDEN|
