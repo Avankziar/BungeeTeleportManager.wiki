@@ -1,0 +1,8 @@
+Die **Verbotene Listen** ist eine Determinierung um festzulegen, wo man auf welchem Server oder Welt man bestimmte Mechaniken nicht nutzen oder erstellen darf.<br>
+Die **Verbotenen Listen** bestehen aus 2 x 2 Teilen. Den BungeeCord- und Spigot-Teil sowie den Nutzen- und Erstellen-Teil.<br>
+Auf BungeeCord ist als einziges TPA einstellbar! Dazu BACK und DEATHBACK im Erstellungsteil und TPA alleinig im Nutzungsteil. Bedeutet, wenn bei BACK oder DEATHBACK hier nun bestimmte Server oder Welten(Welten werden einzigartig mit dem Namen behandelt! AKA keine 2 Spawn Welten) eingetragen werden, wird dort nun kein BACK oder DEATHBACK erstellt. Bedeutet, falls man sich von dem "Verbotenen Ort" wegteleportiert durch Mechanik X, wird kein BACK angelegt um mit **/back** dort zurück zu kehren. Gleichen mit DEATHBACK.<br>
+Bei TPA ist das simple mit der Befehlsnutzung gemeint. Aka, wenn Spieler A auf einem Server ist, wo TPA verboten ist, kann kein Spieler ihm eine TPA senden, bzw. er keine TPAhere annehmen.
+
+Im Spigotteil werden im Erstellungsteil HOME, PORTAL und WARP eingestellt und im Nutzungsteil BACK, CUSTOM, DEATHBACK, ENTITYTRANSPORT, FIRSTSPAWN, HOME, PORTAL, RANDOMTELEPORT, SAVEPOINT, TPA, TELEPORT und WARP.<br>
+Gleiches hier, beim Erstellungsteil sind alle Erstellungsbefehle wie **/warpcreate** etc. mit gemeint. Sollten sich hier Server oder Welten drauf stehen, wird die Erstellung verhindert.<br>
+Im Nutzungsteil werden Befehle verhindert, die einen Teleport starten, bspw. **/warp** etc.
