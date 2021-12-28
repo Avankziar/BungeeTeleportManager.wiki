@@ -1,4 +1,4 @@
-Auch bekannt als gezwungener Teleport bzw. der eigentliche Standartteleport. Denn anderes als beim Tpa, muss hier keiner etwas akzeptieren. Sobald der Befehl gesendet ist, wird teleportiert. Aber auch anderes als beim Tpa, kann aber auch eine spezifische Location durch die Angaben von Server, Welt, x, y, z etc. angesteuert werden.
+Auch bekannt als gezwungener Teleport bzw. der eigentliche Standartteleport. Denn anderes als beim Tpa, muss hier keiner etwas akzeptieren. Sobald der Befehl gesendet ist, wird teleportiert. Anderes als beim Tpa, kann aber auch eine spezifische Location durch die Angaben von Server, Welt, x, y, z etc. angesteuert werden.
 
 |Beschreibung||
 | ------------- | ------------- |
