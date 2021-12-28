@@ -1,4 +1,4 @@
-Portale sind neben Warps und Homes klassische Teleportmöglichkeiten. Anderes als Warps und Homes, wird aber kein Befehl ausgeführt um sich zu den jeweiligen Zielpunkten zu teleportieren. Deshalb bedarf es ein Wenig mehr Aufwand um Portale zu erstellen. Ich füge hinzu, dass auch Portale so geschrieben wurden, dass theoretisch Spieler Portale erstellen und einstellen können. Jedoch auf wie bei den Warps, kann man das auch nur den Admins überlassen.
+Portale sind neben Warps und Homes klassische Teleportmöglichkeiten. Anderes als Warps und Homes, wird aber kein Befehl ausgeführt um sich zu den jeweiligen Zielpunkten zu teleportieren. Deshalb bedarf es ein wenig mehr Aufwand um Portale zu erstellen. Ich füge hinzu, dass auch Portale so geschrieben wurden, dass theoretisch Spieler Portale erstellen und einstellen können. Jedoch auf wie bei den Warps, kann man das auch nur den Admins überlassen.
 
 |Beschreibung||
 | ------------- | ------------- |
@@ -69,7 +69,7 @@ Nach dem Teleport kann man dem Spieler eine Nachricht ausgeben lassen. Bei diese
 * %category% : Die Kategorie des Portals
 * %permission% : Die Permission des Portals
 
-Aber Achtung! PostTeleportMessage können nur bei den Targettypen  FIRSTSPAWN, RESPAWN, HOME, PORTAL, LOCATION, SAVEPOINT und WARP verwenden werden. BACK, DEATHBACK, COMMAND und RANDOMTELEPORT sind wegen ihrer Art der Funktion nicht an dieser Nachrichtenausgabe nicht beteiligt.
+Aber Achtung! PostTeleportMessage können nur bei den Targettypen  FIRSTSPAWN, RESPAWN, HOME, PORTAL, LOCATION, SAVEPOINT und WARP verwenden werden. BACK, DEATHBACK, COMMAND und RANDOMTELEPORT sind wegen ihrer Art der Funktion nicht an dieser Nachrichtenausgabe beteiligt.
 
 # AccessDenialMessage
 AccessDenialMessage, ist die einstellbare Nachricht, welche in verschiedenen Situationen dem Spieler gesendet werden, welcher das Portal nicht benutzen kann, sofern sie eingestellt ist.<br>
