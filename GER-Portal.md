@@ -55,10 +55,10 @@ Das erste Argument ist das Portal, bei dem das Ziel gesetzt wird. Das nächste A
 * SAVEPOINT
 * WARP
 
-Sollte man BACK, DEATHBACK und LOCATION muss kein Zusatzargument angegeben werden.<br>
+Sollte man BACK, DEATHBACK und LOCATION  wählen muss kein Zusatzargument angegeben werden.<br>
 Bei PORTAL, WARP, FIRSTSPAWn und RESPAWN muss ein weiteren Zusatzargument angegeben werden, welches das Ziel Portal/Warp etc. bestimmt.<br>
 Bei HOME, SAVEPOINT und RANDOMTELEPORT kann ein weiteres Zusatzargument angegeben werden, falls aber nicht wird das Spielereigene priorisierte Home, den letzten SavePoint oder der Default RandomTeleport genommen.<br>
-Beim COMMAND muss mindestens 1 weiteres Zusatzargument stehen, es können aber unbegrenzt viele Argumente stehen, je nach dem wie lang der Befehl ist. Bedenkt, der / darf nicht davor stehen!
+Beim COMMAND muss mindestens 1 weiteres Zusatzargument stehen, es können aber unbegrenzt viele Argumente stehen, je nach dem wie lang der Befehl ist. Bedenkt, der / darf nicht davor stehen! Heißt aus bspw. "/warp spawn" wird "warp spawn". (Es ist aber schlauer bei anstatt eines Warp Befehls die WARP Mechanik anzugeben.
 
 # PostTeleportMessage
 Nach dem Teleport kann man dem Spieler eine Nachricht ausgeben lassen. Bei dieser Nachricht kann man mehrere Replacer nutzen, darunter:
