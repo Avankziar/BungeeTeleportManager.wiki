@@ -136,9 +136,9 @@ Effects: #Effekte, welche pro Mechanik vorher und nachher vergeben werden.
     After:
     - FIRE_RESISTANCE;40;1
     - DAMAGE_RESISTANCE;40;1
-CancelInviteRun: 15
-BackCooldown: 5
-TpAcceptCooldown: 3
+CancelInviteRun: 15 #Anzahl in Sekunden wann eine /tpa oder /tpahere abgebrochen wird.
+BackCooldown: 5 # Anzahl in Sekunden, wie lange man nach /back den Befehl nicht nochmal eingeben darf.
+TpAcceptCooldown: 3 #Anzahl in Sekunten, wie oft man einen /tpaccept eingeben darf.
 MinimumTimeBefore: #Zeit vor dem Teleport, wenn man NICHT die Bypass Perm hat.
   Back: 1000
   Deathback: 1000
