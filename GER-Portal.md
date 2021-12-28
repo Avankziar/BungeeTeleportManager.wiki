@@ -59,3 +59,44 @@ Sollte man BACK, DEATHBACK und LOCATION muss kein Zusatzargument angegeben werde
 Bei PORTAL, WARP, FIRSTSPAWn und RESPAWN muss ein weiteren Zusatzargument angegeben werden, welches das Ziel Portal/Warp etc. bestimmt.<br>
 Bei HOME, SAVEPOINT und RANDOMTELEPORT kann ein weiteres Zusatzargument angegeben werden, falls aber nicht wird das Spielereigene priorisierte Home, den letzten SavePoint oder der Default RandomTeleport genommen.<br>
 Beim COMMAND muss mindestens 1 weiteres Zusatzargument stehen, es können aber unbegrenzt viele Argumente stehen, je nach dem wie lang der Befehl ist. Bedenkt, der / darf nicht davor stehen!
+
+# PostTeleportMessage
+Nach dem Teleport kann man dem Spieler eine Nachricht ausgeben lassen. Bei dieser Nachricht kann man mehrere Replacer nutzen, darunter:
+* %player% : Spielernamen, welcher das Portal benutzt 
+* %portalname% : Portalname, welches benutzt wird. 
+* %price% : Preis der für das Benutzen des Portals bezahlt wurde (vorrausgesetzt man ist nicht Eigentümer, Mitglied oder hat BypassPerm 
+* %cooldown% : Die Zeit, bis man wieder das Portal benutzen kann in dd.MM.yyyy-HH:mm:ss Format 
+* %category% : Die Kategorie des Portals
+* %permission% : Die Permission des Portals
+
+Aber Achtung! PostTeleportMessage können nur bei den Targettypen  FIRSTSPAWN, RESPAWN, HOME, PORTAL, LOCATION, SAVEPOINT und WARP verwenden werden. BACK, DEATHBACK, COMMAND und RANDOMTELEPORT sind wegen ihrer Art der Funktion nicht an dieser Nachrichtenausgabe nicht beteiligt.
+
+# AccessDenialMessage
+AccessDenialMessage, ist die einstellbare Nachricht, welche in verschiedenen Situationen dem Spieler gesendet werden, welcher das Portal nicht benutzen kann, sofern sie eingestellt ist.<br>
+Replacer sind:
+* %player% : Spielername
+* %portalname% : Portalname
+
+Gesendet wird sie wenn:
+* der Spieler auf der Blackliste steht.
+* der Spieler die Portalpermission nicht hat, sowie kein Eigentümer ist und/oder BypassPerm hat.
+* das Portal geschlossen ist, sowie kein Eigentümer, kein Mitglied ist und/oder BypassPerm hat.
+* HOME: das angesteuerte Home beim Spieler nicht existiert.
+* PORTAL: für alle PORTAL Mechanik AccessDenialMessage, wird die vom ANGESTEUERTEN Portal genommen, nicht von dem, welches benutzt wird.
+* PORTAL: das angesteuerte Portal der Spieler dort auf der Blacklist steht, sowie kein Eigentümer ist und/oder BypassPerm hat.
+* PORTAL: der Spieler hat vom angesteuerten Portal die gesetzte Permission nicht, sowie kein Eigentümer ist und/oder BypassPerm hat.
+* PORTAL: das angesteuerte Portal ist geschlossen, sowie kein Eigentümer ist und/oder BypassPerm hat.
+* RANDOMTELEPORT: der angesteurte Randomteleport hat eine Permission, welches der Spieler nicht besitzt.
+* RANDOMTELEPORT: wenn der Randomteleport nicht angesteurt werden konnte. (Er war nicht sicher, Welt existiert nicht etc.)
+* WARP: Alle folgenden WARP AccessDenialMessage können erscheinen, solange man kein Eigentümer des Warps ist oder keine BypassPerm hat und ...
+* WARP: der Spieler auf der Blackliste steht.
+* WARP: der Spieler die Permission des Warp nicht besitzt.
+* WARP: der Warp ist versteckt und der Spieler ist kein Mitglied des Warps.
+Sie wird nicht gesendet wenn:
+* der Spieler auf dem Portal in Cooldown ist.
+* die ForbiddenList die Nutzung der Portale untersagt.
+* der Spieler zuviele Portale hat (Er müsste erst Portale löschen)
+* der Spieler nicht genug Geld für die Benutzung hat (Im Falle die Benutzung des Portal kosten Geld UND in der config.yml ist UseVault: true)
+* PORTAL: das angesteuerte Portal, dessen Ausgangspunkt ist nicht gesetzt.
+* SAVEPOINT: der angesteuerte SavePoint existiert nicht.
+* WARP: der angesteuerte Warp existiert nicht.
