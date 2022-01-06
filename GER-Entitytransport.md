@@ -25,5 +25,6 @@ Der Befehl **/entitytransport** hat nun "nur" ein Argument. Alles vor dem : defi
 * h => Home
 * pl => Spieler
 * w => Warp
+
 Der eigene Home ist immer ansteuerbar. Der Spieler muss dagegen dem ausführenden Spieler den Transport zu ihm erlaubt haben.<br>
 Beim Warp darf der ausführende Spieler nicht auf dessen Blacklist stehen. Sollte er nicht der Eigentümer des Warps sein (oder Admin), wird die Permission des Warps abgefragt, falls vorhanden. Falls nicht vorhanden wird noch gecheckt ob der Warp versteckt ist. Falls er es ist muss man Mitglied sein. Danach wird das Entity transportiert. Bedenkt jedoch, dass das Entity "eigentlich" erst erscheint/geladen wird, wenn der Chunk geladen ist, bzw. ein Spieler sich auf dem Server befindet!
