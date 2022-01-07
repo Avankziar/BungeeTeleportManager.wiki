@@ -26,7 +26,7 @@ These events are called in the respective mechanics.
 |Adjustable command cooldown|No|
 |Adjustable time delay before teleport|No|
 |Access to Economy|No|
-|Benötigt Bestätigung bei möglichen Kosten|Nein|
-|Nutzt Verbotene Listen|Nein|
-|Nutzt AccessPermission|Nein|
-|Extern Listenable Event|Nein|
+|Requires confirmation for possible costs|No|
+|Uses Forbidden Lists|No|
+|Uses AccessPermission|No|
+|Extern Listenable Event|Np|
