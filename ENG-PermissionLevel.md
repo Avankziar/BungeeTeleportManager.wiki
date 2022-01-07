@@ -25,9 +25,9 @@ As you probably noticed, these permissions end with a dot at the end. This has t
 For the global level ALWAYS a number or an asterisk is expected. This number, which is ALWAYS expected at the end of the other permission, defines how many homes etc the player is allowed to have in this level. More about this below.
 For the server and world level you have to define one more thing before the number. This is the server/world or the server cluster/world cluster itself. This is for the server to check that if the player is on a certain server or world, it can distinguish this.
 So the actual specification for the permission is as follows:
-1. **btm.count.portal.global.&lt;number or *&gt;**.
-2. **btm.count.home.server.&lt;Server or ServerCluster&gt;.&lt;Number or *&gt;**
-3. **btm.count.warp.world.&lt;World or WorldCluster&gt;.&lt;Number or *&gt;**
+1. **btm.count.portal.global.&lt;Number or *&gt;**<br>
+2. **btm.count.home.server.&lt;Server or ServerCluster&gt;.&lt;Number or *&gt;**<br>
+3. **btm.count.warp.world.&lt;World or WorldCluster&gt;.&lt;Number or *&gt;**<br>
 
 # Internal flow of permission levels
 When creating as well as using homes, portals and warps, it is checked if the player respectively has not too many homes, portals or warps per level.
