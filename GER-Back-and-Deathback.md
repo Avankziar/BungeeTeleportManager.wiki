@@ -35,19 +35,3 @@ Bitte bedenkt, wenn man an einem gefährlichen Ort gestorben ist, kann es sein, 
 |Nutzt AccessPermission|Nein|
 |Extern Listenable Event|Nein|
 |Extern Callable Event|Nein|
-
-## Deathback
-| description||
-| ------------- | ------------- |
-|Uses PermissionLevel and Cluster|No|
-|Mysql-based|No|
-|Per Config disableable|No|
-|Gives effects before and after teleport|Yes|
-|Adjustable command cooldown|No|
-|Adjustable time delay before teleport|Yes|
-|Access to Economy|No|
-|Requires confirmation on possible costs|No|
-|Uses Forbidden Lists|Yes|
-|Uses AccessPermission|No|
-|External Listenable Event|No|
-|External Callable Event|No|
