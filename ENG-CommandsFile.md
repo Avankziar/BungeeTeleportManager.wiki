@@ -8,7 +8,8 @@ To the BypassPermission go [[here|ENG-Permission]].
   Permission: btm.cmd.btm
   Suggestion: /btm [pagenumber].
   CommandString: '/btm '
-  HelpInfo: '&c/btm &f| Info page for all commands.'```
+  HelpInfo: '&c/btm &f| Info page for all commands.'
+```
 
 This is the basic structure of a command. In this example of the normal main command **/btm**.
 To change the name of the command, write after **Name:** now what you want. Also consider to adjust the **Suggestion:** (the command suggestion), the **CommandString:** and the **HelpInfo:**!
