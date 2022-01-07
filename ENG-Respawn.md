@@ -1,4 +1,4 @@
-The respawn is a teleport point provided by the server, but which actually becomes relevant only after the player's death. See the expanded version of [Deathzone](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Deathzone#ablauf).
+The respawn is a teleport point provided by the server, but which actually becomes relevant only after the player's death. See the expanded version of [Deathzone](https://github.com/Avankziar/BungeeTeleportManager/wiki/ENG-Deathzone#procedure).
 
 |Description||
 | ------------- | ------------- |
