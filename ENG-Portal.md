@@ -43,22 +43,24 @@ To create a portal, first use the **/portalmode** command. This puts you in the 
 ### Set portal target
 To set a portal target the command **/portalsettarget** is used.<br>
 The first argument is the portal where the target will be set. The next argument is a selection of possible target types, which are:
-* BACK
-* DEATHBACK
-* COMMAND
-* FIRSTSPAWN
-* HOME
-* LOCATION
-* PORTAL
-* RANDOMTELEPORT
-* RESPAWN
-* SAVEPOINT
-* WARP
+* BACK > Teleports the player to his back location.
+* DEATHBACK > Teleports the player to his death backlocation. If he does not die first, this teleport is not possible.
+* COMMAND > Executes a command. If the command does not execute a teleport, the player will be thrown back from the portal.
+* FIRSTSPAWN > Teleports the player to the FirstSpawn of the server that was specified. (If this is available)
+* HOME > Teleports the player to his Home, which was specified. (If it exists, or if none is specified, the prioritized home of each player).
+* LOCATION > Teleports the player to the location that was "specified". If a location was specified on another server, the /portalupdate command must be executed on the server where the portal is located, otherwise the portal will not have noticed the change.
+* PORTAL > Teleports the player to the specified portal, whose own exit point is chosen.
+* RANDOMTELEPORT > Teleports the player to the random teleport that was specified. (If this is available).
+* RESPAWN > Teleports the player to the respawn specified. (If this is present).
+* SAVEPOINT > Teleportiert den Spieler zu dem SavePoint des Spieler, welcher angegeben wurde. (Falls dieser vorhanden ist, falls keiner angegeben wurde, wird der letzte SavePoint des Spielers genutzt.).
+* WARP > Teleportiert den Spieler zu dem Warp, welcher angegeben wurde. (If this is available).
 
 If BACK, DEATHBACK and LOCATION are selected, no additional argument must be specified.<br>
 For PORTAL, WARP, FIRSTSPAWn and RESPAWN another additional argument must be specified, which determines the destination portal/warp etc..<br>
 For HOME, SAVEPOINT and RANDOMTELEPORT another additional argument can be given, but if not the player's own prioritized Home, the last SavePoint or the default RandomTeleport is taken.<br>
 COMMAND must have at least 1 additional argument, but there can be an unlimited number of arguments, depending on how long the command is. Remember, the / must not be in front of it! Means for example "/warp spawn" becomes "warp spawn". (But it is smarter to use the WARP mechanics instead of a warp command.
+
+Remember, all changes of a portal on a server, where the portal is NOT located, must be updated on the server where the portal is located via /portalupdate!
 
 # PostTeleportMessage
 After the teleport you can send a message to the player. With this message you can use several replacers, among them:
