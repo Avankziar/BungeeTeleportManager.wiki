@@ -96,6 +96,7 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 |/portalsetprotectionradius &lt;Portalname&gt;|Setzt den Radius an Blöcken, wo sich kein Block durch Wasser, Lava oder eine Creeperexplosion verändern kann.|
 |/portalsetsound &lt;Portalname&gt; &lt;Sound&gt;|Setzt den Sound der abgespielt wird, wenn man erfolgreich durch ein Portal teleportiert wird.|
 |/portalsetaccesstype &lt;Portalname&gt;|Toggelt ob ein Portal öffentlich oder privat ist. (Privat dürfen nur der Eigentümer und Mitglieder das Portal benutzten)|
+|/portalupdate &lt;Portalname&gt;|Aktualisiert das Portal auf dem Server, wo sich der ausführende Spieler befindet.|
 |/portalmode &lt;Portalname&gt;|Versetzt den Spieler in den Modus um die Eckpunkte eines Portal zu bestimmen.|
 |/portalitem|Gibt ein Item, welches einen Netherportalblock rotieren lässt. Sowie Nether-, End- und Gateway Blockreplacer.|
 
