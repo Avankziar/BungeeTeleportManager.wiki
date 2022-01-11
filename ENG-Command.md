@@ -83,6 +83,7 @@ The mechanic has no commands, at least not directly from BTM. Here are the comma
 |/portalsetprotectionradius &lt;Portalname&gt;|Sets the radius at blocks where no block can be changed by water, lava or a creeper explosion.|
 |/portalsetsound &lt;Portalname&gt; &lt;Sound&gt;|Sets the sound that is played when you are successfully teleported through a portal.|
 |/portalsetaccesstype &lt;Portalname&gt;|Toggles if a portal is public or private. (Only the owner and members are allowed to use the portal privately).|
+|/portalupdate &lt;Portalname&gt;|Updates the portal on the server where the executing player is located.|
 |/portalmode &lt;Portalname&gt;|Sets the player into the mode to set the vertices of a portal.|
 |/portalitem|Gives an item that rotates a nether portal block. As well as nether, end and gateway block replacements.|
 
