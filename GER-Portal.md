@@ -43,22 +43,24 @@ Um ein Portal zu erstellen, nutzt man zuerst den **/portalmode** Befehl. Dieser 
 ### Portalziel setzten
 Um ein Portalziel zu setzten wird der Befehl **/portalsettarget** benutzt.<br>
 Das erste Argument ist das Portal, bei dem das Ziel gesetzt wird. Das nächste Argument ist eine Auswahl möglicher Zieltypen, die sind:
-* BACK
-* DEATHBACK
-* COMMAND
-* FIRSTSPAWN
-* HOME
-* LOCATION
-* PORTAL
-* RANDOMTELEPORT
-* RESPAWN
-* SAVEPOINT
-* WARP
+* BACK > Teleportiert den Spieler zu seiner Backlocation.
+* DEATHBACK > Teleportiert den Spieler zu seiner DeathBacklocation. Falls er nicht vorher gestorben wird, ist dieser Teleport nicht möglich.
+* COMMAND > Führt einen Befehl aus. Sollte der Befehl keine Teleport ausführen, wird der Spieler vom Portal zurückgeworfen.
+* FIRSTSPAWN > Teleportiert den Spieler zu dem FirstSpawn des Server, welcher angegeben wurde. (Falls dieser vorhanden ist)
+* HOME > Teleportiert den Spieler seinem Home, welcher angegeben wurde. (Falls dieser vorhanden ist, oder wenn keiner angegeben wurde das priorisierte Home eines jeden Spielers)
+* LOCATION > Teleportiert den Spieler zu dem Ort, welcher "angegeben" wurde. Falls ein Ort auf einem Anderen Server angegeben wurde, so ist es auf dem Server, wo das Portal steht noch der /portalupdate Befehl durchzuführen, da anderenfalls das Portal diese Änderung nicht mitbekommen hat.
+* PORTAL > Teleportiert den Spieler zu dem angegeben Portal, dessen eigener Austrittspunkt gewählt wird.
+* RANDOMTELEPORT > Teleportiert den Spieler zu dem RandomTeleport, welcher angegeben wurde. (Falls dieser vorhanden ist).
+* RESPAWN > Teleportiert den Spieler zu dem Respawn, welcher angegeben wurde. (Falls dieser vorhanden ist).
+* SAVEPOINT > Teleportiert den Spieler zu dem SavePoint des Spieler, welcher angegeben wurde. (Falls dieser vorhanden ist, falls keiner angegeben wurde, wird der letzte SavePoint des Spielers genutzt.).
+* WARP > Teleportiert den Spieler zu dem Warp, welcher angegeben wurde. (Falls dieser vorhanden ist).
 
 Sollte man BACK, DEATHBACK und LOCATION  wählen muss kein Zusatzargument angegeben werden.<br>
 Bei PORTAL, WARP, FIRSTSPAWn und RESPAWN muss ein weiteren Zusatzargument angegeben werden, welches das Ziel Portal/Warp etc. bestimmt.<br>
 Bei HOME, SAVEPOINT und RANDOMTELEPORT kann ein weiteres Zusatzargument angegeben werden, falls aber nicht wird das Spielereigene priorisierte Home, den letzten SavePoint oder der Default RandomTeleport genommen.<br>
 Beim COMMAND muss mindestens 1 weiteres Zusatzargument stehen, es können aber unbegrenzt viele Argumente stehen, je nach dem wie lang der Befehl ist. Bedenkt, der / darf nicht davor stehen! Heißt aus bspw. "/warp spawn" wird "warp spawn". (Es ist aber schlauer bei anstatt eines Warp Befehls die WARP Mechanik anzugeben.
+
+Bedenkt, alle Änderungen eines Portals auf einem Server, wo das Portal aber NICHT steht, müssen auf dem Server wo das Portal steht per /portalupdate aktualisiert werden!
 
 # PostTeleportMessage
 Nach dem Teleport kann man dem Spieler eine Nachricht ausgeben lassen. Bei dieser Nachricht kann man mehrere Replacer nutzen, darunter:
