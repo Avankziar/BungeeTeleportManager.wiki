@@ -53,7 +53,7 @@ The mechanic has no commands, at least not directly from BTM. Here are the comma
 |/firstspawnremove & lt; Servername & gt; | Deletes the FirstSpawn of the server. |
 |/firstspawninfo | Shows all FirstSpawn of all servers. |
 
-#Home
+# Home
 |Usage|Description|
 |---------|---------|
 |/home [homename] [playername]|Teleports the player to the home. Addition, when specifying a player name, the player's home is targeted. With no arguments, the prioritized home is used.|
