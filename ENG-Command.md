@@ -53,6 +53,19 @@ The mechanic has no commands, at least not directly from BTM. Here are the comma
 |/firstspawnremove & lt; Servername & gt; | Deletes the FirstSpawn of the server. |
 |/firstspawninfo | Shows all FirstSpawn of all servers. |
 
+#Home
+|Usage|Description|
+|---------|---------|
+|/home [homename] [playername]|Teleports the player to the home. Addition, when specifying a player name, the player's home is targeted. With no arguments, the prioritized home is used.|
+|/sethome &lt;homename&gt; [Prioritized(boolean)]|Creates or resets the home. Optionally, it makes this home the main home|
+|/homecreate <homename>[prioritized(boolean)]|Creates or resets the home. Optionally, it makes this home the main home|
+|/delhome <homename>|Deletes the home.|
+|/homeremove &lt;Homename&gt;|Deletes the home.|
+|/homes [page number] [player name]|Shows all of the player's homes, sorted by server and world.<br>Addition, the page number allows for a page view.<br>Addition 2, when specifying the player name, it shows all homes of the player.|
+|/homelist [page number] [server or world]|Displays all homes. Filterable by server or world name|
+|/homesdeleteserverworld &lt;Server&gt; <World>|Deletes all homes on the specified server and world. (Example: farm world resets!)|
+|/homesetpriority &lt;Homename&gt;|Prioritizes the specified home.|
+
 # Portal
 |Use|Description|
 |---------|---------|
