@@ -1,5 +1,4 @@
 Welcome to the BungeeTeleportManager wiki!<br>
-Wiki is in the action of changing due the new Build.
 
 You have questions or problems and the wiki can't help you? => https://discord.gg/JkWGRxw
 You got an error in the console? => https://github.com/Avankziar/BungeeTeleportManager/issues
