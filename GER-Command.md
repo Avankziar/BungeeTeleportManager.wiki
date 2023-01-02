@@ -88,7 +88,7 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 |/portalsetownexitpoint &lt;Portalname&gt;|Setzt den Teleportausgangspunkt des Portals.|
 |/portalsetposition &lt;Portalname&gt;|Setzt die Eckpunkt des Portal neu.|
 |/portalsetdefaultcooldown &lt;Portalname&gt; &lt;Zeitkürzel:value&gt;|Setzt den Default Cooldown des Portal. (Config Cooldown ist priorisiert) Kürzel sind: y, year, d, day, h, hour, m, minute, s, second|
-|/portalsettarget &lt;Portalname&gt; &lt;TargetType&gt; [Zusatzinfo]|Setzt das Ziel des Portal mit Zusatztinfo. Beispiel: <BACK>; <HOME>; <HOME> [Lager] etc.|
+|/portalsettarget &lt;Portalname&gt; &lt;TargetType&gt; [Zusatzinfo]|Setzt das Ziel des Portal mit Zusatztinfo. Beispiel: &lt;BACK&gt; &lt;HOME&gt; &lt;HOME&gt [Lager] etc.|
 |/portalsetpostteleportmessage &lt;Portalname&gt; &lt;Nachricht&gt;|Setzt die Nachricht, welche nach dem Teleport gesendet wird.|
 |/portalsetaccessdenialmessage &lt;Portalname&gt; &lt;Nachricht&gt;|Setzt die Nachricht, welche gesendet wird, falls man das Portal nicht benutzten darf.|
 |/portalsettriggerblock &lt;Portalname&gt; &lt;Material&gt;|Setzt das Material welches als Portaltrigger dient. Dieser muss ein transparenter Block sein.|
