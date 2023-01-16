@@ -91,10 +91,11 @@ The mechanic has no commands, at least not directly from BTM. Here are the comma
 |/portalsettarget &lt;Portalname&gt; &lt;TargetType&gt; [Additional info]|Sets the target of the portal with additional info. Example: <BACK>; <HOME>; <HOME> [warehouse] etc.|
 |/portalsetpostteleportmessage &lt;Portalname&gt; &lt;Message&gt;|Sets the message which will be sent after the teleport.|
 |/portalsetaccessdenialmessage &lt;portalname&gt; &lt;message&gt;|Sets the message which will be sent if you are not allowed to use the portal.|
+|/portalsetpostteleportexecutingcommand &lt;Portalname&gt; &lt;PLAYER/CONSOLE&gt; &lt;Command&gt;|Sets the command and sets the way the command is executed after arriving at the destination coordinates. %player% as a replacer is supported.|
 |/portalsettriggerblock &lt;Portalname&gt; &lt;Material&gt;|Sets the material which serves as portal trigger. This must be a transparent block.|
 |/portalsetthrowback &lt;Portalname&gt; &lt;x.x number&gt;|Sets the throwback value as decimal number. Default is 0.7|
 |/portalsetprotectionradius &lt;Portalname&gt;|Sets the radius at blocks where no block can be changed by water, lava or a creeper explosion.|
-|/portalsetsound &lt;Portalname&gt; &lt;Sound&gt;|Sets the sound that is played when you are successfully teleported through a portal.|
+|/portalsetsound &lt;Portalname&gt; &lt;Sound&gt; &lt;SoundCategory&gt;|Sets the sound that is played when you are successfully teleported through a portal.|
 |/portalsetaccesstype &lt;Portalname&gt;|Toggles if a portal is public or private. (Only the owner and members are allowed to use the portal privately).|
 |/portalupdate &lt;Portalname&gt;|Updates the portal on the server where the executing player is located.|
 |/portalmode &lt;Portalname&gt;|Sets the player into the mode to set the vertices of a portal.|
@@ -171,3 +172,4 @@ If you want to execute this command via commandblock, I can highly recommend the
 |/warpsetcategory &lt;Warpname&gt; &lt;Category&gt;|Sets the category of the warp.|
 |/warpsdeleteserverworld &lt;Server&gt; &lt;World&gt;|Deletes all warps on the server and the world. (Both must apply to delete the warp)|
 |/warpsetportalaccess &lt;warpname&gt; &lt;value&gt;|Sets the access of the warp. Allowed values are: ONLY, IRRELEVANT, FORBIDDEN|
+|/warpsetpostteleportexecutingcommand &lt;Portalname&gt; &lt;PLAYER/CONSOLE&gt; &lt;Command&gt;|Sets the command and sets the way the command is executed after arriving at the destination coordinates. %player% as a replacer is supported.|
