@@ -91,10 +91,11 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 |/portalsettarget &lt;Portalname&gt; &lt;TargetType&gt; [Zusatzinfo]|Setzt das Ziel des Portal mit Zusatztinfo. Beispiel: &lt;BACK&gt; &lt;HOME&gt; &lt;HOME&gt [Lager] etc.|
 |/portalsetpostteleportmessage &lt;Portalname&gt; &lt;Nachricht&gt;|Setzt die Nachricht, welche nach dem Teleport gesendet wird.|
 |/portalsetaccessdenialmessage &lt;Portalname&gt; &lt;Nachricht&gt;|Setzt die Nachricht, welche gesendet wird, falls man das Portal nicht benutzten darf.|
+|/portalsetpostteleportexecutingcommand &lt;Portalname&gt; &lt;PLAYER/CONSOLE&gt; &lt;Befehl&gt;|Setzt den Befehl und setzt die Art, wie nach der Ankunft an den Zielkoordinaten der Befehl ausgeführt wird. %player% als Replacer wird unterstützt.|
 |/portalsettriggerblock &lt;Portalname&gt; &lt;Material&gt;|Setzt das Material welches als Portaltrigger dient. Dieser muss ein transparenter Block sein.|
 |/portalsetthrowback &lt;Portalname&gt; &lt;x.x Nummer&gt;|Setzt den Throwback Wert als Dezimalzahl. Default ist 0.7|
 |/portalsetprotectionradius &lt;Portalname&gt;|Setzt den Radius an Blöcken, wo sich kein Block durch Wasser, Lava oder eine Creeperexplosion verändern kann.|
-|/portalsetsound &lt;Portalname&gt; &lt;Sound&gt;|Setzt den Sound der abgespielt wird, wenn man erfolgreich durch ein Portal teleportiert wird.|
+|/portalsetsound &lt;Portalname&gt; &lt;Sound&gt; &lt;SoundCategory&gt;|Setzt den Sound der abgespielt wird, wenn man erfolgreich durch ein Portal teleportiert wird.|
 |/portalsetaccesstype &lt;Portalname&gt;|Toggelt ob ein Portal öffentlich oder privat ist. (Privat dürfen nur der Eigentümer und Mitglieder das Portal benutzten)|
 |/portalupdate &lt;Portalname&gt;|Aktualisiert das Portal auf dem Server, wo sich der ausführende Spieler befindet.|
 |/portalmode &lt;Portalname&gt;|Versetzt den Spieler in den Modus um die Eckpunkte eines Portal zu bestimmen.|
@@ -172,3 +173,4 @@ Falls du/er/sie/es per Commandblock diesen Befehl ausführen wollt, kann ich euc
 |/warpsetcategory &lt;Warpname&gt; &lt;Kategorie&gt;|Setzt die Kategorie des Warps.|
 |/warpsdeleteserverworld &lt;Server&gt; &lt;Welte&gt;|Löscht alle Warps auf dem Server und der Welt. (Beide müssen zutreffen um den Warp zu löschen)|
 |/warpsetportalaccess &lt;Warpname&gt; &lt;Wert&gt;|Stellt den Zugang des Warp ein. Erlaubte Werte sind: ONLY, IRRELEVANT, FORBIDDEN|
+|/warpsetpostteleportexecutingcommand &lt;Warpname&gt; &lt;PLAYER/CONSOLE&gt; &lt;Befehl&gt;|Setzt den Befehl und setzt die Art, wie nach der Ankunft an den Zielkoordinaten der Befehl ausgeführt wird. %player% als Replacer wird unterstützt.|
