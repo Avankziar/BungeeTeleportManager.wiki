@@ -4,7 +4,9 @@ The second argument defines from which plugin something should be imported.
 
 # Supported Plugins
 Here follows a list of all mechanics, plus the plugins, which are supported:
-1. PORTAL
+1. HOMES
+* CMI
+2. PORTAL
 * ADVANCEDPORTALS
 
 # Note
