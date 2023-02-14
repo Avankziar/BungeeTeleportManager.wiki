@@ -208,6 +208,12 @@ EntityTransport: #Wieviel Ticket pro Entity gebraucht werden.
   - COW;2
   - SHEEP:3
   - SKELETON:25
+Home:
+  Homes:
+    UseServer: true
+    UseWorld: true
+  UsePreTeleportMessage: true
+  UsePostTeleportMessage: true
 Portal:
   LoadPortalInRAM: true #Ob Portale in den RAM geladen werden soll. Mit false, kann man keine Portale mehr betreten!
   BackgroundTask:
@@ -217,6 +223,9 @@ Portal:
   - Member;0y-0d-0h-0m-5s-5ms
   - Perm;0y-0d-0h-0m-5s-5ms;btm.portalcooldown.staff
   - Perm;0y-0d-0h-10m-0s-0ms;btm.portalcooldown.user
+Warp:
+  UsePreTeleportMessage: true
+  UsePostTeleportMessage: true
 Identifier: #Do not touchy!
   Click: click
   Hover: hover
