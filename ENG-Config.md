@@ -202,15 +202,18 @@ Use:
     Home: false
     SavePoint: false
     Warp: false
-*** Translated with www.DeepL.com/Translator (free version) ***
-
-
 EntityTransport: #How many tickets are needed per entity.
   DefaultTicketPerEntity: 1
   TicketList:
   - COW;2
   - SHEEP:3
   - SKELETON:25
+Home:
+  Homes:
+    UseServer: true
+    UseWorld: true
+  UsePreTeleportMessage: true
+  UsePostTeleportMessage: true
 Portal:
   LoadPortalInRAM: true #Whether portals should be loaded into RAM. With false, you can't enter portals anymore!
   BackgroundTask:
@@ -220,6 +223,9 @@ Portal:
   - Member;0y-0d-0h-0m-5s-5ms
   - Perm;0y-0d-0h-0m-5s-5ms;btm.portalcooldown.staff
   - Perm;0y-0d-0h-10m-0s-0ms;btm.portalcooldown.user
+Warp:
+  UsePreTeleportMessage: true
+  UsePostTeleportMessage: true
 Identifier: #Do not touchy!
   Click: click
   Hover: hover
