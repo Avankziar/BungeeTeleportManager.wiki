@@ -41,6 +41,7 @@ Permission [[ENG|ENG-Permission]] [[GER|GER-Permission]]
 
 Hooks
 * PlacerholderAPI [[ENG|ENG-PlacerholderAPI]] [[GER|GER-PlacerholderAPI]]
+* WorldGuard [[ENG|ENG-WorldGuard]] [[GER|GER-WorldGuard]]
 
 Files
 * config.yml [[ENG|ENG-Config]] [[GER|GER-Config]]
