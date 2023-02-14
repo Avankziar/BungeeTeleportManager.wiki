@@ -39,6 +39,9 @@ Commands [[ENG|ENG-Command]] [[GER|GER-Command]]
 
 Permission [[ENG|ENG-Permission]] [[GER|GER-Permission]]
 
+Hooks
+* PlacerholderAPI [[ENG|ENG-PlacerholderAPI]] [[GER|GER-PlacerholderAPI]]
+
 Files
 * config.yml [[ENG|ENG-Config]] [[GER|GER-Config]]
 * commands.yml [[ENG|ENG-CommandsFile]] [[GER|GER-CommandsFile]]
