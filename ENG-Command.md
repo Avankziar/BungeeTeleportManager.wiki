@@ -41,8 +41,8 @@ The mechanic has no commands, at least not directly from BTM. Here are the comma
 |---------|--------- |
 |`/entitytransport [abbreviation: target]`|Teleports the borrowed or viewed entity to the home, player or warp (h / pl / w) |
 |`/entitytransportsetaccess <playername>`|Gives or denies the player permission to send entities to his whereabouts. |
-|`/entitytransportaccesslist [player name]`|Shows all players with an Entitytransport permission for this player. |
-|`/entitytransportsetowner <player name>`|Transfers the ownership of the entity to the specified player. |
+|`/entitytransportaccesslist [playername]`|Shows all players with an Entitytransport permission for this player. |
+|`/entitytransportsetowner <playername>`|Transfers the ownership of the entity to the specified player. |
 |`/entitytransportbuytickets <number> [Player Name]`|Purchases entity transport tickets for a price x. |
 
 # Firstspawn
@@ -56,12 +56,12 @@ The mechanic has no commands, at least not directly from BTM. Here are the comma
 # Home
 |Usage|Description|
 |---------|---------|
-|`/home [homename] [playername]`|Teleports the player to the home. Addition, when specifying a player name, the player's home is targeted. With no arguments, the prioritized home is Usaged.|
+|`/home [homename] [playername]`|Teleports the player to the home. <br>Addition, when specifying a player name, the player's home is targeted. <br>With no arguments, the prioritized home is Usaged.|
 |`/sethome <homename> [Prioritized(boolean)]`|Creates or resets the home. Optionally, it makes this home the main home|
 |`/homecreate <homename> [prioritized(boolean)]`|Creates or resets the home. Optionally, it makes this home the main home|
 |`/delhome <homename>`|Deletes the home.|
 |`/homeremove <Homename>`|Deletes the home.|
-|`/homes [page number] [player name]`|Shows all of the player's homes, sorted by server and world.<br>Addition, the page number allows for a page view.<br>Addition 2, when specifying the player name, it shows all homes of the player.|
+|`/homes [page number] [playername]`|Shows all of the player's homes, sorted by server and world.<br>Addition, the page number allows for a page view.<br>Addition 2, when specifying the player name, it shows all homes of the player.|
 |`/homelist [page number] [server or world]`|Displays all homes. Filterable by server or world name|
 |`/homesdeleteserverworld <Server> <World>`|Deletes all homes on the specified server and world. (Example: farm world resets!)|
 |`/homesetpriority <Homename>`|Prioritizes the specified home.|
@@ -130,23 +130,23 @@ If you want to execute this command via commandblock, I can highly recommend the
 # Tpa
 |Usageage|Description|
 |---------|---------|
-|`/tpa <player name>`|Sends a teleport request to the player. (Requesting player to requested player)|
+|`/tpa <playername>`|Sends a teleport request to the player. (Requesting player to requested player)|
 |`/tpahere <playername>`|Sends a teleport request to the player (requesting player to requesting player)|
-|`/tpaccept <player name>`|Accepts the teleport request. Will be displayed via clickable chat.
-|`/tpdeny <player name>`|Rejects the teleport request. Displayed via clickable chat.
+|`/tpaccept <playername>`|Accepts the teleport request. Will be displayed via clickable chat.
+|`/tpdeny <playername>`|Rejects the teleport request. Displayed via clickable chat.
 |`/tpaquit`|Deletes all pending teleport requests|
 |`/tpatoggle`|Blocks all teleport requests or allows them again.|
-|`/tpaignore <player name>`|Places the player on the personal teleport request owner list. All future requests from this player, will be automatically denied|
+|`/tpaignore <playername>`|Places the player on the personal teleport request owner list. All future requests from this player, will be automatically denied|
 |`/tpaignorelist`|Lists all players on the teleport request assignor list. |
 
 # Tp
 |Usage|description|
 |---------|---------|
-|`/tp <player name>`|Teleports the executing player to the specified player.|
+|`/tp <playername>`|Teleports the executing player to the specified player.|
 |`/tphere <playername>`|Teleports the specified player to you.|
 |`/tpall`|No function... Teleports all players to one.|
 |`/tppos <<[Server] [World]> <x> <y> <z> [Yaw] [Pitch]>`|Teleports the specified player to the specified coordinates.|
-|`/tpsilent <player name>`|Silently teleports the executing player to the specified player. Depending on the setup, the executing player will be put into the vanish.|
+|`/tpsilent <playername>`|Silently teleports the executing player to the specified player. Depending on the setup, the executing player will be put into the vanish.|
 
 # Warp
 |Usage|description|
@@ -168,7 +168,7 @@ If you want to execute this command via commandblock, I can highly recommend the
 |`/warpaddmember <Warpname> <Playername>`|Adds a player as a member to the warp.|
 |`/warpremovemember <warpname> <playername>`|Removes a player as a member.|
 |`/warpaddblacklist <Warpname> <Playername>`|Adds a player to the blacklist.|
-|`/warpremoveblacklist <warpname> <playername>|Removes a player from the blacklist.|
+|`/warpremoveblacklist <warpname> <playername>`|Removes a player from the blacklist.|
 |`/warpsetcategory <Warpname> <Category>`|Sets the category of the warp.|
 |`/warpsdeleteserverworld <Server> <World>`|Deletes all warps on the server and the world. (Both must apply to delete the warp)|
 |`/warpsetportalaccess <warpname> <value>`|Sets the access of the warp. Allowed values are: ONLY, IRRELEVANT, FORBIDDEN|
