@@ -25,7 +25,7 @@ The mechanic has no commands, at least not directly from BTM. Here are the comma
 # Deathzone
 |Usage|Description |
 |---------|--------- |
-|`/deathzonecreate <Deathzoneame>`|Creates a deathzone. |
+|`/deathzonecreate <Deathzoneame> <Deathzonepath> <Category> <SubCategory>`|Creates a deathzone. |
 |`/deathzoneremove <Deathzoneame>`|Deletes the deathzone. |
 |`/deathzonesetcategory <deathzone name> <Category> <Subcategory>`|Sets the category and subcategory. |
 |`/deathzonesetname <deathzone name> <New Name>`|Set a new name for the Deathzone. |
