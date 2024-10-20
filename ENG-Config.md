@@ -235,9 +235,3 @@ Seperator:
   Space: +
   HoverNewLine: ~!~
 ```
-
-# Languages
-In total about 450 languages are supported but only English and German are included by default. If you use other languages, feel free to send me your translation and I will add it.
-Here a pictorial indication, which languages are supported:
-![ISO639-2B](https://user-images.githubusercontent.com/48923414/103370012-fab64d80-4acb-11eb-9b3f-3e7a133d0e4c.JPG)
-Everything in the language files, can be changed of course.
