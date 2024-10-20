@@ -5,6 +5,8 @@ Firstspawn is a Mysql based system, which allows to create exactly one location 
 
 Additionally, when first entering the server, the plugin can be instructed to execute certain commands (spigot like BungeeCord) for the player or through the console.
 
+[[Commands|GER-Command#firstspawn]]
+
 | description||
 | ------------- | ------------- |
 |Uses PermissionLevel and Cluster|No|
