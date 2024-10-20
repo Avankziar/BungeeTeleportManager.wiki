@@ -1,5 +1,7 @@
 Der Respawn ist ein vom Server zur Verfügung gestellter Teleportpunkt, welcher aber erst eigentlich nach dem Tod des Spielers relevant wird. Siehe dazu die erweiterte Ausführung der [Deathzone](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-Deathzone#ablauf).
 
+[[Befehle|GER-Command#respawn]]
+
 |Beschreibung||
 | ------------- | ------------- |
 |Nutzt PermissionLevel und Cluster|Nein|
