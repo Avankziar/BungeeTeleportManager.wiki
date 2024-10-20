@@ -39,7 +39,7 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 # Entitytransport
 |Benutzung|Beschreibung|
 |---------|---------|
-|`/entitytransport [Kürzel:Ziel]`|Teleportiert das angeleihnte oder angeschaute Entity zum Home, Spieler oder Warp (h/pl/w)|
+|`/entitytransport <Kürzel:Ziel>`|Teleportiert das angeleihnte oder angeschaute Entity zum Home, Spieler oder Warp (h/pl/w)|
 |`/entitytransportsetaccess <Spielername>`|Gibt oder nimmt dem Spieler die Erlaubnis, Entitys zu seinem Aufenthaltsort zu schicken.|
 |`/entitytransportaccesslist [Spielername]`|Zeigt alle Spieler mit einer Entitytransport Erlaubnis bei diesem Spieler auf.|
 |`/entitytransportsetowner <Spielername>`|Überträgt die Eigentümerrechte des Entity auf den angegebenen Spieler.|
