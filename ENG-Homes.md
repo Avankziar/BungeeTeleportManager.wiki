@@ -1,5 +1,7 @@
 One of the standard teleport mechanics. The homes are there to give players individual teleport options that ONLY they can use. The number of homes is controlled by the [Permissions Level](https://github.com/Avankziar/BungeeTeleportManager/wiki/GER-PermissionLevel).
 
+[[Commands|GER-Command#home]]
+
 ## Home
 |Description||
 | ------------- | ------------- |
