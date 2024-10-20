@@ -25,7 +25,7 @@ Die Mechanik hat keine Befehle, zumindest nicht direkt von BTM. Hier sind die Be
 # Deathzone
 |Benutzung|Beschreibung|
 |---------|---------|
-|`/deathzonecreate <Deathzonename>`|Erstellt eine Deathzone.|
+|`/deathzonecreate <Deathzonename> <Deathzonepfad> <Kategorie> <SubKategorie>`|Erstellt eine Deathzone.|
 |`/deathzoneremove <Deathzonename>`|Löscht die Deathzone.|
 |`/deathzonesetcategory <Deathzonename> <Kategorie> <Subkategorie>`|Setzt die Kategorie und Subkategorie.|
 |`/deathzonesetname <Deathzonename> <Neuer Name>`|Setzt einen neuen Namen für die Deathzone.|
