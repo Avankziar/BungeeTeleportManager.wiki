@@ -5,6 +5,8 @@ Dagegen ist der Back in der Datenbank gespeichert, ABER die Ausführung von beid
 
 Bitte bedenkt, wenn man an einem gefährlichen Ort gestorben ist, kann es sein, dass wenn man unvorbereitet dort zurückkehrt, wieder stirbt.
 
+[[Hier zu den Befehlen]|[GER-Command#back]]
+
 ## Back
 |Beschreibung||
 | ------------- | ------------- |
