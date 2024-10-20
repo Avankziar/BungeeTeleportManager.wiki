@@ -1,5 +1,7 @@
 Portale sind neben Warps und Homes klassische Teleportmöglichkeiten. Anderes als Warps und Homes, wird aber kein Befehl ausgeführt um sich zu den jeweiligen Zielpunkten zu teleportieren. Deshalb bedarf es ein wenig mehr Aufwand um Portale zu erstellen. Ich füge hinzu, dass auch Portale so geschrieben wurden, dass theoretisch Spieler Portale erstellen und einstellen können. Jedoch auf wie bei den Warps, kann man das auch nur den Admins überlassen.
 
+[[Befehle|GER-Command#portal]]
+
 |Beschreibung||
 | ------------- | ------------- |
 |Nutzt PermissionLevel und Cluster|Ja|
@@ -28,11 +30,15 @@ Portale beinhalten viele Einstellungsmöglichkeiten, die wie folgt sind:
 * Preis pro Nutzung => Preis den man beim Teleport zahlt. Maximaler Preis per Config einstellbar.
 * Throwback => Die Stärke womit Spieler vom Portal weggescheudert werden, wenn er das Portal nicht benutzen darf oder es nicht korrekt eingestellt ist.
 * ProtectionRadius => Schutztradius, in dem keine Entity explodieren kann sowie Wasser und Lava nicht laufen kann.
+* Sound => Sound welcher gespielt werden soll beim PortalTeleport.
+* SoundCategory => Die SoundCategory des Sound, welches beim PortalTeleport gespielt wird.
 * DefaultCooldown => Der Benutzungscooldown, welche für dieses Portal gilt, wenn kein Cooldown von der Config gilt.
 * TargetTyp => Die Definition, wohin das Portal teleportieren soll.
 * TargetInformation => Die Zusatzinformation, für den Zielteleport.
 * PostTeleportMessage => Die Nachricht, welche man nach dem Teleport bekommt.
 * AccessDenialMessage => Die Nachricht, welche man bei einer Zugriffsverweigerung bekommt. (Jedoch nicht bei allen)
+* PostTeleportExecutorCommand => Der Wert *PLAYER* oder *CONSOLE*, welche bestimmt als was der PostTeleportCommand ausgeführt wird.
+* PostTeleportExecutionCommand => Der PostTeleportCommand an sich, aka der Befehl welcher ausgeführt werden soll, wenn man den Teleport abgeschlossen hat.
 * Erster Eckpunkt des Portals
 * Zweiter Eckpunkt des Portals
 * Eigener Ausgangspunkt => Der Punkt, wo man herauskommt, wenn das Portal das Ziel eines anderen Portals ist.
@@ -47,7 +53,7 @@ Das erste Argument ist das Portal, bei dem das Ziel gesetzt wird. Das nächste A
 * DEATHBACK > Teleportiert den Spieler zu seiner DeathBacklocation. Falls er nicht vorher gestorben wird, ist dieser Teleport nicht möglich.
 * COMMAND > Führt einen Befehl aus. Sollte der Befehl keine Teleport ausführen, wird der Spieler vom Portal zurückgeworfen.
 * FIRSTSPAWN > Teleportiert den Spieler zu dem FirstSpawn des Server, welcher angegeben wurde. (Falls dieser vorhanden ist)
-* HOME > Teleportiert den Spieler seinem Home, welcher angegeben wurde. (Falls dieser vorhanden ist, oder wenn keiner angegeben wurde das priorisierte Home eines jeden Spielers)
+* HOME > Teleportiert den Spieler zu seinem Home, welcher angegeben wurde. (Falls dieser vorhanden ist, oder wenn keiner angegeben wurde das priorisierte Home eines jeden Spielers)
 * LOCATION > Teleportiert den Spieler zu dem Ort, welcher "angegeben" wurde. Falls ein Ort auf einem Anderen Server angegeben wurde, so ist es auf dem Server, wo das Portal steht noch der /portalupdate Befehl durchzuführen, da anderenfalls das Portal diese Änderung nicht mitbekommen hat.
 * PORTAL > Teleportiert den Spieler zu dem angegeben Portal, dessen eigener Austrittspunkt gewählt wird.
 * RANDOMTELEPORT > Teleportiert den Spieler zu dem RandomTeleport, welcher angegeben wurde. (Falls dieser vorhanden ist).
