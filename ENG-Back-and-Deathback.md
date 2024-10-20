@@ -5,6 +5,8 @@ In contrast, the back is stored in the database, BUT the execution of both back 
 
 Please keep in mind, if you died in a dangerous place, it may be that if you return there unprepared, you will die again.
 
+[[Commands|ENG-Command#back]]
+
 ## Back
 | description||
 | ------------- | ------------- |
