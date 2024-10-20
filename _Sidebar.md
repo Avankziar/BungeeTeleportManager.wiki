@@ -1,47 +1,63 @@
 Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
 Import [[ENG|ENG-Import]] [[GER|GER-Import]]<br>
-Mechanics
-* Back & Deathback [[ENG|ENG-Back-and-Deathback]] [[GER|GER-Back-and-Deathback]]
-* Custom [[ENG|ENG-CustomMechanic]] [[GER|GER-CustomMechanic]]
-* Deathzone [[ENG|ENG-Deathzone]] [[GER|GER-Deathzone]]
-* Entitytransport [[ENG|ENG-Entitytransport]] [[GER|GER-Entitytransport]]
-* Firstspawn [[ENG|ENG-Firstspawn]] [[GER|GER-Firstspawn]]
-* Homes [[ENG|ENG-Homes]] [[GER|GER-Homes]]
-* Portals [[ENG|ENG-Portal]] [[GER|GER-Portal]]
-* RandomTeleport [[ENG|ENG-RandomTeleport]] [[GER|GER-RandomTeleport]]
-* Respawn [[ENG|ENG-Respawn]] [[GER|GER-Respawn]]
-* SavePoint [[ENG|ENG-SavePoint]] [[GER|GER-SavePoint]]
-* Teleport [[ENG|ENG-Teleport]] [[GER|GER-Teleport]]
-* Teleport Request(TPA) [[ENG|ENG-TeleportRequest]][[CMD-ENG|ENG-Command#tpa]]|[[GER|GER-TeleportRequest]][[CMD-GER|GER-Command#tpa]]
-* Warp [[ENG|ENG-Warp]] [[CMD-ENG|ENG-Command#warp]] | [[GER|GER-Warp]] [[CMD-GER|GER-Command#warp]]
+<details>
+<summary>Mechanics</summary>
+<ul>
+<li>Back & Deathback [[ENG|ENG-Back-and-Deathback]] [[GER|GER-Back-and-Deathback]]</li>
+<li>Custom [[ENG|ENG-CustomMechanic]] [[GER|GER-CustomMechanic]]</li>
+<li>Deathzone [[ENG|ENG-Deathzone]] [[GER|GER-Deathzone]]</li>
+<li>Entitytransport [[ENG|ENG-Entitytransport]] [[GER|GER-Entitytransport]]</li>
+<li>Firstspawn [[ENG|ENG-Firstspawn]] [[GER|GER-Firstspawn]]</li>
+<li>Homes [[ENG|ENG-Homes]] [[GER|GER-Homes]]</li>
+<li>Portals [[ENG|ENG-Portal]] [[GER|GER-Portal]]</li>
+<li>RandomTeleport [[ENG|ENG-RandomTeleport]] [[GER|GER-RandomTeleport]]</li>
+<li>Respawn [[ENG|ENG-Respawn]] [[GER|GER-Respawn]]</li>
+<li>SavePoint [[ENG|ENG-SavePoint]] [[GER|GER-SavePoint]]</li>
+<li>Teleport [[ENG|ENG-Teleport]] [[GER|GER-Teleport]]</li>
+<li>Teleport Request(TPA) [[ENG|ENG-TeleportRequest]] [[GER|GER-TeleportRequest]]</li>
+<li>Warp [[ENG|ENG-Warp]] [[GER|GER-Warp]]</li>
+</ul>
+</details>
 
-Submechanics
-* PermissionLevel [[ENG|ENG-PermissionLevel]] [[GER|GER-PermissionLevel]]
-* AccessPermission [[ENG|ENG-AccessPermission]] [[GER|GER-AccessPermission]]
-* PortalCooldown [[ENG|ENG-PortalCooldown]] [[GER|GER-PortalCooldown]]
-* InterfaceHub [[ENG|ENG-InterfaceHub]] [[GER|GER-InterfaceHub]]
+<details>
+<summary>Submechanics</summary>
+<ul>
+<li>PermissionLevel [[ENG|ENG-PermissionLevel]] [[GER|GER-PermissionLevel]]</li>
+<li>AccessPermission [[ENG|ENG-AccessPermission]] [[GER|GER-AccessPermission]]</li>
+<li>PortalCooldown [[ENG|ENG-PortalCooldown]] [[GER|GER-PortalCooldown]]</li>
+<li>InterfaceHub [[ENG|ENG-InterfaceHub]] [[GER|GER-InterfaceHub]]</li>
+</ul>
+</details>
 
-Commands [[ENG|ENG-Command]] [[GER|GER-Command]]
-* Back [[ENG|ENG-Command#back]] [[GER|GER-Command#back]]
-* Custom [[ENG|ENG-Command#custom]] [[GER|GER-Command#custom]]
-* Deathback [[ENG|ENG-Command#deathback]] [[GER|GER-Command#deathback]]
-* Deathzone [[ENG|ENG-Command#deathzone]] [[GER|GER-Command#deathzone]]
-* Entitytransport [[ENG|ENG-Command#entitytransport]] [[GER|GER-Command#entitytransport]]
-* Firstspawn [[ENG|ENG-Command#firstspawn]] [[GER|GER-Command#firstspawn]]
-* Home [[ENG|ENG-Command#home]] [[GER|GER-Command#home]]
-* Portals [[ENG|ENG-Command#portal]] [[GER|GER-Command#portal]]
-* RandomTeleport [[ENG|ENG-Command#randomteleport]] [[GER|GER-Command#randomteleport]]
-* Respawn [[ENG|ENG-Command#respawn]] [[GER|GER-Command#respawn]]
-* SavePoint [[ENG|ENG-Command#savepoint]] [[GER|GER-Command#savepoint]]
-* Tp [[ENG|ENG-Command#tp]] [[GER|GER-Command#tp]]
-* Tpa [[ENG|ENG-Command#tpa]] [[GER|GER-Command#tpa]]
-* Warp [[ENG|ENG-Command#warp]] [[GER|GER-Command#warp]]
+<details>
+  <summary>Commands [[ENG|ENG-Command]] [[GER|GER-Command]]</summary>
+<ul>
+<li>Back [[ENG|ENG-Command#back]] [[GER|GER-Command#back]]</li>
+<li>Custom [[ENG|ENG-Command#custom]] [[GER|GER-Command#custom]]</li>
+<li>Deathback [[ENG|ENG-Command#deathback]] [[GER|GER-Command#deathback]]</li>
+<li>Deathzone [[ENG|ENG-Command#deathzone]] [[GER|GER-Command#deathzone]]</li>
+<li>Entitytransport [[ENG|ENG-Command#entitytransport]] [[GER|GER-Command#entitytransport]]</li>
+<li>Firstspawn [[ENG|ENG-Command#firstspawn]] [[GER|GER-Command#firstspawn]]</li>
+<li>Home [[ENG|ENG-Command#home]] [[GER|GER-Command#home]]</li>
+<li>Portals [[ENG|ENG-Command#portal]] [[GER|GER-Command#portal]]</li>
+<li>RandomTeleport [[ENG|ENG-Command#randomteleport]] [[GER|GER-Command#randomteleport]]</li>
+<li>Respawn [[ENG|ENG-Command#respawn]] [[GER|GER-Command#respawn]]</li>
+<li>SavePoint [[ENG|ENG-Command#savepoint]] [[GER|GER-Command#savepoint]]</li>
+<li>Tp [[ENG|ENG-Command#tp]] [[GER|GER-Command#tp]]</li>
+<li>Tpa [[ENG|ENG-Command#tpa]] [[GER|GER-Command#tpa]]</li>
+<li>Warp [[ENG|ENG-Command#warp]] [[GER|GER-Command#warp]]</li>
+</ul>
+</details>
 
 Permission [[ENG|ENG-Permission]] [[GER|GER-Permission]]
 
-Hooks
-* PlacerholderAPI [[ENG|ENG-PlacerholderAPI]] [[GER|GER-PlacerholderAPI]]
-* WorldGuard [[ENG|ENG-WorldGuard]] [[GER|GER-WorldGuard]]
+<details>
+<summary>Hooks</summary>
+<ul>
+<li>PlacerholderAPI [[ENG|ENG-PlacerholderAPI]] [[GER|GER-PlacerholderAPI]]</li>
+<li>WorldGuard [[ENG|ENG-WorldGuard]] [[GER|GER-WorldGuard]]</li>
+</ul>
+</details>
 
 Files
 * config.yml [[ENG|ENG-Config]] [[GER|GER-Config]]
