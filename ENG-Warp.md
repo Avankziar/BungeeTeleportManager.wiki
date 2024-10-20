@@ -1,5 +1,7 @@
 Warps are part of the classic teleport mechanics. Unlike homes, which only provide individual teleport points for the players themselves, warps are publicly usable teleport points. However, they are written with the background of allowing normal players to set warps as well. Meaning, warps have membership lists, blacklists, cost per warp teleport, passwords, can have an owner (but doesn't have to), can have permissions, and can be "hidden". To describe everything in detail, see below.
 
+[[Commands|ENG-Command#warp]]
+
 | description||
 | ------------- | ------------- |
 |Uses PermissionLevel and Cluster|Yes|
