@@ -1,5 +1,7 @@
 The savepoints are individual teleport points provided by the server. These are to be understood as literal savepoints, which can be set via command block for jumpn runs or similar. Savepoints can be overwritten or deleted.
 
+[[Commands|ENG-Command#savepoint]]
+
 |Description||
 | ------------- | ------------- |
 |Uses PermissionLevel and Cluster|No|
