@@ -1,5 +1,7 @@
 Besides warps and homes, portals are classic teleport options. Unlike warps and homes, however, no command is executed to teleport to the respective destination points. Therefore, it takes a little more effort to create portals. I'll add that portals are also written so that theoretically players can create and set portals. However, on like warps, this can also be left to admins only.
 
+[[Commands|ENG-Command#portal]]
+
 | description||
 | ------------- | ------------- |
 |Uses PermissionLevel and Cluster|Yes|
@@ -28,11 +30,15 @@ Portals contain many setting options, which are as follows:
 * Price per use => Price you pay when teleporting. Maximum price can be set by config.
 * Throwback => The strength with which players are thrown away from the portal, if he is not allowed to use the portal or it is not set correctly.
 * ProtectionRadius => Protection radius, in which no entity can explode and water and lava cannot run.
-* DefaultCooldown => The usage cooldown which applies to this portal if no cooldown applies from the config.
-* TargetType => The definition where the portal should teleport to.
+* Sound => Sound that should be played during the portal teleport.
+* SoundCategory => The SoundCategory of the sound that is played during the portal teleport.
+* DefaultCooldown => The usage cooldown that applies to this portal if no cooldown is specified by the config.
+* TargetTyp => The definition of where the portal should teleport.
 * TargetInformation => The additional information for the target teleport.
-* PostTeleportMessage => The message, which one gets after the teleport.
-* AccessDenialMessage => The message you get when access is denied. (However, not for all of them)
+* PostTeleportMessage => The message that you get after the teleport.
+* AccessDenialMessage => The message that you get when access is denied. (But not for all)
+* PostTeleportExecutorCommand => The value *PLAYER* or *CONSOLE* that determines what the PostTeleportCommand is executed as.
+* PostTeleportExecutionCommand => The PostTeleportCommand itself, aka the command that should be executed when the teleport is completed.
 * First corner point of the portal
 * Second corner point of the portal
 * Own starting point => The point where you come out if the portal is the destination of another portal.
