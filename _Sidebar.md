@@ -13,7 +13,7 @@ Mechanics
 * SavePoint [[ENG|ENG-SavePoint]] [[GER|GER-SavePoint]]
 * Teleport [[ENG|ENG-Teleport]] [[GER|GER-Teleport]]
 * Teleport Request(TPA) [[ENG|ENG-TeleportRequest]] [[GER|GER-TeleportRequest]]
-* Warp [[ENG|ENG-Warp]] [[GER|GER-Warp]]
+* Warp [[ENG|ENG-Warp]] [[CMD-ENG|ENG-Command#warp]] [[GER|GER-Warp]] [[CMD-GER|GER-Command#warp]]
 
 Submechanics
 * PermissionLevel [[ENG|ENG-PermissionLevel]] [[GER|GER-PermissionLevel]]
