@@ -12,8 +12,8 @@ Mechanics
 * Respawn [[ENG|ENG-Respawn]] [[GER|GER-Respawn]]
 * SavePoint [[ENG|ENG-SavePoint]] [[GER|GER-SavePoint]]
 * Teleport [[ENG|ENG-Teleport]] [[GER|GER-Teleport]]
-* Teleport Request(TPA) [[ENG|ENG-TeleportRequest]] [[GER|GER-TeleportRequest]]
-* Warp [[ENG|ENG-Warp]] [[CMD-ENG|ENG-Command#warp]] [[GER|GER-Warp]] [[CMD-GER|GER-Command#warp]]
+* Teleport Request(TPA) [[ENG|ENG-TeleportRequest]] [[CMD-ENG|ENG-Command#tpa]] | [[GER|GER-TeleportRequest]] [[CMD-GER|GER-Command#tpa]]
+* Warp [[ENG|ENG-Warp]] [[CMD-ENG|ENG-Command#warp]] | [[GER|GER-Warp]] [[CMD-GER|GER-Command#warp]]
 
 Submechanics
 * PermissionLevel [[ENG|ENG-PermissionLevel]] [[GER|GER-PermissionLevel]]
