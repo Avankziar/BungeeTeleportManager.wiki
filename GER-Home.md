@@ -5,7 +5,7 @@ BTM ist gedacht als Plugin welches sich um alle Varianten des Teleports, Server 
 Dabei unterscheidet es nach den verschiedensten Mechaniken, die jeweils einen anderen Gedanken verfolgen. Mehr unter Mechaniken.
 
 # Features
-BTM bieten viele Arten des Teleport an, darunter Klassiker wie Home, Warps, Tp und Tpa sowie
+BTM bieten viele Arten des Teleport an, darunter Klassiker wie Home, Warps, Tp und Tpa. Aber auch Dinge wie Back, DeathBack, FirstSpawn, RandomTeleport, Respawn und SavePoint.
 
 # CommandTree
 Der CommandTree ist eine seperate Mechanik, welche dem Plugin erlaubt, jeden Befehl und jede Permission änderbar zu machen. Die zugehörige Yaml ist commands.yml. Dort wird alles geändert, bedenkt aber es benötigt einen Serverstart um die Änderungen wirksam zu machen!
