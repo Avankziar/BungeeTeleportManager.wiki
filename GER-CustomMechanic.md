@@ -2,18 +2,18 @@ Die Custom Mechanik ist zwei Teile aufgeteilt, einfach callable Events und liste
 
 Callable Events (dt. aufrufbare Events) sind von BTM zur Verfügung gestellte Events, welche von anderen Plugins aufgerufen werden können um darüber BTM zu "sagen" dass Spieler x nach Server y mit Location z, bzw. nach Spieler A soll.<br>
 Es gibt zurzeit 2 aufrufbare Events:<br>
-* **main.java.me.avankziar.spigot.btm.events.callable.PlayerTeleportToPlayerEvent.class** zum Teleport zu einem Spieler.
-* **main.java.me.avankziar.spigot.btm.events.callable.PlayerTeleportToPositionEvent.class** zum Teleport zu einem bestimmtem Ort.
+* **me.avankziar.btm.spigot.events.callable.PlayerTeleportToPlayerEvent.class** zum Teleport zu einem Spieler.
+* **me.avankziar.btm.spigot.events.callable.PlayerTeleportToPositionEvent.class** zum Teleport zu einem bestimmtem Ort.
 
 Listenable Events (dt.zuhörbare Events) sind von BTM zur Verfügung gestellte Events, welche BTM selbst aufruft und andere Plugins dann zuhören können um dort etwas zu tun.
 Derweil gibt es 7 solcher Events, welche sind:
-1. **main.java.me.avankziar.spigot.btm.events.listenable.miscellaneous.EntityTeleportToPlayerEvent**
-2. **main.java.me.avankziar.spigot.btm.events.listenable.miscellaneous.EntityTeleportToPositionEvent**
-3. **main.java.me.avankziar.spigot.btm.events.listenable.playertoplayer.TpAPreRequestEvent**
-4. **main.java.me.avankziar.spigot.btm.events.listenable.playertoplayer.TpPreTeleportEvent**
-5. **main.java.me.avankziar.spigot.btm.events.listenable.playertoposition.HomePreTeleportEvent**
-6. **main.java.me.avankziar.spigot.btm.events.listenable.playertoposition.PortalPreTeleportEvent**
-7. **main.java.me.avankziar.spigot.btm.events.listenable.playertoposition.WarpPreTeleportEvent**
+1. **me.avankziar.btm.spigot.events.listenable.miscellaneous.EntityTeleportToPlayerEvent**
+2. **me.avankziar.btm.spigot.events.listenable.miscellaneous.EntityTeleportToPositionEvent**
+3. **me.avankziar.btm.spigot.events.listenable.playertoplayer.TpAPreRequestEvent**
+4. **me.avankziar.btm.spigot.events.listenable.playertoplayer.TpPreTeleportEvent**
+5. **me.avankziar.btm.spigot.events.listenable.playertoposition.HomePreTeleportEvent**
+6. **me.avankziar.btm.spigot.events.listenable.playertoposition.PortalPreTeleportEvent**
+7. **me.avankziar.btm.spigot.events.listenable.playertoposition.WarpPreTeleportEvent**
 
 Diese Events werden in der jeweiligen Mechanik aufgerufen.
 
