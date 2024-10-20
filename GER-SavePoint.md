@@ -1,5 +1,7 @@
 Die Savepoints sind vom Server bereitgestellte individuelle Teleportpunkte. Diese sind als wortwörtliche Speicherpunkte zu verstehen, die für Jumpn Runs oder ähnliches per Commandblock eingestellt werde können. Savepoints können überschrieben sowie gezielt gelöscht werden.
 
+[[Befehle|GER-Command#savepoint]]
+
 |Beschreibung||
 | ------------- | ------------- |
 |Nutzt PermissionLevel und Cluster|Nein|
