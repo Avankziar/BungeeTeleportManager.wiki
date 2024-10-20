@@ -1,4 +1,6 @@
-Der Entitytransport ist momentan die einzige Möglichkeit in BTM Entitys über Server hinweg zu "teleportieren". Streng genommen stimmt das nicht ganz. Das Entity wird zu mehr als 99% aller seiner Werte kopiert und dies dann zum ZielServer geschickt. Während das Original gelöscht wird, wird am Zielort ein neues Entity mit den gleichen Werten erstellt. Was alles übernommen wird, kann man [hier](https://github.com/Avankziar/BungeeTeleportManager/blob/master/src/main/java/me/avankziar/spigot/btm/object/serialization/LivingEntitySerialization.java) im Code nachschauen. Und ja, auch Inventare werden übertragen. Jedoch können nur lebende Entitys (außer Spieler) durch diesen Teleport transportiert werden.
+Der Entitytransport ist momentan die einzige Möglichkeit in BTM Entitys über Server hinweg zu "teleportieren". Streng genommen stimmt das nicht ganz. Das Entity wird zu mehr als 99% aller seiner Werte kopiert und dies dann zum Zielserver geschickt. Während das Original gelöscht wird, wird am Zielort ein neues Entity mit den gleichen Werten erstellt. Was alles übernommen wird, kann man [hier](https://github.com/Avankziar/BungeeTeleportManager/blob/master/src/main/java/me/avankziar/spigot/btm/object/serialization/LivingEntitySerialization.java) im Code nachschauen. Und ja, auch Inventare werden übertragen. Jedoch können nur lebende Entitys (außer Spieler) durch diesen Teleport transportiert werden.
+
+[[Befehle|GER-Command#entitytransport]]
 
 |Beschreibung||
 | ------------- | ------------- |
