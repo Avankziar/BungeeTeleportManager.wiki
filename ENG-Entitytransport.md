@@ -1,5 +1,7 @@
 Entity transport is currently the only way to "teleport" entities across servers in BTM. Strictly speaking, this is not quite true. The entity is copied to more than 99% of its values and this is then sent to the destination server. While the original is deleted, a new entity with the same values is created at the destination. What all is transferred can be seen in the code [here](https://github.com/Avankziar/BungeeTeleportManager/blob/master/src/main/java/me/avankziar/spigot/btm/object/serialization/LivingEntitySerialization.java). And yes, inventories are also transferred. However, only living entities (except players) can be transported through this teleport.
 
+[[Commands|ENG-Command#entitytransport]]
+
 | description||
 | ------------- | ------------- |
 |Uses PermissionLevel and Cluster|No|
