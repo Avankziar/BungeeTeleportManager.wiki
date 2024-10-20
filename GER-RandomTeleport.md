@@ -4,6 +4,8 @@ Beim RandomTeleport gibt es zwei Varianten, einmal das einfache Ziel und einmal 
 Beim einfachen Ziel nutzt man einfach das "SimpleTarget". Dies Teleportiert den Spieler immer nun zu dem einem angegebenen Ziel.<br>
 Will man aber nun immer pro Welt unterscheiden, so nimmt man den Komplexen Weg.
 
+[[Befehle|GER-Command#randomteleport]]
+
 ### SimpleTarget
 Beim einfachen Ziel muss der "UseSimpleTarget: true" sein. Der String "farmwelt;farmwelt_one@-146.5;60;49.5[]-166.5;80;69.5" definiert dann das Ziel.
 * farmwelt;farmwelt_one steht für den Server sowie die Zielwelt.
