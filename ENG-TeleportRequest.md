@@ -2,6 +2,8 @@ Also known as "Tpa" are teleport requests from player to player. A distinction i
 The most important thing here is that the requested player has to accept this before the teleport can take place.<br>
 The Tpas are not Mysql based, but there is a table for TeleportsIgnore. Means, players can enter other players there to automatically reject directly at the request.
 
+[[Commands|ENG-Command#tpa]]
+
 |Description||
 | ------------- | ------------- |
 |Uses PermissionLevel and Cluster|No|
