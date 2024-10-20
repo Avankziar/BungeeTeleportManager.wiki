@@ -1,5 +1,7 @@
 Die Warps reihen sich in die klassischen Teleportmechaniken ein. Anderes als die Homes, welche nur individuelle Teleportpunkte für die Spieler selbst bereit stellen, sind Warps öffentlich nutzbare Teleportpunkte. Sie sind jedoch mit dem Hintergrund geschrieben worden, damit auch normale Spieler sich Warps setzten können. Bedeutet, Warps besitzten Mitgliedslisten, Blacklisten, Kosten pro Warpteleport, Passwörter, können einen Eigentümer haben (muss aber nicht sein), können aber auch mit Permissions belegt werden sowie können sie als "versteckt" werden. Um alles im Detail zu beschreiben, siehe weiter unten.
 
+[[Befehle|GER-Command#warp]]
+
 |Beschreibung||
 | ------------- | ------------- |
 |Nutzt PermissionLevel und Cluster|Ja|
@@ -41,4 +43,4 @@ Nun zu den eigenlichen Abläufen:
 |Warp ist ohne Permission, ohne Passwort, ohne Kosten, aber Versteckt|Mitglied|Kann sich teleportieren.|
 ||Kein Mitglied|Kann sich nicht teleportieren. Sowie der Warp wird nicht als Tabvorschlag angezeigt.|
 
-Bedenkt aber, man muss in der Config Vault an haben, sonst wird der Preis ignoriert.
+Bedenkt aber, man muss in der Config Vault/IFH an haben, sonst wird der Preis ignoriert.
