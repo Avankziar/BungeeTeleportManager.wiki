@@ -154,6 +154,7 @@ Falls du/er/sie/es per Commandblock diesen Befehl ausführen wollt, kann ich euc
 |`/warp <Warpname> [Spielername]`|Teleportiert den anderen Spieler zum Warp.|
 |`/warp <Warpname> <Passwort> [bestätigen]`|Teleportiert den Spieler zum Warp. Falls der Warp ein Passwort besitzt und man kein Mitglied, Eigentümer oder Admin ist, muss es angegeben werden. Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
 |`/warp <Warpname> <Passwort> [Spielername] [bestätigen]`|Teleportiert den anderen Spieler zum Warp. Falls der Warp ein Passwort besitzt und man kein Mitglied, Eigentümer oder Admin ist, muss es angegeben werden. Zusatz bei anfallenden Kosten, muss der Spieler den Warpteleport bestätigen.|
+|`/warping <Warpname> <Spielername> [Wert...]`|Teleportiert den Spieler durch die Console zum Warp. Dabei können mehrere Werte eingestellt werden: pa/portalaccess für Ignorieren des PortalAccess, bl/blacklist für das Ignorieren der Blackliste, ht/hastoomany für das Ignorieren ob ein Spieler zu viele Warps hat, co/cost für das Ignorieren der Kosten, pe/permission für das Ignorieren der Permission, hi/hidden für das Ignorieren ob der Warp versteckt ist.|
 |`/warpcreate <Warpname>`|Erstellt den Warp.|
 |`/warpremove <Warpname>`|Löscht den Warp.|
 |`/warps [Seitenzahl] [Spielername]`|Zeigt alle Spielereigenen Warp, sortiert nach Server und Welt, an.|
